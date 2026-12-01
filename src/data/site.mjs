@@ -14,6 +14,7 @@ export const SITE = {
     text: 'Olá! Quero falar com a Roque Business Evolution.',
   },
   instagram: 'https://www.instagram.com/roquebusinessevolution/',
+  linkedin: 'https://www.linkedin.com/company/roquebusinessevolution/',
   founder: {
     name: 'Viviane Roque',
     site: 'https://viviroque.com.br/',

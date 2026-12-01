@@ -69,9 +69,8 @@ const homeFaq = faq([
 // (software com as áreas conectadas, sites, aplicativos, IA), EngageBot e o FAQ só da home. FAQ do JSON-LD = FAQ visível.
 const V7 = (f) => read('home-v7/' + f);
 const HOME_FAQ = JSON.parse(V7('faq.json'));
-// Perfis da Roque na home (Instagram e o site da fundadora). TODO(LinkedIn): acrescentar a URL da PÁGINA da empresa no
-// LinkedIn quando a Viviane passar o endereço exato (não inventar).
-const HOME_SAMEAS = [SITE.instagram, SITE.founder.site];
+// Perfis da Roque (Instagram, página da empresa no LinkedIn e o site da fundadora).
+const HOME_SAMEAS = [SITE.instagram, SITE.linkedin, SITE.founder.site];
 // Área atendida da Roque (sem endereço: o endereço comercial ainda não foi confirmado). Mesmo nome e telefone da Organization.
 const ProfessionalService = {
   '@type': 'ProfessionalService',

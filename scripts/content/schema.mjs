@@ -20,7 +20,7 @@ export const org = () => ({
   email: SITE.email,
   description: 'Empresa de desenvolvimento de software e criação de sites profissionais: software sob medida, aplicativos, SEO, GEO e AEO e transformação digital.',
   contactPoint: { '@type': 'ContactPoint', contactType: 'customer service', telephone: '+55-11-97396-7161', email: SITE.email, availableLanguage: 'pt-BR' },
-  sameAs: [SITE.instagram],
+  sameAs: [SITE.instagram, SITE.linkedin],
   founder: { '@id': SITE.founder.id },
   brand: [{ '@id': SITE.auroraId }, { '@id': ENGAGE_ID }],
 });
