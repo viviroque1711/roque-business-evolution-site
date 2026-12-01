@@ -5,10 +5,11 @@ import path from 'node:path';
 import { SITE } from '../../src/data/site.mjs';
 import { xpBody, XP_CSS, XP_JS } from './xp.mjs';
 import { ROQUE_ANSWERS, roqueMentioned } from './roque-answers.mjs';
+import { PAGE_IMAGES, imageFile } from '../../src/data/page-images.mjs';
 
 export const root = path.resolve(import.meta.dirname, '..', '..');
 export const pagesDir = path.join(root, 'src', 'content-pages');
-export const TODAY = '2026-10-26';
+export const TODAY = '2026-11-30';
 
 export const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const unesc = (s) => s.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&nbsp;/g, ' ');
@@ -19,7 +20,9 @@ export const pageUrl = (p) => SITE.url + p;
 const ALL_ERRS = [];
 export function check(page) {
   const errs = [];
-  if (page.title.length > 65) errs.push(`title ${page.title.length} > 65: ${page.title}`);
+  // 30/11/2026: o limite vale para a busca (antes do nome); o nome por extenso vem depois e pode ser cortado pelo Google.
+  const busca = page.title.replace(/ \| Roque Business Evolution$/, '');
+  if (busca.length > 65) errs.push(`title ${busca.length} > 65: ${page.title}`);
   if (page.description.length > 155) errs.push(`description ${page.description.length} > 155: ${page.description}`);
   if (errs.length) ALL_ERRS.push(`${page.path}: ${errs.join(' | ')}`);
 }
@@ -88,11 +91,23 @@ export const crumbHtml = (items) => `<p class="crumb">${items.map((it, i) => (i 
 
 export const wa = (text) => `https://wa.me/${SITE.wa.number}?text=${encodeURIComponent(text)}`;
 
+/** Imagem própria da página (src/data/page-images.mjs): entra antes das perguntas frequentes e é apontada no JSON-LD. */
+export function withPageImage(page) {
+  const info = PAGE_IMAGES[page.path];
+  if (!info) return page;
+  const figura = `<section class="pg-img" aria-label="Imagem: ${esc(info.alt.split(':')[0])}"><figure><img src="${imageFile(page.path)}" srcset="${imageFile(page.path, '-640w')} 640w, ${imageFile(page.path)} 1200w" sizes="(max-width: 1040px) 100vw, 992px" width="1200" height="800" loading="lazy" decoding="async" alt="${esc(info.alt)}"><figcaption>${esc(info.legenda)}</figcaption></figure></section>\n`;
+  const alvo = page.body.indexOf('id="perguntas"') >= 0 ? page.body.lastIndexOf('<section', page.body.indexOf('id="perguntas"')) : -1;
+  if (alvo < 0) throw new Error('página com imagem e sem perguntas frequentes: ' + page.path);
+  const graph = page.graph.map((n) => (String(n['@id']).endsWith('#page') ? { ...n, primaryImageOfPage: { '@type': 'ImageObject', url: abs(imageFile(page.path)), width: 1200, height: 800, caption: info.legenda } } : n['@type'] === 'Service' ? { ...n, image: abs(imageFile(page.path)) } : n));
+  return { path: page.path, og: page.og, title: page.title, description: page.description, image: page.image, ogType: page.ogType, siteName: page.siteName, themeColor: page.themeColor, css: page.css, js: page.js, noXp: page.noXp, body: page.body.slice(0, alvo) + figura + page.body.slice(alvo), graph };
+}
+
 const written = [];
 export function writePage(page) {
   check(page);
   // páginas do molde simples ganham a experiência 3D (xp.mjs); as que têm CSS próprio (home, ganchos) ficam como estão
   if (!page.css && !page.noXp) page = { ...page, body: xpBody(page.body, page.path), css: XP_CSS + (page.xpCss ? '\n' + page.xpCss : ''), js: XP_JS + (page.xpJs ? '\n' + page.xpJs : ''), themeColor: page.themeColor || '#000000' };
+  page = withPageImage(page);
   const dir = page.path === '/' ? '_home' : page.path.replace(/^\/|\/$/g, '').replace(/\//g, '__');
   const d = path.join(pagesDir, dir);
   fs.mkdirSync(d, { recursive: true });
@@ -121,6 +136,9 @@ export function finish() {
     const h = JSON.stringify([p.title, p.description, p.body, p.graph, p.css || '', p.js || '']);
     if (hashes[p.path] !== h) { hashes[p.path] = h; lm[p.path] = TODAY; }
   }
+  const atuais = new Set(written.map((p) => p.path));
+  for (const k of Object.keys(lm)) if (!atuais.has(k)) delete lm[k];
+  for (const k of Object.keys(hashes)) if (!atuais.has(k)) delete hashes[k];
   fs.writeFileSync(lmFile, JSON.stringify(Object.fromEntries(Object.entries(lm).sort()), null, 2) + '\n');
   fs.writeFileSync(hashFile, JSON.stringify(hashes));
   // verify-phrases: o H1 de cada página

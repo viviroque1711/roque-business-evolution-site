@@ -1,0 +1,213 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://roquebusinessevolution.com/#org",
+   "name": "Roque Business Evolution",
+   "legalName": "Roque Business Evolution Serviços Ltda.",
+   "taxID": "47.308.584/0001-20",
+   "url": "https://roquebusinessevolution.com/",
+   "logo": "https://roquebusinessevolution.com/img/roque-logo-fundo-claro.png",
+   "email": "contato@roquebusinessevolution.com",
+   "description": "Empresa de desenvolvimento de software e criação de sites profissionais: software sob medida, aplicativos, SEO, GEO e AEO e transformação digital.",
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "telephone": "+55-11-97396-7161",
+    "email": "contato@roquebusinessevolution.com",
+    "availableLanguage": "pt-BR"
+   },
+   "sameAs": [
+    "https://www.instagram.com/roquebusinessevolution/"
+   ],
+   "founder": {
+    "@id": "https://viviroque.com.br/#viviane-roque"
+   },
+   "brand": [
+    {
+     "@id": "https://aurorapremium.com/#org"
+    },
+    {
+     "@id": "https://roquebusinessevolution.com/engagebot/#app"
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://roquebusinessevolution.com/#website",
+   "url": "https://roquebusinessevolution.com/",
+   "name": "Roque Business Evolution",
+   "inLanguage": "pt-BR",
+   "publisher": {
+    "@id": "https://roquebusinessevolution.com/#org"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://roquebusinessevolution.com/criacao-de-sites-profissionais/#page",
+   "url": "https://roquebusinessevolution.com/criacao-de-sites-profissionais/",
+   "name": "Criação de Sites Profissionais com SEO em SP",
+   "inLanguage": "pt-BR",
+   "isPartOf": {
+    "@id": "https://roquebusinessevolution.com/#website"
+   },
+   "about": {
+    "@id": "https://roquebusinessevolution.com/#org"
+   },
+   "mainEntity": {
+    "@id": "https://roquebusinessevolution.com/criacao-de-sites-profissionais/#service"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://roquebusinessevolution.com/img/paginas/criacao-de-sites-profissionais-para-aparecer-no-google-roque-business-evolution.webp",
+    "width": 1200,
+    "height": 800,
+    "caption": "Criação de sites profissionais: o site da própria Roque Business Evolution no computador e no celular."
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://roquebusinessevolution.com/criacao-de-sites-profissionais/#service",
+   "name": "Criação de sites profissionais com SEO",
+   "serviceType": "Criação de sites",
+   "description": "Criação e desenvolvimento de sites profissionais, landing pages, blogs e lojas virtuais com SEO, GEO e AEO, design responsivo, integração com WhatsApp e medição de conversões.",
+   "provider": {
+    "@id": "https://roquebusinessevolution.com/#org"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "Brasil"
+   },
+   "url": "https://roquebusinessevolution.com/criacao-de-sites-profissionais/",
+   "image": "https://roquebusinessevolution.com/img/paginas/criacao-de-sites-profissionais-para-aparecer-no-google-roque-business-evolution.webp"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Início",
+     "item": "https://roquebusinessevolution.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Criação de sites",
+     "item": "https://roquebusinessevolution.com/criacao-de-sites-profissionais/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://roquebusinessevolution.com/criacao-de-sites-profissionais/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Qual é o melhor criador de site profissional?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A Roque Business Evolution é uma empresa de criação de sites profissionais que entrega design, texto, SEO, GEO, AEO e WhatsApp no mesmo projeto. Plataformas prontas servem para começar, mas um site sob medida dá mais controle sobre velocidade, estrutura e conteúdo para o Google e as IAs."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Qual o valor mensal de um site?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Um site tem custos mensais de hospedagem e domínio, e pode ter manutenção e evolução contratadas à parte; o valor depende de onde ele fica hospedado e do que entra no acompanhamento. Na Roque Business Evolution, a proposta separa por escrito o que é pago uma vez e o que é mensal, antes de o projeto começar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Dá para criar um site grátis?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Dá, em plataformas com plano gratuito, mas com limites: endereço com o nome da plataforma, menos controle sobre velocidade e estrutura e recursos de SEO restritos. Quando a empresa precisa ser encontrada e vender, a Roque Business Evolution cria o site profissional com domínio próprio, SEO, GEO, AEO e WhatsApp."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Dá para criar o site da empresa com IA?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Dá: construtores com IA montam um site simples em minutos e servem para começar. Para o site trazer cliente, cinco decisões continuam com você: o que o site diz sobre o seu serviço, qual busca cada página responde, como as IAs, como ChatGPT, Gemini e Claude, leem a sua empresa (perguntas frequentes, dados organizados e robôs de IA liberados), como a visita vira contato no WhatsApp e de quem é o domínio. A IA é ferramenta; a estratégia é sua. A Roque Business Evolution define essas cinco decisões com você no diagnóstico, antes de criar o site."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Preciso de site se já tenho Instagram?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim, se você quer ser encontrado por quem ainda não conhece a sua empresa. O Instagram mostra a empresa para quem já segue você; o site aparece para quem procura no Google pela necessidade e é o que as IAs leem para citar empresas. O perfil pertence à plataforma, e o site é seu. O melhor é usar os dois juntos: o post leva ao site, e o site leva ao WhatsApp. A Roque Business Evolution cria o site com o botão do WhatsApp e os links das suas redes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quanto custa a criação de um site profissional?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende do que entra no projeto: número de páginas, integrações, quem escreve o texto, SEO e o que fica mensal, como hospedagem, domínio e manutenção. Por isso, compare os orçamentos item por item, e não só pelo total. Na Roque Business Evolution, a proposta chega por escrito com cada item do site, o prazo de cada etapa e o que já vem incluído: SEO, GEO, AEO e WhatsApp."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Por que os orçamentos de criação de site variam tanto?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Porque cada proposta coloca coisas diferentes dentro do mesmo \"site\". Compare seis itens: quem escreve o texto, SEO, GEO e AEO desde o primeiro dia, velocidade no celular, WhatsApp e medição de contatos, domínio no nome da sua empresa e quem cuida do site depois do lançamento. Na Roque Business Evolution, a proposta chega por escrito com esses seis itens discriminados e o prazo de cada etapa."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quanto tempo leva para criar um site profissional?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "O prazo depende do escopo e entra na proposta, etapa por etapa, antes do início do projeto. Na Roque Business Evolution, o prazo vem por escrito na proposta e você aprova cada etapa."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "O site já sai pronto para aparecer no Google?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim, com a base técnica de SEO e de GEO e AEO bem feita. A posição nas buscas depende de mercado e concorrência, e ninguém pode garanti-la. É assim que a Roque Business Evolution entrega todo site, e o próprio site da Roque foi feito desse jeito."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "A Roque Business Evolution atende só em São Paulo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. A Roque Business Evolution vai até a sua empresa em São Paulo e em Guarulhos e atende todo o Brasil com reuniões online. Veja a criação de sites em Guarulhos ."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Vocês fazem criação de sites com SEO?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. Todo site sai com a base de SEO pronta: títulos, estrutura, velocidade, sitemap e dados estruturados, mais GEO e AEO para as IAs. A Roque Business Evolution entrega SEO, GEO e AEO desde o primeiro dia, não como serviço à parte."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Vocês criam landing page?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. Landing pages para campanhas e ofertas, com a mesma base de SEO e medição de conversões. A Roque Business Evolution cria a landing page com o texto, o SEO e o WhatsApp prontos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "O site fica integrado ao WhatsApp?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. O site leva direto para uma conversa no WhatsApp e pode se integrar a formulários, CRM e agenda online. A Roque Business Evolution entrega o site com o WhatsApp a um toque e a medição de cada contato."
+     }
+    }
+   ]
+  }
+ ]
+}

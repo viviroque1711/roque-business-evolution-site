@@ -5,7 +5,7 @@ export { SERVICE_GROUPS, SERVICES, AI_APPS, PRODUCTS };
 export const PARA_QUEM = [
   { href: '/para-pequenas-e-medias-empresas/', label: 'Pequenas e médias empresas' },
   { href: '/para-grandes-empresas/', label: 'Grandes empresas' },
-  { href: '/diagnostico/', label: 'Diagnóstico digital e de IA' },
+  { href: '/diagnostico-digital-e-de-ia/', label: 'Diagnóstico digital e de IA' },
 ];
 export const EMPRESA = [
   { href: '/sobre/', label: 'Sobre a Roque' },
@@ -28,18 +28,19 @@ export const WHATSAPP = { href: waHref(), label: SITE.wa.label };
 // documentos legais na barra final. Cada página aparece uma vez só.
 export const FOOTER_SERVICOS = [
   { name: 'Sites e presença no Google', items: [
-    { href: '/criacao-de-sites/', label: 'Criação de sites profissionais' },
-    { href: '/seo/', label: 'Agência de SEO, GEO e AEO' },
-    { href: '/geo-aeo/', label: 'GEO e SEO para IA' },
+    { href: '/criacao-de-sites-profissionais/', label: 'Criação de sites profissionais' },
+    { href: '/agencia-de-seo-geo-e-aeo/', label: 'Agência de SEO, GEO e AEO' },
+    { href: '/geo-e-seo-para-ia/', label: 'GEO e SEO para IA' },
     { href: '/pesquisa-de-palavras-chave/', label: 'Pesquisa de palavras-chave' },
     { href: '/marketing-de-conteudo/', label: 'Marketing de conteúdo' },
     { href: '/branding-e-identidade-digital/', label: 'Branding e identidade digital' },
   ] },
   { name: 'Software, aplicativos e IA', items: [
-    { href: '/desenvolvimento-de-software/', label: 'Software sob medida' },
+    { href: '/empresa-de-desenvolvimento-de-software/', label: 'Empresa de desenvolvimento de software' },
+    { href: '/software-sob-medida-e-sistemas-personalizados/', label: 'Software sob medida e sistemas personalizados' },
     { href: '/desenvolvimento-de-aplicativos/', label: 'Desenvolvimento de aplicativos' },
-    { href: '/saas/', label: 'SaaS e plataformas' },
-    { href: '/agentes-de-ia/', label: 'Agentes de IA' },
+    { href: '/desenvolvimento-de-saas-e-plataformas/', label: 'Desenvolvimento de SaaS e plataformas' },
+    { href: '/agentes-de-ia-para-empresas/', label: 'Agentes de IA para empresas' },
     { href: '/agentes-de-ia-para-whatsapp/', label: 'Agente de IA para WhatsApp' },
     { href: '/agentes-de-ia-para-vendas/', label: 'Agente de IA para vendas' },
     { href: '/agentes-de-ia-para-suporte/', label: 'Agente de IA para suporte' },
@@ -49,10 +50,10 @@ export const FOOTER_SERVICOS = [
   { name: 'Vendas e marketing', items: [
     { href: '/marketing-digital-e-midia-paga/', label: 'Marketing digital e mídia paga' },
     { href: '/crm-e-vendas/', label: 'CRM e vendas' },
-    { href: '/reputacao-digital/', label: 'Reputação digital' },
+    { href: '/agencia-de-reputacao-digital/', label: 'Agência de reputação digital' },
   ] },
   { name: 'Estratégia e evolução', items: [
-    { href: '/diagnostico/', label: 'Diagnóstico digital e de IA' },
+    { href: '/diagnostico-digital-e-de-ia/', label: 'Diagnóstico digital e de IA' },
     { href: '/transformacao-digital/', label: 'Transformação digital' },
     { href: '/capacitacao-em-ia/', label: 'Capacitação em IA' },
     { href: '/governanca-e-seguranca-de-ia/', label: 'Governança e segurança de IA' },

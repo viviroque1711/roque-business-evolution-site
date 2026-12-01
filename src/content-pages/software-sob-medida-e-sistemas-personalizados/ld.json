@@ -1,0 +1,181 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://roquebusinessevolution.com/#org",
+   "name": "Roque Business Evolution",
+   "legalName": "Roque Business Evolution Serviços Ltda.",
+   "taxID": "47.308.584/0001-20",
+   "url": "https://roquebusinessevolution.com/",
+   "logo": "https://roquebusinessevolution.com/img/roque-logo-fundo-claro.png",
+   "email": "contato@roquebusinessevolution.com",
+   "description": "Empresa de desenvolvimento de software e criação de sites profissionais: software sob medida, aplicativos, SEO, GEO e AEO e transformação digital.",
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "telephone": "+55-11-97396-7161",
+    "email": "contato@roquebusinessevolution.com",
+    "availableLanguage": "pt-BR"
+   },
+   "sameAs": [
+    "https://www.instagram.com/roquebusinessevolution/"
+   ],
+   "founder": {
+    "@id": "https://viviroque.com.br/#viviane-roque"
+   },
+   "brand": [
+    {
+     "@id": "https://aurorapremium.com/#org"
+    },
+    {
+     "@id": "https://roquebusinessevolution.com/engagebot/#app"
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://roquebusinessevolution.com/#website",
+   "url": "https://roquebusinessevolution.com/",
+   "name": "Roque Business Evolution",
+   "inLanguage": "pt-BR",
+   "publisher": {
+    "@id": "https://roquebusinessevolution.com/#org"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://roquebusinessevolution.com/software-sob-medida-e-sistemas-personalizados/#page",
+   "url": "https://roquebusinessevolution.com/software-sob-medida-e-sistemas-personalizados/",
+   "name": "Software Sob Medida e Sistemas Personalizados",
+   "inLanguage": "pt-BR",
+   "isPartOf": {
+    "@id": "https://roquebusinessevolution.com/#website"
+   },
+   "about": {
+    "@id": "https://roquebusinessevolution.com/#org"
+   },
+   "mainEntity": {
+    "@id": "https://roquebusinessevolution.com/software-sob-medida-e-sistemas-personalizados/#service"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://roquebusinessevolution.com/img/paginas/software-sob-medida-para-integrar-as-areas-da-empresa-roque-business-evolution.webp",
+    "width": 1200,
+    "height": 800,
+    "caption": "Software sob medida e sistemas personalizados: as áreas da empresa conectadas. Simulação da Roque Business Evolution."
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://roquebusinessevolution.com/software-sob-medida-e-sistemas-personalizados/#service",
+   "name": "Desenvolvimento de software sob medida e sistemas personalizados",
+   "serviceType": "Desenvolvimento de software",
+   "description": "Desenvolvimento de software sob medida, sistemas personalizados, sistemas web, portais, dashboards, integrações com APIs e sistemas legados, com IA, testes, implantação e evolução.",
+   "provider": {
+    "@id": "https://roquebusinessevolution.com/#org"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "Brasil"
+   },
+   "url": "https://roquebusinessevolution.com/software-sob-medida-e-sistemas-personalizados/",
+   "image": "https://roquebusinessevolution.com/img/paginas/software-sob-medida-para-integrar-as-areas-da-empresa-roque-business-evolution.webp"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Início",
+     "item": "https://roquebusinessevolution.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Software sob medida",
+     "item": "https://roquebusinessevolution.com/software-sob-medida-e-sistemas-personalizados/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://roquebusinessevolution.com/software-sob-medida-e-sistemas-personalizados/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "O que é software sob medida?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "É um sistema criado para o processo e para os dados de uma empresa específica, em vez de uma ferramenta pronta adaptada. A Roque Business Evolution desenvolve software sob medida, do diagnóstico ao sistema em produção."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "A Roque Business Evolution é uma empresa de desenvolvimento de software?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. A Roque Business Evolution é uma empresa de desenvolvimento de software: cria sistemas personalizados, plataformas SaaS, aplicativos e integrações."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quanto custa desenvolver um software sob medida?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "O preço de um software sob medida depende de cinco coisas: quantas áreas da empresa entram no sistema, com quais sistemas ele precisa se integrar, quantos perfis de usuário ele tem, se o projeto começa por um MVP ou pelo sistema completo e quem cuida do sistema depois da entrega. Por isso não existe preço de tabela: o valor sai do escopo. Na Roque Business Evolution, a proposta chega depois do diagnóstico, por escrito, e você aprova cada etapa."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Como reduzir o custo de um software sob medida?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Comece por um MVP com as áreas que mais trocam planilha entre si e deixe o resto para as próximas etapas. Antes do orçamento, liste os sistemas que a empresa já usa, para as integrações entrarem no escopo desde o início, e defina quais perfis de usuário precisam entrar agora. A Roque Business Evolution começa os projetos pelo MVP e combina por escrito o que entra em cada etapa."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quando vale a pena fazer software sob medida?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Quando o processo é o diferencial da sua empresa, quando a equipe passa dados de um sistema para outro em planilhas ou quando cada área trabalha com um número diferente. Se o processo é padrão, um sistema pronto costuma bastar. Na dúvida, um MVP testa a ideia com usuários reais antes de investir no sistema completo. A Roque Business Evolution faz esse diagnóstico com você antes de propor qualquer desenvolvimento."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "O que é um MVP?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "É a menor versão do sistema que já pode ser usada. Ela testa a ideia com usuários reais antes de investir no sistema completo. A Roque Business Evolution começa os projetos de software pelo MVP."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Vocês fazem integração de sistemas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. Integramos o sistema novo ao ERP, ao CRM, ao e-commerce e a outros sistemas por APIs, e também a sistemas legados, conforme a viabilidade técnica de cada caso. A Roque Business Evolution faz a integração como parte do projeto."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "A Roque Business Evolution é uma software house?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. Como software house, a Roque Business Evolution desenvolve software sob medida, sistemas web, aplicativos, plataformas SaaS e integrações, do escopo à evolução do sistema."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "De quem é o software desenvolvido?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Propriedade, infraestrutura, suporte e manutenção são definidos em contrato, projeto a projeto. A Roque Business Evolution deixa tudo isso por escrito antes de começar."
+     }
+    }
+   ]
+  }
+ ]
+}

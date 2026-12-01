@@ -1,12 +1,13 @@
 // Dados estruturados e moldes de página da Roque Business Evolution (Organization, WebSite, Service, hero, CTA final, página de serviço).
 import { SITE } from '../../src/data/site.mjs';
+import { ogPath } from '../../src/data/og-names.mjs';
 import { esc, faq, crumbLd, crumbHtml, pageUrl } from './lib.mjs';
 import { btn, li, cols, steps, sec, related } from './kit.mjs';
 
 export const ORG_ID = SITE.url + '/#org';
 export const SITE_ID = SITE.url + '/#website';
 export const ENGAGE_ID = SITE.url + '/engagebot/#app';
-export const OG = (n) => `/og/${n}.jpg`;
+export const OG = (n) => ogPath(n);
 
 export const org = () => ({
   '@type': 'Organization',

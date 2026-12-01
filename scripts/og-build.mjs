@@ -1,6 +1,7 @@
 // Gera favicons e imagens de compartilhamento (1200x630: símbolo + título em fundo preto, rede dourada discreta) com Chrome headless e as fontes do site.
 // Uso: node scripts/og-build.mjs <caminho do puppeteer-core>   (só roda no computador, não no deploy)
 import fs from 'node:fs';
+import { ogPath } from '../src/data/og-names.mjs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import sharp from 'sharp';
@@ -74,7 +75,7 @@ fs.mkdirSync(path.join(root, 'public', 'og'), { recursive: true });
 for (const [k, [t, s]] of Object.entries(PAGES)) {
   await pg.setContent(html(t, s), { waitUntil: 'load', timeout: 60000 });
   await pg.evaluate(() => document.fonts.ready);
-  await pg.screenshot({ path: path.join(root, 'public', 'og', k + '.jpg'), type: 'jpeg', quality: 82 });
+  await pg.screenshot({ path: path.join(root, 'public', ogPath(k)), type: 'jpeg', quality: 82 });
 }
 await b.close();
 // ícones: o símbolo (ouro) sobre transparente para o favicon; sobre tinta para apple-touch e Android

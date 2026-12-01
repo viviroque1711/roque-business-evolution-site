@@ -254,3 +254,12 @@ ul, ol { margin: 0 0 1.1em; }
 .nf-in { max-width: 36rem; margin: 0 auto; padding: 18vh 1.25rem 4rem; }
 .nf-links { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0 1.2rem; font: 500 1rem var(--body); }
 .nf-links a { display: inline-flex; min-height: 44px; align-items: center; }
+
+/* Imagem própria da página (30/11/2026): grande, no preto, com legenda */
+.pg-img { background: #000; padding: clamp(2rem, 5vw, 3.5rem) 16px; }
+.pg-img figure { margin: 0 auto; max-width: 62rem; }
+.pg-img img { display: block; width: 100%; height: auto; }
+.pg-img figcaption { margin-top: .9rem; color: #C9D2E0; font-size: .98rem; line-height: 1.45; text-align: center; }
+
+/* 30/11/2026: nada passa da borda da tela (peças 3D da home e do EngageBot em 1024 px); clip não afeta position: sticky */
+#conteudo { overflow-x: clip; }

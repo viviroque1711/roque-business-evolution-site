@@ -12,3 +12,11 @@
 /propositoeimpacto
 /sobre
 /solutions
+/criacao-de-sites
+/desenvolvimento-de-software
+/seo
+/geo-aeo
+/agentes-de-ia
+/reputacao-digital
+/saas
+/diagnostico

@@ -57,6 +57,13 @@
    },
    "mainEntity": {
     "@id": "https://roquebusinessevolution.com/branding-e-identidade-digital/#service"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://roquebusinessevolution.com/img/paginas/branding-e-identidade-visual-para-empresas-roque-business-evolution.webp",
+    "width": 1200,
+    "height": 800,
+    "caption": "Branding e identidade digital: cores, tipografia e aplicação da marca. Simulação da Roque Business Evolution."
    }
   },
   {
@@ -72,7 +79,8 @@
     "@type": "Country",
     "name": "Brasil"
    },
-   "url": "https://roquebusinessevolution.com/branding-e-identidade-digital/"
+   "url": "https://roquebusinessevolution.com/branding-e-identidade-digital/",
+   "image": "https://roquebusinessevolution.com/img/paginas/branding-e-identidade-visual-para-empresas-roque-business-evolution.webp"
   },
   {
    "@type": "BreadcrumbList",

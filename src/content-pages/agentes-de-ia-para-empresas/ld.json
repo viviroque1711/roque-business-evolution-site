@@ -1,0 +1,197 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://roquebusinessevolution.com/#org",
+   "name": "Roque Business Evolution",
+   "legalName": "Roque Business Evolution Serviços Ltda.",
+   "taxID": "47.308.584/0001-20",
+   "url": "https://roquebusinessevolution.com/",
+   "logo": "https://roquebusinessevolution.com/img/roque-logo-fundo-claro.png",
+   "email": "contato@roquebusinessevolution.com",
+   "description": "Empresa de desenvolvimento de software e criação de sites profissionais: software sob medida, aplicativos, SEO, GEO e AEO e transformação digital.",
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "telephone": "+55-11-97396-7161",
+    "email": "contato@roquebusinessevolution.com",
+    "availableLanguage": "pt-BR"
+   },
+   "sameAs": [
+    "https://www.instagram.com/roquebusinessevolution/"
+   ],
+   "founder": {
+    "@id": "https://viviroque.com.br/#viviane-roque"
+   },
+   "brand": [
+    {
+     "@id": "https://aurorapremium.com/#org"
+    },
+    {
+     "@id": "https://roquebusinessevolution.com/engagebot/#app"
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://roquebusinessevolution.com/#website",
+   "url": "https://roquebusinessevolution.com/",
+   "name": "Roque Business Evolution",
+   "inLanguage": "pt-BR",
+   "publisher": {
+    "@id": "https://roquebusinessevolution.com/#org"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://roquebusinessevolution.com/agentes-de-ia-para-empresas/#page",
+   "url": "https://roquebusinessevolution.com/agentes-de-ia-para-empresas/",
+   "name": "Agentes de IA para Empresas: WhatsApp e Automação",
+   "inLanguage": "pt-BR",
+   "isPartOf": {
+    "@id": "https://roquebusinessevolution.com/#website"
+   },
+   "about": {
+    "@id": "https://roquebusinessevolution.com/#org"
+   },
+   "mainEntity": {
+    "@id": "https://roquebusinessevolution.com/agentes-de-ia-para-empresas/#service"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://roquebusinessevolution.com/img/paginas/agentes-de-ia-para-atendimento-no-whatsapp-roque-business-evolution.webp",
+    "width": 1200,
+    "height": 800,
+    "caption": "Agentes de IA para empresas: atendimento com regras e equipe no controle. Simulação da Roque Business Evolution."
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://roquebusinessevolution.com/agentes-de-ia-para-empresas/#service",
+   "name": "Agentes de IA para empresas",
+   "serviceType": "Agentes de inteligência artificial",
+   "description": "Projeto, implantação e acompanhamento de agentes de inteligência artificial para atendimento no WhatsApp e no site, vendas, suporte, agendamento e automação de processos, com regras, limites e escalonamento humano.",
+   "provider": {
+    "@id": "https://roquebusinessevolution.com/#org"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "Brasil"
+   },
+   "url": "https://roquebusinessevolution.com/agentes-de-ia-para-empresas/",
+   "image": "https://roquebusinessevolution.com/img/paginas/agentes-de-ia-para-atendimento-no-whatsapp-roque-business-evolution.webp"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Início",
+     "item": "https://roquebusinessevolution.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Agentes de IA para empresas",
+     "item": "https://roquebusinessevolution.com/agentes-de-ia-para-empresas/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://roquebusinessevolution.com/agentes-de-ia-para-empresas/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Qual é a melhor IA para empresas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A Roque Business Evolution cria agentes de IA para empresas que trabalham com o conteúdo e as regras de cada negócio, como o EngageBot, atendimento com IA no WhatsApp e no site. Mais do que escolher entre ChatGPT, Gemini ou Claude, o que decide o resultado é ligar a IA aos dados e aos processos da empresa."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Como aplicar IA nas empresas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Comece por uma tarefa repetitiva e mensurável, como responder dúvidas de clientes, qualificar contatos ou resumir documentos, defina regras de uso e meça o resultado antes de ampliar. A Roque Business Evolution faz esse caminho com você: diagnóstico, agente piloto, regras de governança e capacitação da equipe."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Agente de IA vale a pena para uma pequena empresa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Vale quando existe uma tarefa que se repete todo dia, como responder as mesmas perguntas no WhatsApp, qualificar contatos ou marcar horários. Comece por uma só, meça o tempo que ela toma hoje e compare depois. Se as perguntas mudam muito ou o volume é baixo, um bom atendimento humano pode bastar por enquanto. A Roque Business Evolution começa por um agente piloto nessa tarefa e mede o resultado com você."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Como posso criar uma IA para a minha empresa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Você não precisa criar uma IA do zero: o caminho é um agente de IA que usa o conteúdo da sua empresa, como site, documentos e perguntas frequentes, e trabalha dentro das suas regras. A Roque Business Evolution cria esses agentes, do diagnóstico à ativação, e mantém no ar o EngageBot."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "O que são agentes de IA?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "São assistentes de inteligência artificial que entendem mensagens, consultam as informações autorizadas da empresa e executam tarefas, como responder, agendar ou registrar pedidos. A Roque Business Evolution projeta, implanta e acompanha agentes de IA para atendimento, vendas, suporte e automação."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Qual é a diferença entre chatbot e agente de IA?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "O chatbot segue um roteiro de botões. O agente de IA entende a pergunta escrita do jeito do cliente, consulta informações e executa tarefas em outros sistemas. A Roque Business Evolution cria agentes de IA, não roteiros de botões."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Agente de IA funciona no WhatsApp?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Funciona. O atendimento pode ser feito no WhatsApp e no site, com passagem para uma pessoa quando necessário. Veja o agente de IA para WhatsApp . A Roque Business Evolution entrega esse atendimento pronto, com o EngageBot, ou sob medida."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "O agente de IA substitui a minha equipe?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. Ele assume as tarefas repetitivas, e a equipe fica com os casos que pedem atenção humana. Na Roque Business Evolution, todo agente nasce com regras de quando a equipe assume a conversa."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quanto custa ter agentes de IA na empresa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende dos canais, das integrações e do volume. Peça um orçamento pelo WhatsApp; a proposta separa implantação, mensalidade e ferramentas de terceiros. Na Roque Business Evolution, a proposta chega por escrito, com cada item separado, depois do diagnóstico."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "A Roque Business Evolution é uma empresa de inteligência artificial?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A Roque Business Evolution é uma empresa de desenvolvimento de software que cria agentes de IA e automação de processos com IA para empresas, ligados ao WhatsApp, ao site e aos sistemas que você já usa."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Agência de IA e agentes de IA são a mesma coisa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. Agentes de IA são os assistentes que trabalham na empresa. A Roque Business Evolution é a empresa que cria, implanta e acompanha esses agentes."
+     }
+    }
+   ]
+  }
+ ]
+}

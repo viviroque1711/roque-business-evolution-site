@@ -2,6 +2,7 @@ import lastmodMap from '../data/lastmod.json';
 import { LLMS } from '../data/llms.mjs';
 
 const heads = import.meta.glob('/src/content-pages/*/head.html', { query: '?raw', import: 'default', eager: true });
+const bodies = import.meta.glob('/src/content-pages/*/body.html', { query: '?raw', import: 'default', eager: true });
 const decode = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
 
 // Data da última alteração REAL de cada página (src/data/lastmod.json). Atualize a data ao mudar o conteúdo da página.
@@ -14,7 +15,9 @@ export function contentPages() {
     const path = dir === '_home' ? '/' : `/${dir.replace(/__/g, '/')}/`;
     const title = decode(head.match(/<title>([^<]*)<\/title>/)[1]);
     const description = decode(head.match(/<meta name="description" content="([^"]*)"/)[1]);
-    return { dir, path, title, description, lastmod: lastmod(path), ...(LLMS[path] || {}) };
+    const images = [...new Set([...(bodies[file.replace('head.html', 'body.html')] || '').matchAll(/<img\b[^>]*>/g)].map((m) => m[0]).filter((t) => /\salt="[^"]+"/.test(t))
+      .map((t) => (t.match(/\s(?:data-)?src="(\/img\/(?:paginas|portfolio)\/[^"]+)"/) || [])[1]).filter(Boolean))];
+    return { dir, path, title, description, images, lastmod: lastmod(path), ...(LLMS[path] || {}) };
   }).sort((a, b) => a.path.localeCompare(b.path));
 }
 

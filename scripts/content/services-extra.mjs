@@ -7,7 +7,7 @@ const Q = (q, a) => ({ q, a: `<p>${a}</p>` });
 
 export const pesquisa = servicePage({
   path: '/pesquisa-de-palavras-chave/', og: 'pesquisa-de-palavras-chave', crumbName: 'Pesquisa de palavras-chave',
-  title: 'Pesquisa de Palavras-Chave e Intenção de Busca | Roque',
+  title: 'Pesquisa de Palavras-Chave e Intenção de Busca | Roque Business Evolution',
   description: 'Pesquisa de palavras-chave com análise de concorrência, intenção de busca e mapa por página para evitar canibalização. Roque Business Evolution.',
   h1: 'Pesquisa de palavras-chave que descobre o que o seu público procura e por quê',
   lead: 'A pesquisa de palavras-chave da Roque Business Evolution descobre o que o seu público procura, por que procura e em que etapa da decisão está, e transforma isso em um mapa de páginas para o seu site.',
@@ -45,13 +45,13 @@ export const pesquisa = servicePage({
     Q('Que dados vocês usam na pesquisa?', 'Dados do Google Search Console, ferramentas de pesquisa de palavras-chave, análise das páginas que ocupam as primeiras posições e pesquisa de perguntas reais do público.'),
     Q('A pesquisa garante o primeiro lugar no Google?', 'Não. Ninguém pode garantir posição. A pesquisa orienta o conteúdo e aumenta as chances de aparecer para as buscas certas.'),
   ],
-  related: [['/seo/', 'SEO e busca com IA'], ['/geo-aeo/', 'GEO e AEO'], ['/marketing-de-conteudo/', 'Marketing de conteúdo'], ['/criacao-de-sites/', 'Criação de sites']],
+  related: [['/agencia-de-seo-geo-e-aeo/', 'SEO e busca com IA'], ['/geo-e-seo-para-ia/', 'GEO e AEO'], ['/marketing-de-conteudo/', 'Marketing de conteúdo'], ['/criacao-de-sites-profissionais/', 'Criação de sites']],
   ctaH2: 'Vamos descobrir o que o seu público procura', ctaP: 'Conte o que a sua empresa vende e quem você quer alcançar. A Roque Business Evolution responde pelo WhatsApp.',
 });
 
 export const geo = servicePage({
-  path: '/geo-aeo/', og: 'geo-aeo', crumbName: 'GEO e AEO',
-  title: 'GEO e AEO: SEO para Buscas com IA | Roque',
+  path: '/geo-e-seo-para-ia/', og: 'geo-aeo', crumbName: 'GEO e AEO',
+  title: 'GEO e AEO: SEO para Buscas com IA | Roque Business Evolution',
   description: 'GEO e AEO: como organizar o conteúdo do seu site para ser entendido por buscas com inteligência artificial, sem promessa de citação. Roque.',
   h1: 'GEO e AEO: como preparar o seu site para buscas com inteligência artificial',
   lead: 'GEO (Generative Engine Optimization) e AEO (Answer Engine Optimization) organizam as informações da sua empresa para que buscadores e assistentes de IA entendam quem você é, o que oferece e para quem. A Roque Business Evolution aplica as duas sobre a base do SEO e não promete citação em respostas de IA.',
@@ -79,13 +79,13 @@ export const geo = servicePage({
     Q('Como medir o resultado de GEO e AEO?', 'Acompanhamos referências identificáveis, tráfego vindo de ferramentas de IA e presença observável em respostas, além dos indicadores de SEO como impressões, cliques e conversões.'),
     Q('Posso usar IA para escrever o conteúdo do site?', 'Pode, com revisão editorial e verificação factual. O conteúdo deve ser original, útil e fiel ao que a empresa realmente faz.'),
   ],
-  related: [['/seo/', 'SEO e busca com IA'], ['/pesquisa-de-palavras-chave/', 'Pesquisa de palavras-chave'], ['/marketing-de-conteudo/', 'Marketing de conteúdo'], ['/criacao-de-sites/', 'Criação de sites']],
+  related: [['/agencia-de-seo-geo-e-aeo/', 'SEO e busca com IA'], ['/pesquisa-de-palavras-chave/', 'Pesquisa de palavras-chave'], ['/marketing-de-conteudo/', 'Marketing de conteúdo'], ['/criacao-de-sites-profissionais/', 'Criação de sites']],
   ctaH2: 'Vamos deixar a sua empresa clara para buscas com IA', ctaP: 'Conte o que o seu site diz hoje. A Roque Business Evolution responde pelo WhatsApp.',
 });
 
 export const conteudo = servicePage({
   path: '/marketing-de-conteudo/', og: 'marketing-de-conteudo', crumbName: 'Marketing de conteúdo',
-  title: 'Marketing de Conteúdo e Autoridade Temática | Roque',
+  title: 'Marketing de Conteúdo e Autoridade Temática | Roque Business Evolution',
   description: 'Marketing de conteúdo com estratégia editorial, artigos, guias e páginas pilares para atrair o público certo e construir autoridade. Roque.',
   h1: 'Marketing de conteúdo que atrai o público certo e constrói autoridade no seu tema',
   lead: 'O marketing de conteúdo da Roque Business Evolution cria artigos, guias e páginas úteis para atrair o público certo, esclarecer dúvidas e apoiar a decisão de compra, com foco em conteúdo original e em autoridade temática.',
@@ -102,15 +102,15 @@ export const conteudo = servicePage({
     Q('O que é autoridade temática?', 'É a percepção de que o seu site cobre um assunto com profundidade e consistência. Ela se constrói com páginas pilares e conteúdos complementares sobre o mesmo tema.'),
     Q('Vocês usam inteligência artificial para escrever?', 'Usamos IA como apoio, sempre com revisão editorial e verificação factual. O objetivo é conteúdo original e útil, e não páginas automatizadas em massa.'),
     Q('Quantos artigos preciso publicar?', 'Depende do mercado e da concorrência. A estratégia editorial define o volume e a prioridade a partir da pesquisa de palavras-chave.'),
-    Q('O conteúdo ajuda no SEO?', 'Sim. Conteúdo que responde às perguntas do público, bem estruturado e interligado, é uma das bases do <a href="/seo/">SEO</a>.'),
+    Q('O conteúdo ajuda no SEO?', 'Sim. Conteúdo que responde às perguntas do público, bem estruturado e interligado, é uma das bases do <a href="/agencia-de-seo-geo-e-aeo/">SEO</a>.'),
   ],
-  related: [['/seo/', 'SEO e busca com IA'], ['/pesquisa-de-palavras-chave/', 'Pesquisa de palavras-chave'], ['/geo-aeo/', 'GEO e AEO'], ['/blog/', 'Blog da Roque']],
+  related: [['/agencia-de-seo-geo-e-aeo/', 'SEO e busca com IA'], ['/pesquisa-de-palavras-chave/', 'Pesquisa de palavras-chave'], ['/geo-e-seo-para-ia/', 'GEO e AEO'], ['/blog/', 'Blog da Roque']],
   ctaH2: 'Vamos planejar o conteúdo da sua empresa', ctaP: 'Conte quem você quer alcançar e sobre o que sua empresa pode falar com autoridade. A Roque Business Evolution responde pelo WhatsApp.',
 });
 
 export const midia = servicePage({
   path: '/marketing-digital-e-midia-paga/', og: 'marketing-digital', crumbName: 'Marketing digital e mídia paga',
-  title: 'Marketing Digital e Mídia Paga (Google e Meta Ads) | Roque',
+  title: 'Marketing Digital e Mídia Paga (Google e Meta Ads) | Roque Business Evolution',
   description: 'Marketing digital e mídia paga: campanhas no Google Ads e na Meta Ads, funis, landing pages e mensuração de conversões. Roque Business Evolution.',
   h1: 'Marketing digital e mídia paga para gerar oportunidades e acompanhar o custo de cada uma',
   lead: 'O marketing digital e a mídia paga da Roque Business Evolution planejam e gerenciam campanhas no Google Ads e na Meta Ads, estruturam o funil e a landing page e medem as conversões para melhorar o custo por oportunidade.',
@@ -119,7 +119,7 @@ export const midia = servicePage({
   serviceDescription: 'Planejamento de campanhas, gestão de Google Ads e Meta Ads, funis de aquisição, landing pages, mensuração de conversões e integração com CRM.',
   sections: [
     { id: 'campanhas', h2: 'Mídia paga: gestão de campanhas no Google Ads e na Meta Ads', html: `${p('A gestão de campanhas cuida da estratégia, da execução e da otimização dos anúncios para atrair pessoas com intenção de contratar.')}${li(['Planejamento de campanhas digitais.', 'Campanhas de pesquisa, remarketing e geração de leads no Google Ads.', 'Campanhas na Meta Ads.', 'Segmentação de públicos e análise de desempenho.', 'Testes de mensagens, criativos e ofertas.'])}` },
-    { id: 'funil', h2: 'Marketing digital: funil de aquisição, landing pages e conversão', html: `${p('Anúncio bom precisa levar a uma página que converte. Estruturamos o caminho completo, do clique ao contato.')}${li(['Funis de aquisição e de conversão.', 'Landing pages para campanhas, com a <a href="/criacao-de-sites/">criação de sites</a> da Roque.', 'Integração entre anúncios, CRM e atendimento comercial.', 'Mensuração de conversões e do custo por oportunidade.'])}` },
+    { id: 'funil', h2: 'Marketing digital: funil de aquisição, landing pages e conversão', html: `${p('Anúncio bom precisa levar a uma página que converte. Estruturamos o caminho completo, do clique ao contato.')}${li(['Funis de aquisição e de conversão.', 'Landing pages para campanhas, com a <a href="/criacao-de-sites-profissionais/">criação de sites</a> da Roque.', 'Integração entre anúncios, CRM e atendimento comercial.', 'Mensuração de conversões e do custo por oportunidade.'])}` },
     { id: 'otimizacao', h2: 'Mídia paga otimizada com apoio de IA e dados', html: `${p('Usamos dados e IA para identificar o que funciona, ajustar lances e criativos e reduzir desperdício, com acompanhamento periódico.')}${note('Verbas de mídia, licenças e custos de terceiros são especificados separadamente dos honorários da agência.')}` },
   ],
   faq: [
@@ -127,15 +127,15 @@ export const midia = servicePage({
     Q('Quanto devo investir em anúncios?', 'Depende do mercado, da concorrência e do objetivo. A verba de mídia é definida junto com você e fica separada dos honorários da agência.'),
     Q('Como vocês medem o resultado das campanhas?', 'Pela mensuração de conversões, custo por oportunidade, taxa de conversão por etapa e integração com o CRM, conforme os dados disponíveis.'),
     Q('Vocês garantem um número de clientes?', 'Não. Os resultados dependem de mercado, concorrência, oferta, investimento e execução. Acompanhamos indicadores e otimizamos de forma contínua.'),
-    Q('Preciso de site para anunciar?', 'Precisa de uma página de destino. A Roque cria <a href="/criacao-de-sites/">sites</a> e landing pages para campanhas.'),
+    Q('Preciso de site para anunciar?', 'Precisa de uma página de destino. A Roque cria <a href="/criacao-de-sites-profissionais/">sites</a> e landing pages para campanhas.'),
   ],
-  related: [['/crm-e-vendas/', 'CRM e vendas'], ['/criacao-de-sites/', 'Criação de sites'], ['/seo/', 'SEO e busca com IA'], ['/dados-e-business-intelligence/', 'Dados e business intelligence']],
+  related: [['/crm-e-vendas/', 'CRM e vendas'], ['/criacao-de-sites-profissionais/', 'Criação de sites'], ['/agencia-de-seo-geo-e-aeo/', 'SEO e busca com IA'], ['/dados-e-business-intelligence/', 'Dados e business intelligence']],
   ctaH2: 'Vamos planejar as campanhas da sua empresa', ctaP: 'Conte o que você vende e quem quer alcançar. A Roque Business Evolution responde pelo WhatsApp.',
 });
 
 export const branding = servicePage({
   path: '/branding-e-identidade-digital/', og: 'branding', crumbName: 'Branding e identidade digital',
-  title: 'Branding e Identidade Digital para Empresas | Roque',
+  title: 'Branding e Identidade Digital para Empresas | Roque Business Evolution',
   description: 'Branding e identidade digital: posicionamento, proposta de valor, identidade visual, tom de voz e comunicação padronizada. Roque Business Evolution.',
   h1: 'Branding e identidade digital para a sua empresa comunicar com clareza e consistência',
   lead: 'O branding e a identidade digital da Roque Business Evolution definem o posicionamento, a proposta de valor e a comunicação da sua empresa, e aplicam essa identidade em site, redes, apresentações e campanhas.',
@@ -151,15 +151,15 @@ export const branding = servicePage({
     Q('O que é branding?', 'É o conjunto de decisões que definem como a empresa se apresenta e é percebida: posicionamento, identidade visual, linguagem e experiência.'),
     Q('O que é identidade digital?', 'É a aplicação da marca nos canais digitais, como site, redes sociais, e-mail e anúncios, com o mesmo estilo e a mesma mensagem.'),
     Q('Vocês refazem logo e identidade visual?', 'Sim, conforme o escopo: a identidade visual e suas aplicações digitais fazem parte do serviço.'),
-    Q('Branding ajuda no SEO?', 'Indiretamente. Uma marca clara facilita buscas pelo nome da empresa e deixa o conteúdo mais consistente, o que ajuda <a href="/geo-aeo/">buscas com IA</a> e buscadores a entender quem você é.'),
+    Q('Branding ajuda no SEO?', 'Indiretamente. Uma marca clara facilita buscas pelo nome da empresa e deixa o conteúdo mais consistente, o que ajuda <a href="/geo-e-seo-para-ia/">buscas com IA</a> e buscadores a entender quem você é.'),
   ],
-  related: [['/criacao-de-sites/', 'Criação de sites'], ['/marketing-de-conteudo/', 'Marketing de conteúdo'], ['/marketing-digital-e-midia-paga/', 'Marketing digital e mídia paga'], ['/servicos/', 'Todos os serviços']],
+  related: [['/criacao-de-sites-profissionais/', 'Criação de sites'], ['/marketing-de-conteudo/', 'Marketing de conteúdo'], ['/marketing-digital-e-midia-paga/', 'Marketing digital e mídia paga'], ['/servicos/', 'Todos os serviços']],
   ctaH2: 'Vamos dar clareza à marca da sua empresa', ctaP: 'Conte como a sua empresa se apresenta hoje. A Roque Business Evolution responde pelo WhatsApp.',
 });
 
 export const crm = servicePage({
   path: '/crm-e-vendas/', og: 'crm-e-vendas', crumbName: 'CRM e vendas',
-  title: 'CRM e Inteligência Comercial: Funil de Vendas | Roque',
+  title: 'CRM e Inteligência Comercial: Funil de Vendas | Roque Business Evolution',
   description: 'CRM e inteligência comercial: desenho de funil de vendas, implantação de CRM, qualificação de leads e automação de follow-ups. Roque Business Evolution.',
   h1: 'CRM e vendas: organize o funil comercial e reduza oportunidades perdidas',
   lead: 'O trabalho de CRM e vendas da Roque Business Evolution estrutura o processo comercial: desenha o funil, implanta ou configura o CRM, qualifica leads e automatiza o acompanhamento para que nenhuma oportunidade fique parada.',
@@ -182,8 +182,8 @@ export const crm = servicePage({
 });
 
 export const reputacao = servicePage({
-  path: '/reputacao-digital/', og: 'reputacao-digital', crumbName: 'Reputação digital',
-  title: 'Agência de Reputação Digital e Avaliações no Google | Roque',
+  path: '/agencia-de-reputacao-digital/', og: 'reputacao-digital', crumbName: 'Reputação digital',
+  title: 'Agência de Reputação Digital e Avaliações no Google | Roque Business Evolution',
   description: 'Agência de reputação digital: avaliações no Google pedidas e respondidas no prazo, feedback, fidelização e reativação de clientes. Roque.',
   h1: 'Agência de reputação digital e relacionamento com clientes para fortalecer a confiança na sua empresa',
   lead: 'O trabalho de reputação digital da Roque Business Evolution fortalece a confiança no seu negócio: organiza a coleta legítima de avaliações, acompanha o que dizem sobre a empresa e cria fluxos de relacionamento e fidelização.',
@@ -200,17 +200,17 @@ export const reputacao = servicePage({
     Q('Como conseguir mais avaliações de forma legítima?', 'Pedindo feedback no momento certo da jornada, de forma simples e sem oferecer vantagens por avaliações positivas. O fluxo de solicitação é desenhado junto com você.'),
     Q('Como responder uma avaliação negativa no Google?', 'Responda rápido, com calma e em público: agradeça, cite o problema sem discutir, diga o que a empresa fez ou vai fazer e ofereça um canal direto para resolver. Não ofereça vantagem em troca de mudar a nota. A resposta é lida por quem pesquisa a empresa depois, e uma resposta cuidadosa mostra como você trata os clientes.'),
     Q('Em quanto tempo devo responder uma avaliação no Google?', 'Combine um prazo e cumpra: responder todas as avaliações, positivas e negativas, em até 48 horas é um bom ponto de partida. Funciona como um SLA da reputação: a equipe sabe quem responde e até quando, e quem pesquisa a empresa vê que ninguém fica sem retorno.'),
-    Q('Avaliações no Google ajudam a empresa a aparecer nas respostas das IAs?', 'Ajudam a formar a imagem que o Google e as IAs, como ChatGPT, Gemini, Claude, Copilot e Perplexity, encontram sobre a empresa, junto com o site e as outras fontes públicas. Avaliações reais, recentes e respondidas mostram como a empresa atende. Ninguém garante citação numa IA, mas uma reputação cuidada é parte do trabalho de <a href="/geo-aeo/">GEO e AEO</a>.'),
+    Q('Avaliações no Google ajudam a empresa a aparecer nas respostas das IAs?', 'Ajudam a formar a imagem que o Google e as IAs, como ChatGPT, Gemini, Claude, Copilot e Perplexity, encontram sobre a empresa, junto com o site e as outras fontes públicas. Avaliações reais, recentes e respondidas mostram como a empresa atende. Ninguém garante citação numa IA, mas uma reputação cuidada é parte do trabalho de <a href="/geo-e-seo-para-ia/">GEO e AEO</a>.'),
     Q('Vocês respondem avaliações por nós?', 'Podemos automatizar respostas iniciais, sempre com supervisão, e orientar o tom das respostas.'),
-    Q('Reputação digital ajuda nas buscas locais?', 'Sim. Avaliações e informações consistentes ajudam a presença local, que faz parte do trabalho de <a href="/seo/">SEO</a>.'),
+    Q('Reputação digital ajuda nas buscas locais?', 'Sim. Avaliações e informações consistentes ajudam a presença local, que faz parte do trabalho de <a href="/agencia-de-seo-geo-e-aeo/">SEO</a>.'),
   ],
-  related: [['/seo/', 'SEO e busca com IA'], ['/crm-e-vendas/', 'CRM e vendas'], ['/agentes-de-ia-para-suporte/', 'Agentes de IA para suporte'], ['/branding-e-identidade-digital/', 'Branding e identidade digital']],
+  related: [['/agencia-de-seo-geo-e-aeo/', 'SEO e busca com IA'], ['/crm-e-vendas/', 'CRM e vendas'], ['/agentes-de-ia-para-suporte/', 'Agentes de IA para suporte'], ['/branding-e-identidade-digital/', 'Branding e identidade digital']],
   ctaH2: 'Vamos fortalecer a reputação da sua empresa', ctaP: 'Conte como os clientes avaliam você hoje. A Roque Business Evolution responde pelo WhatsApp.',
 });
 
 export const automacao = servicePage({
   path: '/automacao-de-processos/', og: 'automacao-de-processos', crumbName: 'Automação de processos',
-  title: 'Automação de Processos Empresariais com IA | Roque',
+  title: 'Automação de Processos Empresariais com IA | Roque Business Evolution',
   description: 'Automação de processos empresariais: fluxos de trabalho, integração entre sistemas, alertas e relatórios automáticos, com IA e controle humano. Roque.',
   h1: 'Automação de processos empresariais para reduzir tarefas repetitivas e ganhar velocidade',
   lead: 'A automação de processos da Roque Business Evolution mapeia o que a sua empresa faz de forma repetitiva, integra ferramentas e sistemas e cria fluxos que trabalham sozinhos, com tratamento de exceções e participação humana quando necessário.',
@@ -227,17 +227,17 @@ export const automacao = servicePage({
     Q('Quais processos vale automatizar?', 'Os repetitivos, frequentes e previsíveis, como lembretes, distribuição de solicitações, propostas, relatórios e sincronização de dados.'),
     Q('Por onde começar a automação de processos numa pequena empresa?', 'Comece pela tarefa que passa em 4 testes: é repetitiva, é frequente, é previsível e dá para medir tempo e erros antes e depois. Liste as tarefas que se repetem na semana, passe cada uma pelos testes e automatize primeiro a que passar nos quatro.'),
     Q('Preciso mapear o processo antes de automatizar?', 'Sim. Automatizar um processo bagunçado só faz o erro acontecer mais rápido. Antes, desenhe o processo como ele é hoje: quem faz cada etapa, em que ordem e em qual ferramenta. Marque onde o trabalho espera e onde volta para ser refeito, corte o que não precisa existir, dê um responsável a cada etapa e anote quanto tempo leva e quantos erros dá hoje. Com o processo claro e medido, a automação acelera o que funciona e você consegue comparar o antes e o depois.'),
-    Q('Automação e inteligência artificial são a mesma coisa?', 'Não. A automação segue regras definidas. A IA acrescenta interpretação de linguagem e decisões mais flexíveis. Os dois podem trabalhar juntos, e a <a href="/agentes-de-ia/">agentes de IA</a> da Roque faz essa combinação.'),
+    Q('Automação e inteligência artificial são a mesma coisa?', 'Não. A automação segue regras definidas. A IA acrescenta interpretação de linguagem e decisões mais flexíveis. Os dois podem trabalhar juntos, e a <a href="/agentes-de-ia-para-empresas/">agentes de IA</a> da Roque faz essa combinação.'),
     Q('Preciso trocar meus sistemas para automatizar?', 'Normalmente não. A automação de processos conecta os sistemas que a empresa já usa, como formulário, CRM, planilha e WhatsApp, por meio de integrações, e só faz sentido trocar uma ferramenta quando ela impede a integração.'),
     Q('E se a automação errar?', 'Os fluxos têm tratamento de exceções, filas, registro de execução e aprovação humana em casos sensíveis.'),
   ],
-  related: [['/agentes-de-ia/', 'Agentes de IA para empresas'], ['/crm-e-vendas/', 'CRM e vendas'], ['/desenvolvimento-de-software/', 'Desenvolvimento de software'], ['/dados-e-business-intelligence/', 'Dados e business intelligence']],
+  related: [['/agentes-de-ia-para-empresas/', 'Agentes de IA para empresas'], ['/crm-e-vendas/', 'CRM e vendas'], ['/software-sob-medida-e-sistemas-personalizados/', 'Desenvolvimento de software'], ['/dados-e-business-intelligence/', 'Dados e business intelligence']],
   ctaH2: 'Vamos automatizar o que trava a sua operação', ctaP: 'Conte quais tarefas se repetem na sua empresa. A Roque Business Evolution responde pelo WhatsApp.',
 });
 
 export const dados = servicePage({
   path: '/dados-e-business-intelligence/', og: 'dados-e-bi', crumbName: 'Dados e business intelligence',
-  title: 'Dados, Analytics e Business Intelligence | Roque',
+  title: 'Dados, Analytics e Business Intelligence | Roque Business Evolution',
   description: 'Dados, analytics e business intelligence: dashboards gerenciais, indicadores de vendas e operação, relatórios automáticos e insights. Roque.',
   h1: 'Dados, analytics e business intelligence para decidir com informação confiável',
   lead: 'O serviço de dados e business intelligence da Roque Business Evolution transforma dados operacionais e comerciais em dashboards, indicadores e relatórios que ajudam a sua empresa a tomar decisões com mais clareza.',
@@ -255,13 +255,13 @@ export const dados = servicePage({
     Q('Preciso ter muitos dados para começar?', 'Não. Começamos pelas decisões mais importantes e pelos dados que já existem, e evoluímos conforme a coleta melhora.'),
     Q('A IA analisa os dados sozinha?', 'A IA ajuda a identificar padrões e a sugerir recomendações, mas as decisões continuam com as pessoas, e as conclusões dependem da qualidade dos dados.'),
   ],
-  related: [['/crm-e-vendas/', 'CRM e vendas'], ['/automacao-de-processos/', 'Automação de processos'], ['/desenvolvimento-de-software/', 'Desenvolvimento de software'], ['/transformacao-digital/', 'Transformação digital']],
+  related: [['/crm-e-vendas/', 'CRM e vendas'], ['/automacao-de-processos/', 'Automação de processos'], ['/software-sob-medida-e-sistemas-personalizados/', 'Desenvolvimento de software'], ['/transformacao-digital/', 'Transformação digital']],
   ctaH2: 'Vamos transformar os seus dados em decisões', ctaP: 'Conte que decisões você precisa tomar com mais segurança. A Roque Business Evolution responde pelo WhatsApp.',
 });
 
 export const capacitacao = servicePage({
   path: '/capacitacao-em-ia/', og: 'capacitacao-em-ia', crumbName: 'Capacitação em IA',
-  title: 'Capacitação em IA para Empresas e Equipes | Roque',
+  title: 'Capacitação em IA para Empresas e Equipes | Roque Business Evolution',
   description: 'Capacitação em IA: treinamento prático em ferramentas, engenharia de prompts, casos de uso por área e políticas de uso responsável. Roque.',
   h1: 'Capacitação em IA para a sua equipe usar inteligência artificial com produtividade e responsabilidade',
   lead: 'A capacitação em IA da Roque Business Evolution prepara as equipes para usar inteligência artificial no dia a dia: treinamento prático em ferramentas, casos de uso por departamento e políticas de uso responsável.',
@@ -279,13 +279,13 @@ export const capacitacao = servicePage({
     Q('Como evitar que a equipe compartilhe dados sensíveis com a IA?', 'Com política interna de uso de IA, orientações de privacidade e segurança e treinamento sobre o que pode ser usado em cada ferramenta.'),
     Q('Como saber se a equipe está usando bem a IA?', 'Acompanhando adoção e produtividade com indicadores combinados no início do projeto.'),
   ],
-  related: [['/governanca-e-seguranca-de-ia/', 'Governança e segurança de IA'], ['/transformacao-digital/', 'Transformação digital'], ['/agentes-de-ia/', 'Agentes de IA para empresas'], ['/automacao-de-processos/', 'Automação de processos']],
+  related: [['/governanca-e-seguranca-de-ia/', 'Governança e segurança de IA'], ['/transformacao-digital/', 'Transformação digital'], ['/agentes-de-ia-para-empresas/', 'Agentes de IA para empresas'], ['/automacao-de-processos/', 'Automação de processos']],
   ctaH2: 'Vamos preparar a sua equipe para usar IA', ctaP: 'Conte quais áreas querem começar. A Roque Business Evolution responde pelo WhatsApp.',
 });
 
 export const governanca = servicePage({
   path: '/governanca-e-seguranca-de-ia/', og: 'governanca-de-ia', crumbName: 'Governança e segurança de IA',
-  title: 'Governança e Segurança de IA para Empresas | Roque',
+  title: 'Governança e Segurança de IA para Empresas | Roque Business Evolution',
   description: 'Governança e segurança de IA: avaliação de riscos, permissões, controle de acesso, trilhas de auditoria, testes e aprovação humana. Roque.',
   h1: 'Governança e segurança de IA para operar com controles, rastreabilidade e confiança',
   lead: 'A governança e a segurança de IA da Roque Business Evolution ajudam a sua empresa a implementar soluções de inteligência artificial com controles, rastreabilidade e critérios de qualidade definidos.',
@@ -303,13 +303,13 @@ export const governanca = servicePage({
     Q('A governança garante conformidade com a LGPD?', 'Ela apoia a proteção de dados com controles e orientações, mas não substitui assessoria jurídica nem auditoria independente.'),
     Q('Que controles um agente de IA deve ter?', 'Permissões e limites de execução, controle de acesso, registro das operações, testes e regras de aprovação humana para decisões de maior impacto.'),
   ],
-  related: [['/capacitacao-em-ia/', 'Capacitação em IA'], ['/agentes-de-ia/', 'Agentes de IA para empresas'], ['/transformacao-digital/', 'Transformação digital'], ['/desenvolvimento-de-software/', 'Desenvolvimento de software']],
+  related: [['/capacitacao-em-ia/', 'Capacitação em IA'], ['/agentes-de-ia-para-empresas/', 'Agentes de IA para empresas'], ['/transformacao-digital/', 'Transformação digital'], ['/software-sob-medida-e-sistemas-personalizados/', 'Desenvolvimento de software']],
   ctaH2: 'Vamos colocar controles na IA da sua empresa', ctaP: 'Conte onde a IA já é usada ou será usada. A Roque Business Evolution responde pelo WhatsApp.',
 });
 
 export const suporte = servicePage({
   path: '/suporte-e-evolucao-continua/', og: 'suporte-e-evolucao', crumbName: 'Suporte e evolução contínua',
-  title: 'Suporte e Evolução Contínua de Sites e Sistemas | Roque',
+  title: 'Suporte e Evolução Contínua de Sites e Sistemas | Roque Business Evolution',
   description: 'Suporte e evolução contínua: monitoramento, ajustes em automações e agentes de IA, atualização de SEO e relatórios de desempenho. Roque.',
   h1: 'Suporte e evolução contínua para as soluções da sua empresa seguirem úteis e estáveis',
   lead: 'O suporte e a evolução contínua da Roque Business Evolution acompanham o que foi implementado, como sites, automações, agentes de IA e sistemas, para que continuem úteis, estáveis e alinhados aos objetivos da empresa.',
@@ -327,14 +327,14 @@ export const suporte = servicePage({
     Q('Com que frequência recebo relatórios?', 'A periodicidade é combinada na contratação, junto com os indicadores acompanhados.'),
     Q('O suporte cobre sistemas que a Roque não desenvolveu?', 'Depende do caso. Avaliamos a viabilidade técnica e o escopo antes de assumir o suporte.'),
   ],
-  related: [['/criacao-de-sites/', 'Criação de sites'], ['/agentes-de-ia/', 'Agentes de IA para empresas'], ['/desenvolvimento-de-software/', 'Desenvolvimento de software'], ['/seo/', 'SEO e busca com IA']],
+  related: [['/criacao-de-sites-profissionais/', 'Criação de sites'], ['/agentes-de-ia-para-empresas/', 'Agentes de IA para empresas'], ['/software-sob-medida-e-sistemas-personalizados/', 'Desenvolvimento de software'], ['/agencia-de-seo-geo-e-aeo/', 'SEO e busca com IA']],
   ctaH2: 'Vamos cuidar para que as suas soluções sigam evoluindo', ctaP: 'Conte o que já está no ar e precisa de acompanhamento. A Roque Business Evolution responde pelo WhatsApp.',
 });
 
 // -------------------------------------------------------------- aplicações de agentes de IA (portfólio 5.9)
 export const iaWhats = servicePage({
   path: '/agentes-de-ia-para-whatsapp/', og: 'agentes-de-ia-whatsapp', crumbName: 'Agentes de IA para WhatsApp',
-  title: 'Agente de IA para WhatsApp: Atendimento Automático | Roque',
+  title: 'Agente de IA para WhatsApp: Atendimento Automático | Roque Business Evolution',
   description: 'Agente de IA para WhatsApp: atendimento automático com inteligência artificial, caixa de conversas e encaminhamento para pessoas. Roque.',
   h1: 'Agente de IA para WhatsApp: atendimento automático com inteligência artificial',
   lead: 'Um agente de IA para WhatsApp atende os seus clientes na hora, entende o que cada pessoa pergunta e responde com as informações da sua empresa, encaminhando a conversa para uma pessoa quando necessário. A Roque Business Evolution cria esse atendimento e também oferece o EngageBot.',
@@ -344,7 +344,7 @@ export const iaWhats = servicePage({
   sections: [
     { id: 'como-funciona', h2: 'Como funciona o atendimento automático com agente de IA no WhatsApp', html: `${p('O agente recebe a mensagem, identifica a intenção, busca a informação certa na base de conhecimento da empresa e responde. Se o caso pede uma pessoa, a conversa é encaminhada.')}${steps([['Mensagem do cliente', 'O cliente escreve no WhatsApp da empresa, como faria com uma pessoa.'], ['Entendimento', 'O agente identifica o que a pessoa quer.'], ['Resposta com o seu conteúdo', 'Responde com base no site, em documentos e no FAQ da empresa.'], ['Encaminhamento', 'Quando necessário, passa a conversa para a equipe.']])}` },
     { id: 'o-que-pode-fazer', h2: 'O que um agente de IA pode fazer no WhatsApp e no webchat', html: li(['Responder dúvidas frequentes sobre serviços, horários e processos.', 'Qualificar e classificar contatos.', 'Agendar e confirmar compromissos, conforme as integrações disponíveis.', 'Recuperar contatos e acompanhar oportunidades.', 'Encaminhar para atendentes humanos.', 'Registrar as conversas para consulta da equipe.']) },
-    { id: 'engagebot', h2: 'EngageBot: agente de IA para WhatsApp e site, pronto para usar', html: `${p('Para quem quer começar com um produto pronto, a Roque Business Evolution criou o ' + aEngage() + ': atendimento com inteligência artificial por WhatsApp e webchat, com caixa de conversas, resposta automática com detecção de intenção e agente que aprende com o site, PDFs, documentos e FAQ da empresa.')}${p('Para projetos sob medida, com integrações específicas, o trabalho é feito pela <a href="/agentes-de-ia/">agentes de IA</a>.')}` },
+    { id: 'engagebot', h2: 'EngageBot: agente de IA para WhatsApp e site, pronto para usar', html: `${p('Para quem quer começar com um produto pronto, a Roque Business Evolution criou o ' + aEngage() + ': atendimento com inteligência artificial por WhatsApp e webchat, com caixa de conversas, resposta automática com detecção de intenção e agente que aprende com o site, PDFs, documentos e FAQ da empresa.')}${p('Para projetos sob medida, com integrações específicas, o trabalho é feito pela <a href="/agentes-de-ia-para-empresas/">agentes de IA</a>.')}` },
     { id: 'cuidados', h2: 'Cuidados com o agente de IA para WhatsApp: limites, privacidade e qualidade', html: `${li(['Limites claros do que o agente pode responder e executar.', 'Encaminhamento para uma pessoa em casos sensíveis.', 'Proteção de dados e adequação à LGPD, conforme o escopo.', 'Monitoramento de qualidade, erros, custos e desempenho.'])}` },
   ],
   faq: [
@@ -354,13 +354,13 @@ export const iaWhats = servicePage({
     Q('Qual a diferença entre o EngageBot e um agente sob medida?', 'O EngageBot é um produto pronto de atendimento com IA. O agente sob medida é um projeto desenhado para os sistemas e processos específicos da empresa.'),
     Q('O agente aprende com o meu site?', 'Sim. O agente pode aprender com o site, PDFs, documentos e o FAQ da empresa, para responder de forma coerente com o seu negócio.'),
   ],
-  related: [['/agentes-de-ia/', 'Agentes de IA para empresas'], ['/agentes-de-ia-para-vendas/', 'Agentes de IA para vendas'], ['/agentes-de-ia-para-suporte/', 'Agentes de IA para suporte'], ['/automacao-de-processos/', 'Automação de processos']],
+  related: [['/agentes-de-ia-para-empresas/', 'Agentes de IA para empresas'], ['/agentes-de-ia-para-vendas/', 'Agentes de IA para vendas'], ['/agentes-de-ia-para-suporte/', 'Agentes de IA para suporte'], ['/automacao-de-processos/', 'Automação de processos']],
   ctaH2: 'Vamos colocar um agente de IA para atender no seu WhatsApp', ctaP: 'Conte como é o atendimento hoje. A Roque Business Evolution responde pelo WhatsApp.',
 });
 
 export const iaVendas = servicePage({
   path: '/agentes-de-ia-para-vendas/', og: 'agentes-de-ia-vendas', crumbName: 'Agentes de IA para vendas',
-  title: 'Agente de IA para Vendas e Qualificação de Leads | Roque',
+  title: 'Agente de IA para Vendas e Qualificação de Leads | Roque Business Evolution',
   description: 'Agente de IA para vendas: qualificação de leads, assistente comercial, follow-up e recuperação de contatos integrados ao CRM. Roque.',
   h1: 'Agente de IA para vendas: qualifique leads e acompanhe oportunidades sem deixar nenhuma parada',
   lead: 'Um agente de IA para vendas conversa com os contatos que chegam à sua empresa, qualifica leads, responde dúvidas comerciais e acompanha oportunidades, integrado ao CRM e à agenda. A Roque Business Evolution projeta e implanta esses agentes dentro das regras do seu processo comercial.',
@@ -378,13 +378,13 @@ export const iaVendas = servicePage({
     Q('Dá para integrar o agente com o meu CRM?', 'Sim, conforme as integrações disponíveis na ferramenta. Fazemos a integração com CRMs, agendas e APIs.'),
     Q('Como o agente evita prometer o que a empresa não oferece?', 'Com uma base de conhecimento oficial, regras sobre o que pode ser dito e encaminhamento para uma pessoa em casos de dúvida.'),
   ],
-  related: [['/crm-e-vendas/', 'CRM e vendas'], ['/agentes-de-ia-para-whatsapp/', 'Agentes de IA para WhatsApp'], ['/agentes-de-ia/', 'Agentes de IA para empresas'], ['/marketing-digital-e-midia-paga/', 'Marketing digital e mídia paga']],
+  related: [['/crm-e-vendas/', 'CRM e vendas'], ['/agentes-de-ia-para-whatsapp/', 'Agentes de IA para WhatsApp'], ['/agentes-de-ia-para-empresas/', 'Agentes de IA para empresas'], ['/marketing-digital-e-midia-paga/', 'Marketing digital e mídia paga']],
   ctaH2: 'Vamos colocar um agente de IA para apoiar as suas vendas', ctaP: 'Conte como os leads chegam hoje. A Roque Business Evolution responde pelo WhatsApp.',
 });
 
 export const iaSuporte = servicePage({
   path: '/agentes-de-ia-para-suporte/', og: 'agentes-de-ia-suporte', crumbName: 'Agentes de IA para suporte',
-  title: 'Agente de IA para Suporte, Pós-Venda e Onboarding | Roque',
+  title: 'Agente de IA para Suporte, Pós-Venda e Onboarding | Roque Business Evolution',
   description: 'Agente de IA para suporte e pós-venda: respostas com a base de conhecimento da empresa, onboarding de clientes e equipes, e escalonamento humano.',
   h1: 'Agente de IA para suporte, pós-venda e onboarding com a base de conhecimento da sua empresa',
   lead: 'Um agente de IA para suporte responde dúvidas dos clientes e das equipes com base nos documentos da própria empresa, acompanha o pós-venda e apoia o onboarding, escalando para uma pessoa quando o caso exige. A Roque Business Evolution projeta esses agentes com limites e permissões definidos.',
@@ -402,7 +402,7 @@ export const iaSuporte = servicePage({
     Q('O agente funciona para a equipe interna também?', 'Sim. Agentes internos apoiam as equipes com consultas a procedimentos, políticas e documentos da empresa.'),
     Q('Como a empresa acompanha a qualidade das respostas?', 'Pelo registro das conversas e por indicadores como taxa de resolução, encaminhamentos para pessoas, erros e custo por interação.'),
   ],
-  related: [['/agentes-de-ia-para-whatsapp/', 'Agentes de IA para WhatsApp'], ['/governanca-e-seguranca-de-ia/', 'Governança e segurança de IA'], ['/agentes-de-ia/', 'Agentes de IA para empresas'], ['/reputacao-digital/', 'Reputação digital']],
+  related: [['/agentes-de-ia-para-whatsapp/', 'Agentes de IA para WhatsApp'], ['/governanca-e-seguranca-de-ia/', 'Governança e segurança de IA'], ['/agentes-de-ia-para-empresas/', 'Agentes de IA para empresas'], ['/agencia-de-reputacao-digital/', 'Reputação digital']],
   ctaH2: 'Vamos colocar um agente de IA para apoiar o seu suporte', ctaP: 'Conte onde o suporte demora mais hoje. A Roque Business Evolution responde pelo WhatsApp.',
 });
 

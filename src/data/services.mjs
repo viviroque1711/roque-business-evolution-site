@@ -13,10 +13,10 @@ export const SERVICE_GROUPS = [
   {
     id: 'presenca', name: 'Presença digital e visibilidade',
     items: [
-      { href: '/criacao-de-sites/', label: 'Criação de sites profissionais', short: 'Sites profissionais com SEO, GEO, design responsivo e foco em conversão.' },
-      { href: '/seo/', label: 'Agência de SEO', short: 'Palavras-chave, SEO técnico, conteúdo e SEO local.' },
+      { href: '/criacao-de-sites-profissionais/', label: 'Criação de sites profissionais', short: 'Sites profissionais com SEO, GEO, design responsivo e foco em conversão.' },
+      { href: '/agencia-de-seo-geo-e-aeo/', label: 'Agência de SEO, GEO e AEO', short: 'Palavras-chave, SEO técnico, conteúdo e SEO local.' },
       { href: '/pesquisa-de-palavras-chave/', label: 'Pesquisa de palavras-chave', short: 'Intenção de busca, contexto semântico e mapa por página.' },
-      { href: '/geo-aeo/', label: 'GEO e SEO para IA', short: 'Conteúdo claro para ChatGPT, Gemini e outras IAs.' },
+      { href: '/geo-e-seo-para-ia/', label: 'GEO e SEO para IA', short: 'Conteúdo claro para ChatGPT, Gemini e outras IAs.' },
       { href: '/marketing-de-conteudo/', label: 'Marketing de conteúdo', short: 'Estratégia editorial e autoridade temática.' },
       { href: '/branding-e-identidade-digital/', label: 'Branding e identidade digital', short: 'Posicionamento, identidade visual e tom de voz.' },
     ],
@@ -26,15 +26,15 @@ export const SERVICE_GROUPS = [
     items: [
       { href: '/marketing-digital-e-midia-paga/', label: 'Marketing digital e mídia paga', short: 'Campanhas no Google Ads e na Meta Ads, funis e mensuração.' },
       { href: '/crm-e-vendas/', label: 'CRM e vendas', short: 'Funil de vendas, CRM e automação de follow-ups.' },
-      { href: '/reputacao-digital/', label: 'Reputação digital', short: 'Avaliações, feedback, fidelização e reativação.' },
+      { href: '/agencia-de-reputacao-digital/', label: 'Agência de reputação digital', short: 'Avaliações, feedback, fidelização e reativação.' },
     ],
   },
   {
     id: 'ia-software', name: 'IA, automação, software e dados',
     items: [
-      { href: '/agentes-de-ia/', label: 'Agentes de IA', short: 'Agentes de inteligência artificial e automação.' },
+      { href: '/agentes-de-ia-para-empresas/', label: 'Agentes de IA para empresas', short: 'Agentes de inteligência artificial e automação.' },
       { href: '/automacao-de-processos/', label: 'Automação de processos', short: 'Fluxos e integrações que eliminam tarefas repetitivas.' },
-      { href: '/desenvolvimento-de-software/', label: 'Software sob medida', short: 'Sistemas personalizados, MVPs, dashboards e integrações.' },
+      { href: '/software-sob-medida-e-sistemas-personalizados/', label: 'Software sob medida e sistemas personalizados', short: 'Sistemas personalizados, MVPs, dashboards e integrações.' },
       { href: '/desenvolvimento-de-aplicativos/', label: 'Desenvolvimento de aplicativos', short: 'Apps Android e iOS, PWA e aplicativos web integrados ao seu sistema.' },
       { href: '/dados-e-business-intelligence/', label: 'Dados e business intelligence', short: 'Dashboards, indicadores e relatórios automáticos.' },
     ],
@@ -47,7 +47,7 @@ export const AI_APPS = [
   { href: '/agentes-de-ia-para-whatsapp/', label: 'Agente de IA para WhatsApp' },
   { href: '/agentes-de-ia-para-vendas/', label: 'Agente de IA para vendas' },
   { href: '/agentes-de-ia-para-suporte/', label: 'Agente de IA para suporte' },
-  { href: '/saas/', label: 'SaaS e plataformas' },
+  { href: '/desenvolvimento-de-saas-e-plataformas/', label: 'Desenvolvimento de SaaS e plataformas' },
 ];
 
 // Produtos (links externos: o EngageBot e o Aurora Premium têm site próprio)

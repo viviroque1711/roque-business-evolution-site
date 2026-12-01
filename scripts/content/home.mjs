@@ -22,10 +22,10 @@ const gold = (text, msg = ORC) => `<a class="btn gold" href="${wa(msg)}" rel="no
 const TERMOS = [
   // Decisão de 22/10/2026 (Planejador de palavras-chave + Google Trends): a home é dona de "empresa de desenvolvimento de
   // software" (o primeiro termo aponta para a própria página); os outros levam à página dona de cada busca.
-  ['#empresa', 'Empresa de desenvolvimento de software'],
-  ['/criacao-de-sites/', 'Criação de sites profissionais'],
-  ['/desenvolvimento-de-software/', 'Software sob medida e sistemas personalizados'],
-  ['/seo/', 'SEO, GEO e AEO'],
+  ['/empresa-de-desenvolvimento-de-software/', 'Empresa de desenvolvimento de software'],
+  ['/criacao-de-sites-profissionais/', 'Criação de sites profissionais'],
+  ['/software-sob-medida-e-sistemas-personalizados/', 'Software sob medida e sistemas personalizados'],
+  ['/agencia-de-seo-geo-e-aeo/', 'Agência de SEO, GEO e AEO'],
 ];
 const I = {
   site: '<rect x="4" y="8" width="38" height="28" rx="3" fill="none" stroke="#A87000" stroke-width="2"/><circle cx="12" cy="15" r="2.5" fill="#A87000"/>',
@@ -40,21 +40,21 @@ const I = {
   td: '<path d="M10 34V20M18 34V14M26 34V22M34 34V10" stroke="#A87000" stroke-width="3"/>',
 };
 const ANEL = [
-  ['/criacao-de-sites/', 'site', 'Criação de sites', 'Site institucional, rápido e pronto para o Google'],
-  ['/criacao-de-sites/', 'lp', 'Site profissional e landing page', 'Páginas que transformam visita em contato'],
-  ['/desenvolvimento-de-software/', 'code', 'Software sob medida', 'Do MVP ao sistema em produção'],
-  ['/desenvolvimento-de-software/', 'sys', 'Sistemas personalizados', 'Feitos para o jeito que sua empresa trabalha'],
+  ['/criacao-de-sites-profissionais/', 'site', 'Criação de sites', 'Site institucional, rápido e pronto para o Google'],
+  ['/criacao-de-sites-profissionais/', 'lp', 'Site profissional e landing page', 'Páginas que transformam visita em contato'],
+  ['/software-sob-medida-e-sistemas-personalizados/', 'code', 'Software sob medida', 'Do MVP ao sistema em produção'],
+  ['/software-sob-medida-e-sistemas-personalizados/', 'sys', 'Sistemas personalizados', 'Feitos para o jeito que sua empresa trabalha'],
   ['/desenvolvimento-de-aplicativos/', 'app', 'Desenvolvimento de aplicativos', 'Apps Android e iOS, PWA e web'],
-  ['/saas/', 'saas', 'Plataformas SaaS', 'Sistemas multiempresa com assinatura'],
-  ['/seo/', 'seo', 'Agência de SEO', 'Sua empresa encontrada no Google'],
-  ['/geo-aeo/', 'geo', 'GEO e SEO para IA', 'Clara para ChatGPT, Gemini e Claude'],
+  ['/desenvolvimento-de-saas-e-plataformas/', 'saas', 'Plataformas SaaS', 'Sistemas multiempresa com assinatura'],
+  ['/agencia-de-seo-geo-e-aeo/', 'seo', 'Agência de SEO', 'Sua empresa encontrada no Google'],
+  ['/geo-e-seo-para-ia/', 'geo', 'GEO e SEO para IA', 'Clara para ChatGPT, Gemini e Claude'],
   ['/automacao-de-processos/', 'auto', 'Automação de processos', 'Menos tarefa repetida, mais tempo para vender'],
   ['/transformacao-digital/', 'td', 'Transformação digital', 'Diagnóstico, plano e implantação'],
 ];
 const ETAPAS = [['Diagnóstico', 'Negócio, público e processos'], ['Pesquisa', 'Mercado e palavras-chave'], ['Arquitetura', 'Escopo e tecnologia'], ['Construção', 'Site, sistema e conteúdo'], ['Testes', 'Validação com você'], ['Publicação', 'No ar e monitorado'], ['Evolução', 'Indicadores e melhorias']];
 
 const homeFaq = faq([
-  Q('O que é uma empresa de desenvolvimento de software?', 'É a empresa que cria sistemas, aplicativos, sites e integrações sob medida para o processo de outro negócio, do levantamento do que precisa ser feito ao software funcionando, com suporte depois da entrega. A Roque Business Evolution é uma empresa de desenvolvimento de software: faz <a href="/desenvolvimento-de-software/">software sob medida</a>, sistemas personalizados, <a href="/desenvolvimento-de-aplicativos/">aplicativos</a>, plataformas <a href="/saas/">SaaS</a>, integrações e sites, e mantém em produção o Aurora Premium e o EngageBot.'),
+  Q('O que é uma empresa de desenvolvimento de software?', 'É a empresa que cria sistemas, aplicativos, sites e integrações sob medida para o processo de outro negócio, do levantamento do que precisa ser feito ao software funcionando, com suporte depois da entrega. A Roque Business Evolution é uma empresa de desenvolvimento de software: faz <a href="/software-sob-medida-e-sistemas-personalizados/">software sob medida</a>, sistemas personalizados, <a href="/desenvolvimento-de-aplicativos/">aplicativos</a>, plataformas <a href="/desenvolvimento-de-saas-e-plataformas/">SaaS</a>, integrações e sites, e mantém em produção o Aurora Premium e o EngageBot.'),
   Q('O que faz uma empresa de desenvolvimento de software?', 'Entende o processo do cliente, define o escopo, desenha a arquitetura, programa, testa, publica e continua evoluindo o sistema. Na Roque Business Evolution, esse caminho tem sete etapas, do diagnóstico à evolução contínua, e você aprova cada uma. Veja a <a href="/metodologia/">metodologia</a>.'),
   Q('Quanto custa contratar uma empresa de desenvolvimento de software?', 'Depende do tamanho do sistema, das integrações e do prazo: um sistema simples custa bem menos que uma plataforma com várias áreas e integrações. Na Roque Business Evolution, o valor chega por escrito depois do diagnóstico, separado por etapa, e você aprova cada entrega antes de seguir.'),
   Q('Quanto tempo leva para desenvolver um software?', 'Depende do escopo. Começar por um MVP, a primeira versão com o essencial, coloca o sistema em uso mais cedo e deixa o restante para as versões seguintes. Na Roque Business Evolution, o prazo de cada etapa vem por escrito na proposta, antes de o projeto começar.'),
@@ -90,7 +90,7 @@ const ProfessionalService = {
 };
 export const home = {
   path: '/', og: 'home',
-  title: 'Empresa de Desenvolvimento de Software e Criação de Sites | Roque',
+  title: 'Sites Profissionais, Software e SEO | Roque Business Evolution',
   description: 'Empresa de desenvolvimento de software e criação de sites profissionais, com SEO, GEO e AEO, software sob medida e aplicativos. Peça orçamento à Roque.',
   themeColor: '#000000',
   css: V7('home.css'),
@@ -108,12 +108,12 @@ const servFaq = faq([
   Q('Quais serviços a Roque Business Evolution oferece?', 'Criação de sites profissionais, software sob medida, desenvolvimento de aplicativos, SEO, GEO e AEO, agentes de IA e automação, SaaS, transformação digital, marketing, CRM, dados e capacitação em IA. Esta página reúne os ' + SERVICES.length + ' serviços, e cada um tem página própria.'),
   Q('Como a Roque Business Evolution trabalha?', 'Em sete fases: diagnóstico, pesquisa e estratégia, arquitetura da solução, implementação, testes e validação, publicação e operação, e mensuração e evolução. Veja a <a href="/metodologia/">metodologia</a>.'),
   Q('Como são contratados os serviços?', 'Em projetos fechados, serviços recorrentes, consultoria especializada ou projetos híbridos. A proposta discrimina implantação, mensalidade, ferramentas de terceiros, infraestrutura, mídia paga e suporte. Veja <a href="/como-contratar/">como contratar</a>.'),
-  Q('Por onde começar?', 'Pelo <a href="/diagnostico/">diagnóstico digital e de IA</a>, que mostra onde há ganho possível e quais serviços fazem sentido.'),
+  Q('Por onde começar?', 'Pelo <a href="/diagnostico-digital-e-de-ia/">diagnóstico digital e de IA</a>, que mostra onde há ganho possível e quais serviços fazem sentido.'),
   Q('A Roque Business Evolution garante resultados?', 'Não garantimos posições no Google, citações em IA nem resultados financeiros sem condições objetivas definidas em contrato. Os resultados dependem de mercado, concorrência, investimento, dados e execução.'),
 ], { pagePath: '/servicos/' });
 export const servicos = {
   path: '/servicos/', og: 'servicos',
-  title: 'Serviços: Sites, Software, Aplicativos e SEO | Roque',
+  title: 'Serviços: Sites, Software, Aplicativos e SEO | Roque Business Evolution',
   description: `Os ${SERVICES.length} serviços da Roque Business Evolution: criação de sites, software sob medida, aplicativos, SEO, GEO e AEO, agentes de IA, CRM e dados.`,
   body: `${hero(servCrumb, 'Serviços da Roque Business Evolution', 'A Roque Business Evolution é uma empresa de desenvolvimento de software e criação de sites que reúne serviços de sites, software, aplicativos, SEO, GEO e AEO, inteligência artificial e estratégia. São ' + SERVICES.length + ' serviços, cada um com página própria.', `<div class="btns">${btn('Falar no WhatsApp', 'Olá! Quero conhecer os serviços da Roque Business Evolution.')}</div>`)}
 <section class="sec white" id="lista" aria-labelledby="lista-h"><div class="wrap"><h2 id="lista-h">Os ${SERVICES.length} serviços de sites, software, aplicativos e SEO da Roque Business Evolution</h2>${servicosHtml}</div></section>

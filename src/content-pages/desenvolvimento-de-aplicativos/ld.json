@@ -57,6 +57,13 @@
    },
    "mainEntity": {
     "@id": "https://roquebusinessevolution.com/desenvolvimento-de-aplicativos/#service"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://roquebusinessevolution.com/img/paginas/desenvolvimento-de-aplicativos-de-agendamento-para-celular-roque-business-evolution.webp",
+    "width": 1200,
+    "height": 800,
+    "caption": "Desenvolvimento de aplicativos: sistema e aplicativo ligados, nas telas do Aurora Premium com dados de exemplo."
    }
   },
   {
@@ -72,7 +79,8 @@
     "@type": "Country",
     "name": "Brasil"
    },
-   "url": "https://roquebusinessevolution.com/desenvolvimento-de-aplicativos/"
+   "url": "https://roquebusinessevolution.com/desenvolvimento-de-aplicativos/",
+   "image": "https://roquebusinessevolution.com/img/paginas/desenvolvimento-de-aplicativos-de-agendamento-para-celular-roque-business-evolution.webp"
   },
   {
    "@type": "BreadcrumbList",

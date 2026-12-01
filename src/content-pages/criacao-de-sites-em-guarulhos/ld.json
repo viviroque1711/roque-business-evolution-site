@@ -57,6 +57,13 @@
    },
    "mainEntity": {
     "@id": "https://roquebusinessevolution.com/criacao-de-sites-em-guarulhos/#service"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://roquebusinessevolution.com/img/paginas/criacao-de-sites-em-guarulhos-para-empresas-roque-business-evolution.webp",
+    "width": 1200,
+    "height": 800,
+    "caption": "Criação de sites em Guarulhos pela Roque Business Evolution, com atendimento na sua empresa."
    }
   },
   {
@@ -82,7 +89,8 @@
      "name": "São Paulo"
     }
    ],
-   "url": "https://roquebusinessevolution.com/criacao-de-sites-em-guarulhos/"
+   "url": "https://roquebusinessevolution.com/criacao-de-sites-em-guarulhos/",
+   "image": "https://roquebusinessevolution.com/img/paginas/criacao-de-sites-em-guarulhos-para-empresas-roque-business-evolution.webp"
   },
   {
    "@type": "BreadcrumbList",

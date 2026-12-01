@@ -151,6 +151,9 @@
 @media (max-width: 899px) { .cm3 { height: 420px; } }
 .cm-conv .w { display: flex; flex-direction: column; justify-content: center; gap: 14px; }
 
+/* sete etapas: quatro por linha no desktop, sem a linha de ligacao entre linhas */
+@media (min-width: 900px) { .k3-flow[style*="--n:7"] { grid-template-columns: repeat(4, minmax(0, 1fr)); row-gap: 1.8rem; } .k3-flow[style*="--n:7"] li:nth-child(4)::after { display: none; } }
+
 /* APARELHOS (devices.mjs): notebook e celular realistas, sem marca, com a interface montando em câmera lenta */
 .dv-scene { --cyc: 13s; contain: layout style; position: relative; width: 100%; aspect-ratio: 1.18; perspective: 1500px; isolation: isolate; }
 .dv-scene.focus-phone { aspect-ratio: 1.05; }

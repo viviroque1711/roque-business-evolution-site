@@ -45,7 +45,7 @@ export const proposito = infoPage({
 // ------------------------------------------------------------------ PME
 export const pme = infoPage({
   path: '/para-pequenas-e-medias-empresas/', og: 'pme', crumbName: 'Para pequenas e médias empresas',
-  title: 'Soluções para Pequenas e Médias Empresas (PME) | Roque',
+  title: 'Soluções para Pequenas e Médias Empresas (PME) | Roque Business Evolution',
   description: 'Tecnologia, IA e gestão para pequenas e médias empresas: organizar processos, automatizar tarefas, atender melhor e acompanhar indicadores. Roque.',
   h1: 'Tecnologia e inteligência artificial para pequenas e médias empresas crescerem com organização',
   lead: 'A Roque Business Evolution ajuda pequenas e médias empresas (PME) a organizar processos, automatizar tarefas repetitivas, atender melhor e acompanhar os números do negócio, com soluções práticas e no tamanho de cada operação.',
@@ -63,14 +63,14 @@ export const pme = infoPage({
       '<b>Processos.</b> <a href="/transformacao-digital/">Consultoria de transformação digital</a> para mapear, documentar e estruturar a operação.',
       '<b>Automação.</b> <a href="/automacao-de-processos/">Automação de processos</a> para eliminar tarefas manuais e integrar ferramentas.',
       '<b>Atendimento.</b> <a href="/agentes-de-ia-para-whatsapp/">Agente de IA para WhatsApp</a> e o <a href="' + ENGAGEBOT + '" rel="noopener">EngageBot</a>.',
-      '<b>Presença digital.</b> <a href="/criacao-de-sites/">Criação de sites</a> com <a href="/seo/">SEO</a> para ser encontrado por novos clientes.',
+      '<b>Presença digital.</b> <a href="/criacao-de-sites-profissionais/">Criação de sites</a> com <a href="/agencia-de-seo-geo-e-aeo/">SEO</a> para ser encontrado por novos clientes.',
       '<b>Vendas.</b> <a href="/crm-e-vendas/">CRM e funil de vendas</a> para não perder oportunidades.',
       '<b>Indicadores.</b> <a href="/dados-e-business-intelligence/">Dashboards simples e práticos</a> para decidir com dados.',
     ]) },
     { id: 'servico', h2: 'Para pequenas e médias empresas de serviço: o Aurora Premium', html: `${p('Para salões, barbearias, clínicas, spas e pet shops, a Roque Business Evolution criou o ' + aAurora() + ', sistema de agendamento e gestão com agenda online, clientes, financeiro e estoque na mesma plataforma.')}` },
-    { id: 'preparar', h2: 'Preparar pequenas e médias empresas para crescer de forma sustentável', html: `${p('Crescer sem estrutura costuma gerar mais problemas do que resultados. O objetivo é construir uma base: processos escaláveis, tecnologia adequada ao tamanho da empresa e governança básica.')}${p('O primeiro passo é o <a href="/diagnostico/">diagnóstico</a>, que identifica os principais gargalos e as prioridades.')}` },
+    { id: 'preparar', h2: 'Preparar pequenas e médias empresas para crescer de forma sustentável', html: `${p('Crescer sem estrutura costuma gerar mais problemas do que resultados. O objetivo é construir uma base: processos escaláveis, tecnologia adequada ao tamanho da empresa e governança básica.')}${p('O primeiro passo é o <a href="/diagnostico-digital-e-de-ia/">diagnóstico</a>, que identifica os principais gargalos e as prioridades.')}` },
   ],
-  related: [['/diagnostico/', 'Diagnóstico digital e de IA'], ['/como-contratar/', 'Como contratar'], ['/metodologia/', 'Metodologia de trabalho'], ['/servicos/', 'Todos os serviços']],
+  related: [['/diagnostico-digital-e-de-ia/', 'Diagnóstico digital e de IA'], ['/como-contratar/', 'Como contratar'], ['/metodologia/', 'Metodologia de trabalho'], ['/servicos/', 'Todos os serviços']],
   faq: [
     Q('Minha empresa é pequena. A Roque Business Evolution atende?', 'Sim. O compromisso da Roque é levar tecnologia e gestão de alto nível para pequenas e médias empresas, com soluções no tamanho de cada operação.'),
     Q('Por onde uma PME deve começar a se organizar?', 'Pelo diagnóstico: entender os processos, os gargalos e as prioridades. Depois vêm as ações de maior impacto, como organizar processos, automatizar tarefas repetitivas e acompanhar indicadores.'),
@@ -83,23 +83,23 @@ export const pme = infoPage({
 // ------------------------------------------------------------------ GRANDES EMPRESAS
 export const enterprise = infoPage({
   path: '/para-grandes-empresas/', og: 'enterprise', crumbName: 'Para grandes empresas',
-  title: 'Transformação Digital e Governança para Grandes Empresas | Roque',
+  title: 'Transformação Digital e Governança para Grandes Empresas | Roque Business Evolution',
   description: 'Transformação digital, PMO, governança, integração de sistemas e IA para grandes empresas, com agilidade e robustez. Roque Business Evolution.',
   h1: 'Transformação digital, governança e inteligência artificial para grandes empresas',
   lead: 'A Roque Business Evolution apoia grandes empresas em transformação digital, governança de portfólio e projetos (PMO), integração de sistemas e adoção responsável de IA, com agilidade sem perder a robustez de uma operação complexa.',
   msg: 'Olá! Quero conversar sobre transformação digital e governança para a minha empresa.',
   sections: [
     { id: 'governanca', h2: 'Governança, PMO e gestão de portfólio para grandes empresas', html: `${p('Em organizações complexas, a governança dá visibilidade e prioridade ao que gera valor. É uma área que a fundadora, <a href="https://viviroque.com.br/">Viviane Roque</a>, conhece de perto: atuou no PMO de projetos de grande porte.')}${li(['Estruturas de PMO e de PMO ágil.', 'Visibilidade do portfólio e priorização baseada em valor.', 'Gestão de riscos e de dependências.', 'Dashboards executivos de projetos e iniciativas.'])}` },
-    { id: 'transformacao', h2: 'Transformação digital e integração de sistemas para grandes empresas', html: `${li(['Digitalização de processos e modernização de sistemas legados.', 'Arquitetura de soluções escaláveis e integrações por APIs.', 'Integração entre sistemas corporativos, como ERP, CRM e BI, para eliminar silos e duplicidades.', 'Automação de ponta a ponta, com <a href="/automacao-de-processos/">automação de processos</a> e <a href="/agentes-de-ia/">agentes de IA</a>.'])}${p('Veja a <a href="/transformacao-digital/">consultoria de transformação digital</a> e o <a href="/desenvolvimento-de-software/">desenvolvimento de software</a>.')}` },
+    { id: 'transformacao', h2: 'Transformação digital e integração de sistemas para grandes empresas', html: `${li(['Digitalização de processos e modernização de sistemas legados.', 'Arquitetura de soluções escaláveis e integrações por APIs.', 'Integração entre sistemas corporativos, como ERP, CRM e BI, para eliminar silos e duplicidades.', 'Automação de ponta a ponta, com <a href="/automacao-de-processos/">automação de processos</a> e <a href="/agentes-de-ia-para-empresas/">agentes de IA</a>.'])}${p('Veja a <a href="/transformacao-digital/">consultoria de transformação digital</a> e o <a href="/software-sob-medida-e-sistemas-personalizados/">desenvolvimento de software</a>.')}` },
     { id: 'eficiencia', h2: 'Eficiência operacional e agilidade em escala para grandes empresas', html: `${li(['Mapeamento de processos atuais e futuros, identificação de desperdícios e de gargalos.', 'Frameworks ágeis em escala, como SAFe e Scrum, com treinamento e acompanhamento.', 'KPIs, <a href="/dados-e-business-intelligence/">dashboards e analytics</a> para decisões baseadas em dados.', 'Governança e segurança para adoção de IA. Veja a <a href="/governanca-e-seguranca-de-ia/">governança e segurança de IA</a>.'])}` },
     { id: 'abordagem', h2: 'Abordagem em fases para a transformação em grandes empresas', html: `${p('Toda iniciativa segue a <a href="/metodologia/">metodologia de sete fases</a> da Roque Business Evolution, do diagnóstico à evolução contínua, com critérios de aceite, indicadores e responsabilidades definidos desde o início.')}` },
   ],
-  related: [['/diagnostico/', 'Diagnóstico digital e de IA'], ['/metodologia/', 'Metodologia de trabalho'], ['/como-contratar/', 'Como contratar'], ['/servicos/', 'Todos os serviços']],
+  related: [['/diagnostico-digital-e-de-ia/', 'Diagnóstico digital e de IA'], ['/metodologia/', 'Metodologia de trabalho'], ['/como-contratar/', 'Como contratar'], ['/servicos/', 'Todos os serviços']],
   faq: [
     Q('A Roque Business Evolution atende grandes empresas?', 'Sim. A fundadora tem experiência em operações de grande porte, incluindo PMO de projetos de arenas da Copa de 2014, e a empresa atua com governança, transformação digital e integração de sistemas.'),
     Q('O que é PMO?', 'PMO (Project Management Office) é o escritório que padroniza e acompanha a gestão de projetos e do portfólio de uma organização, dando visibilidade, priorização e controle.'),
     Q('Vocês trabalham com metodologias ágeis?', 'Sim, incluindo frameworks ágeis em escala como SAFe e Scrum, com treinamento, rituais estruturados e métricas de agilidade.'),
-    Q('Como começa um projeto em uma grande empresa?', 'Pelo <a href="/diagnostico/">diagnóstico</a>: entrevistas, análise de processos e sistemas e identificação de ganhos rápidos, seguido de arquitetura, plano e roteiro de implementação.'),
+    Q('Como começa um projeto em uma grande empresa?', 'Pelo <a href="/diagnostico-digital-e-de-ia/">diagnóstico</a>: entrevistas, análise de processos e sistemas e identificação de ganhos rápidos, seguido de arquitetura, plano e roteiro de implementação.'),
   ],
   ctaH2: 'Vamos conversar sobre a transformação da sua organização', ctaP: 'Conte o escopo e os desafios. A Roque Business Evolution responde pelo WhatsApp.',
 });
@@ -144,7 +144,7 @@ export const metodologia = infoPage({
       'Governança, segurança e supervisão humana proporcionais ao risco.',
     ]) },
   ],
-  related: [['/diagnostico/', 'Diagnóstico'], ['/como-contratar/', 'Como contratar'], ['/servicos/', 'Todos os serviços'], ['/proposito-e-impacto/', 'Propósito e impacto']],
+  related: [['/diagnostico-digital-e-de-ia/', 'Diagnóstico'], ['/como-contratar/', 'Como contratar'], ['/servicos/', 'Todos os serviços'], ['/proposito-e-impacto/', 'Propósito e impacto']],
   faq: [
     Q('Quanto tempo dura cada fase da metodologia?', 'Depende do projeto. O prazo de cada fase é definido na proposta, a partir do escopo, das integrações e das validações necessárias.'),
     Q('O que acontece depois da publicação?', 'Entram a operação e a evolução: monitoramento, acompanhamento de indicadores e melhorias priorizadas. Veja o <a href="/suporte-e-evolucao-continua/">suporte e evolução contínua</a>.'),
@@ -164,9 +164,9 @@ export const contratar = infoPage({
   sections: [
     { id: 'modalidades', h2: 'As quatro modalidades de contratação', html: `${group('Projetos fechados', p('Indicados para sites, landing pages, auditorias, integrações, MVPs e implantações com escopo e prazo definidos.'))}${group('Serviços recorrentes', p('Indicados para SEO, conteúdo, suporte, manutenção, monitoramento, gestão de campanhas e evolução de automações.'))}${group('Consultoria especializada', p('Indicada para diagnóstico, planejamento estratégico, arquitetura de soluções, governança e orientação executiva.'))}${group('Projetos híbridos de tecnologia e operação', p('Combinam implantação inicial, uso de software, integrações e acompanhamento contínuo, conforme o contrato.'))}` },
     { id: 'proposta', h2: 'O que a proposta de contratação detalha', html: `${p('A proposta comercial discrimina tudo o que influencia o investimento, para que não haja surpresa.')}${cols(['Implantação e mensalidade.', 'Limites de utilização.', 'Ferramentas de terceiros e infraestrutura.', 'Mídia paga, quando houver.', 'Suporte e níveis de serviço.', 'Entregáveis e critérios de aceite.', 'Condições para alterações de escopo.', 'Propriedade intelectual e responsabilidades.'])}${note('Verbas de mídia, licenças e custos de terceiros são especificados separadamente dos honorários da agência.')}` },
-    { id: 'passos', h2: 'Como contratar: do primeiro contato à proposta', html: steps([['Primeiro contato', 'Você fala com a Roque Business Evolution pelo WhatsApp e conta o seu momento.'], ['Diagnóstico', 'Entendemos negócio, objetivos e prioridades. Veja o <a href="/diagnostico/">diagnóstico</a>.'.replace(/<[^>]+>/g, '')], ['Proposta', 'Você recebe a proposta com escopo, prazos, entregáveis e condições.'], ['Início do projeto', 'Com a proposta aprovada, o trabalho começa pela fase de arquitetura da solução ou pela implementação, conforme o caso.']]) },
+    { id: 'passos', h2: 'Como contratar: do primeiro contato à proposta', html: steps([['Primeiro contato', 'Você fala com a Roque Business Evolution pelo WhatsApp e conta o seu momento.'], ['Diagnóstico', 'Entendemos negócio, objetivos e prioridades. Veja o <a href="/diagnostico-digital-e-de-ia/">diagnóstico</a>.'.replace(/<[^>]+>/g, '')], ['Proposta', 'Você recebe a proposta com escopo, prazos, entregáveis e condições.'], ['Início do projeto', 'Com a proposta aprovada, o trabalho começa pela fase de arquitetura da solução ou pela implementação, conforme o caso.']]) },
   ],
-  related: [['/diagnostico/', 'Diagnóstico digital e de IA'], ['/metodologia/', 'Metodologia de trabalho'], ['/servicos/', 'Todos os serviços'], ['/perguntas-frequentes/', 'Perguntas frequentes']],
+  related: [['/diagnostico-digital-e-de-ia/', 'Diagnóstico digital e de IA'], ['/metodologia/', 'Metodologia de trabalho'], ['/servicos/', 'Todos os serviços'], ['/perguntas-frequentes/', 'Perguntas frequentes']],
   faq: [
     Q('A Roque Business Evolution publica os preços dos serviços?', 'Não. Cada projeto tem escopo próprio, e a proposta é escrita para o seu caso, com todos os itens de investimento discriminados.'),
     Q('Existe contrato mínimo?', 'Depende da modalidade. Projetos fechados têm escopo e prazo definidos. Serviços recorrentes seguem as condições combinadas na proposta.'),
@@ -177,8 +177,8 @@ export const contratar = infoPage({
 
 // ------------------------------------------------------------------ DIAGNÓSTICO
 export const diagnostico = infoPage({
-  path: '/diagnostico/', og: 'diagnostico', crumbName: 'Diagnóstico',
-  title: 'Diagnóstico Digital e de IA para Empresas | Roque',
+  path: '/diagnostico-digital-e-de-ia/', og: 'diagnostico', crumbName: 'Diagnóstico',
+  title: 'Diagnóstico Digital e de IA para Empresas | Roque Business Evolution',
   description: 'Diagnóstico de maturidade digital e de IA: mapeamento de processos, gargalos, oportunidades de automação e plano de ação. Roque Business Evolution.',
   h1: 'Diagnóstico digital e de IA: o primeiro passo para modernizar a sua empresa',
   lead: 'O diagnóstico digital e de IA da Roque Business Evolution mostra onde a sua empresa está, onde há ganho possível e por onde começar: mapeia processos, gargalos e oportunidades de automação e entrega um plano de ação com prioridades.',
@@ -208,13 +208,13 @@ export const produtos = infoPage({
   sections: [
     { id: 'aurora', h2: 'Aurora Premium: sistema de agendamento e gestão para negócios de serviço', html: `${p('O Aurora Premium é um sistema de agendamento e gestão para salões, barbearias, clínicas, spas e pet shops, lançado em 2025 e desenvolvido pela Roque Business Evolution. Reúne agenda online, clientes, financeiro e estoque na mesma plataforma.')}<div class="btns"><a class="btn" href="${AURORA}" rel="noopener">Conhecer o Aurora Premium</a></div>` },
     { id: 'engagebot', h2: 'EngageBot: atendimento com inteligência artificial no WhatsApp e no site', html: `${p('O EngageBot responde clientes no WhatsApp e no site, aprende com o conteúdo da empresa e organiza as conversas em uma caixa única. É o produto de atendimento com IA da Roque Business Evolution.')}<div class="btns"><a class="btn" href="${ENGAGEBOT}" rel="noopener">Conhecer o EngageBot</a></div>${p('Entenda <a href="/engagebot/">como o EngageBot funciona</a> e veja o <a href="/agentes-de-ia-para-whatsapp/">agente de IA para WhatsApp</a> sob medida.')}` },
-    { id: 'saas', h2: 'Produtos SaaS: Aurora Premium e EngageBot, criados e operados pela Roque Business Evolution', html: `${p('Os dois produtos são plataformas SaaS multiempresa: várias empresas usam o mesmo sistema, com os dados separados. Essa experiência de criar e operar plataformas está disponível para projetos de clientes. Veja o <a href="/saas/">desenvolvimento de SaaS</a>.')}` },
+    { id: 'saas', h2: 'Produtos SaaS: Aurora Premium e EngageBot, criados e operados pela Roque Business Evolution', html: `${p('Os dois produtos são plataformas SaaS multiempresa: várias empresas usam o mesmo sistema, com os dados separados. Essa experiência de criar e operar plataformas está disponível para projetos de clientes. Veja o <a href="/desenvolvimento-de-saas-e-plataformas/">desenvolvimento de SaaS</a>.')}` },
   ],
-  related: [['/saas/', 'Desenvolvimento de SaaS'], ['/agentes-de-ia/', 'Agentes de IA para empresas'], ['/desenvolvimento-de-software/', 'Desenvolvimento de software'], ['/sobre/', 'Sobre a Roque Business Evolution']],
+  related: [['/desenvolvimento-de-saas-e-plataformas/', 'Desenvolvimento de SaaS'], ['/agentes-de-ia-para-empresas/', 'Agentes de IA para empresas'], ['/software-sob-medida-e-sistemas-personalizados/', 'Desenvolvimento de software'], ['/sobre/', 'Sobre a Roque Business Evolution']],
   faq: [
     Q('A Roque Business Evolution tem produtos próprios?', 'Sim. O Aurora Premium, sistema de agendamento e gestão, e o EngageBot, atendimento com IA no WhatsApp e no site.'),
     Q('O lembrete de agendamento do Aurora Premium é cobrado à parte?', 'Não. O lembrete de agendamento já vem incluído no Aurora Premium, e o EngageBot é o atendimento com IA para conversar com o cliente.'),
-    Q('Posso contratar a Roque para criar uma plataforma SaaS minha?', 'Sim. A Roque Business Evolution faz o <a href="/saas/">desenvolvimento de SaaS</a> e de plataformas multiempresa sob medida.'),
+    Q('Posso contratar a Roque para criar uma plataforma SaaS minha?', 'Sim. A Roque Business Evolution faz o <a href="/desenvolvimento-de-saas-e-plataformas/">desenvolvimento de SaaS</a> e de plataformas multiempresa sob medida.'),
   ],
   ctaH2: 'Vamos conversar sobre qual produto serve para você', ctaP: 'Conte o que você precisa. A Roque Business Evolution responde pelo WhatsApp.',
 });
@@ -228,14 +228,14 @@ const GF = [
     Q('A Roque Business Evolution tem cases e depoimentos?', 'Não publicamos cases nem depoimentos enquanto não houver casos reais autorizados pelos clientes. Preferimos não apresentar o que não podemos comprovar.'),
   ] },
   { id: 'ia', h2: 'Agentes de IA e automação', items: [
-    Q('O que são agentes de IA para empresas?', 'São assistentes de inteligência artificial que atendem clientes e executam tarefas nos sistemas da empresa, dentro das regras definidas. Veja os <a href="/agentes-de-ia/">agentes de IA para empresas</a>.'),
+    Q('O que são agentes de IA para empresas?', 'São assistentes de inteligência artificial que atendem clientes e executam tarefas nos sistemas da empresa, dentro das regras definidas. Veja os <a href="/agentes-de-ia-para-empresas/">agentes de IA para empresas</a>.'),
     Q('Posso ter um atendimento automático no WhatsApp?', 'Sim, com o <a href="/engagebot/">EngageBot</a> ou com um <a href="/agentes-de-ia-para-whatsapp/">agente de IA sob medida</a>.'),
     Q('É seguro usar IA na minha empresa?', 'Depende dos controles. Trabalhamos com permissões, limites, registro das operações e aprovação humana. Veja a <a href="/governanca-e-seguranca-de-ia/">governança e segurança de IA</a>.'),
   ] },
   { id: 'sites-seo', h2: 'Sites, SEO e buscas com IA', items: [
-    Q('A Roque Business Evolution cria sites?', 'Sim. A <a href="/criacao-de-sites/">criação de sites profissionais</a> já nasce com SEO técnico, conteúdo no HTML e design responsivo.'),
+    Q('A Roque Business Evolution cria sites?', 'Sim. A <a href="/criacao-de-sites-profissionais/">criação de sites profissionais</a> já nasce com SEO técnico, conteúdo no HTML e design responsivo.'),
     Q('Vocês garantem o primeiro lugar no Google?', 'Não. Ninguém pode garantir posição. O trabalho aumenta as chances com base técnica, conteúdo e autoridade, e acompanha os resultados.'),
-    Q('O que são GEO e AEO?', 'São formas de organizar a informação para buscas com IA e mecanismos de resposta. Veja <a href="/geo-aeo/">GEO e AEO</a>.'),
+    Q('O que são GEO e AEO?', 'São formas de organizar a informação para buscas com IA e mecanismos de resposta. Veja <a href="/geo-e-seo-para-ia/">GEO e AEO</a>.'),
     Q('Vocês prometem que a minha empresa aparece no ChatGPT?', 'Não. A exibição em respostas de IA depende de sistemas externos. O trabalho torna as informações mais claras e verificáveis.'),
   ] },
   { id: 'contratacao', h2: 'Contratação, preços e prazos', items: [
@@ -295,7 +295,7 @@ const TERMOS = [
 const glossCrumb = [{ name: 'Início', path: '/' }, { name: 'Glossário', path: '/glossario/' }];
 export const glossario = {
   path: '/glossario/', og: 'glossario',
-  title: 'Glossário de IA, SEO e Transformação Digital | Roque',
+  title: 'Glossário de IA, SEO e Transformação Digital | Roque Business Evolution',
   description: 'Glossário com os principais termos de inteligência artificial, SEO, GEO, AEO, automação, CRM, SaaS e transformação digital, explicados de forma simples.',
   body: `${hero(glossCrumb, 'Glossário de inteligência artificial, SEO e transformação digital', 'Este glossário explica de forma simples os termos mais usados em inteligência artificial, SEO, automação e transformação digital, para você decidir com mais segurança.')}
 <section class="sec white" id="termos" aria-labelledby="termos-h"><div class="wrap"><h2 id="termos-h">Termos de sites, software, SEO, GEO, AEO e inteligência artificial</h2>
@@ -303,7 +303,7 @@ export const glossario = {
 ${TERMOS.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join('\n')}
 </dl>
 </div></section>
-${sec('mist', 'continue', 'Continue explorando', related([['/servicos/', 'Todos os serviços'], ['/agentes-de-ia/', 'Agentes de IA para empresas'], ['/seo/', 'SEO'], ['/geo-aeo/', 'GEO e AEO'], ['/blog/', 'Blog']]))}
+${sec('mist', 'continue', 'Continue explorando', related([['/servicos/', 'Todos os serviços'], ['/agentes-de-ia-para-empresas/', 'Agentes de IA para empresas'], ['/agencia-de-seo-geo-e-aeo/', 'SEO'], ['/geo-e-seo-para-ia/', 'GEO e AEO'], ['/blog/', 'Blog']]))}
 ${finalCta('Ficou com alguma dúvida?', 'Pergunte pelo WhatsApp. A Roque Business Evolution responde.', 'Olá! Tenho uma dúvida sobre os serviços da Roque Business Evolution.')}`,
   get graph() { return [org(), website(), webpage('/glossario/', 'Glossário', 'WebPage'), crumbLd(glossCrumb), { '@type': 'DefinedTermSet', '@id': pageUrl('/glossario/') + '#termos', name: 'Glossário de inteligência artificial, SEO e transformação digital', inLanguage: 'pt-BR', hasDefinedTerm: TERMOS.map(([t, d]) => ({ '@type': 'DefinedTerm', name: t, description: d })) }]; },
 };

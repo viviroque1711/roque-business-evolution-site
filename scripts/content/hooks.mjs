@@ -1,10 +1,10 @@
 // Páginas dos GANCHOS COMERCIAIS (decisão de 22/10/2026, com dados do Planejador de palavras-chave e do Google Trends):
 // cada página é dona de UMA busca principal, sem disputar com a home ("empresa de desenvolvimento de software").
-//   /criacao-de-sites/               -> criação de sites profissionais (+ criação de site, desenvolvimento de site, criação de sites SP)
-//   /desenvolvimento-de-software/    -> software sob medida e sistemas personalizados (+ fábrica de software)
+//   /criacao-de-sites-profissionais/               -> criação de sites profissionais (+ criação de site, desenvolvimento de site, criação de sites SP)
+//   /software-sob-medida-e-sistemas-personalizados/    -> software sob medida e sistemas personalizados (+ fábrica de software)
 //   /desenvolvimento-de-aplicativos/ -> desenvolvimento de aplicativos (página nova)
-//   /seo/                            -> agência de SEO (+ empresa de SEO, consultoria SEO, SEO local)
-//   /geo-aeo/                        -> GEO e SEO para IA (+ AEO, como aparecer no ChatGPT, no Gemini, no Claude e nas outras IAs)
+//   /agencia-de-seo-geo-e-aeo/                            -> agência de SEO (+ empresa de SEO, consultoria SEO, SEO local)
+//   /geo-e-seo-para-ia/                        -> GEO e SEO para IA (+ AEO, como aparecer no ChatGPT, no Gemini, no Claude e nas outras IAs)
 // Visual: abertura preta com objeto 3D próprio (hook3d.js), listas estruturadas, nada de texto corrido (hook3d.css, classes k3-).
 // Regras de verdade: sem números de resultado, sem clientes, sem promessa de posição no Google nem de citação em IA, sem preços.
 import fs from 'node:fs';
@@ -12,7 +12,7 @@ import path from 'node:path';
 import { esc, faq, crumbLd, crumbHtml, wa, pageUrl } from './lib.mjs';
 import { AURORA, ENGAGEBOT } from './kit.mjs';
 import { org, website, webpage, service, OG } from './schema.mjs';
-import { SCENES, DEVICE_CSS, DEVICE_JS } from './devices.mjs';
+import { SCENES, SCENES_EXTRA, DEVICE_CSS, DEVICE_JS } from './devices.mjs';
 import { choose as chooseBlock, CHOOSE_CSS } from './choose.mjs';
 
 const read = (f) => fs.readFileSync(path.join(import.meta.dirname, f), 'utf8');
@@ -45,11 +45,12 @@ const IC = {
 
 // os cinco ganchos, para a faixa "outros serviços principais" no fim de cada página
 const HOOKS = {
-  sites: ['/criacao-de-sites/', 'Criação de sites profissionais', IC.design],
-  software: ['/desenvolvimento-de-software/', 'Software sob medida', IC.code],
+  empresa: ['/empresa-de-desenvolvimento-de-software/', 'Empresa de desenvolvimento de software', IC.grid],
+  sites: ['/criacao-de-sites-profissionais/', 'Criação de sites profissionais', IC.design],
+  software: ['/software-sob-medida-e-sistemas-personalizados/', 'Software sob medida e sistemas personalizados', IC.code],
   apps: ['/desenvolvimento-de-aplicativos/', 'Desenvolvimento de aplicativos', IC.phone],
-  seo: ['/seo/', 'Agência de SEO', IC.seo],
-  geo: ['/geo-aeo/', 'GEO e SEO para IA', IC.ia],
+  seo: ['/agencia-de-seo-geo-e-aeo/', 'Agência de SEO, GEO e AEO', IC.seo],
+  geo: ['/geo-e-seo-para-ia/', 'GEO e SEO para IA', IC.ia],
 };
 
 const spec = (items) => `<ul class="k3-spec">${items.map(([ic, b, s]) => `<li>${IC[ic]}<strong>${b}</strong><span>${s}</span></li>`).join('')}</ul>`;
@@ -59,7 +60,7 @@ const chips = (items, gold = []) => `<ul class="k3-chips">${items.map((t) => `<l
 // ANATOMIA EM PLACAS 3D (27/10/2026, pedido da Viviane: "transformar a sanfona em 3D"): cada camada é uma placa de vidro e ouro
 // (arte criada por ela, tela verde recortada) com a camada real dentro. A pilha monta e desmonta sozinha; passar o mouse
 // (ou tocar) numa camada vira a placa de frente para o cliente. Encaixe das telas: devices.js (RX_TELAS.placa).
-const CM_TELAS = {"Design": "<img class=\"cm-img\" data-lz=\"/img/aparelhos/camada-site.webp\" alt=\"\" width=\"520\" height=\"322\" decoding=\"async\">", "Conteúdo": "<div class=\"cm-txt\"><b>Criação de sites profissionais que aparecem no Google e nas IAs</b><p>O que você faz, para quem e por que escolher você, escrito para o cliente entender em segundos.</p><ul><li>Uma busca principal por página</li><li>Primeira frase que responde</li><li>Perguntas reais do cliente</li></ul></div>", "SEO e GEO": "<div class=\"cm-serp\"><div class=\"q\">criação de sites profissionais</div><div class=\"r\"><small>roquebusinessevolution.com › criacao-de-sites</small><b>Criação de Sites Profissionais com SEO em SP | Roque</b><span>Site rápido, com SEO, GEO e WhatsApp, pronto para o Google e para as IAs.</span></div><div class=\"chips\"><i>Dados estruturados</i><i>FAQ</i><i>llms.txt</i><i>Robôs de IA liberados</i></div></div>", "Velocidade": "<div class=\"cm-vel\"><div class=\"g\"><i></i><b>Rápido</b></div><ul><li>Imagens leves em WebP</li><li>Código enxuto, sem excesso</li><li>Pensado primeiro para o celular</li></ul></div>", "Conversão": "<div class=\"cm-conv\"><div class=\"f\"><i>Nome</i><i>WhatsApp</i><i>O que você precisa?</i><span>Pedir orçamento</span></div><div class=\"w\"><span class=\"wa\">Falar no WhatsApp</span><span class=\"ag\">Agendar conversa</span></div></div>"};
+const CM_TELAS = {"Design": "<img class=\"cm-img\" data-lz=\"/img/aparelhos/camada-site.webp\" alt=\"\" width=\"520\" height=\"322\" decoding=\"async\">", "Conteúdo": "<div class=\"cm-txt\"><b>Criação de sites profissionais que aparecem no Google e nas IAs</b><p>O que você faz, para quem e por que escolher você, escrito para o cliente entender em segundos.</p><ul><li>Uma busca principal por página</li><li>Primeira frase que responde</li><li>Perguntas reais do cliente</li></ul></div>", "SEO e GEO": "<div class=\"cm-serp\"><div class=\"q\">criação de sites profissionais</div><div class=\"r\"><small>roquebusinessevolution.com › criacao-de-sites-profissionais</small><b>Criação de Sites Profissionais com SEO em SP | Roque Business Evolution</b><span>Site rápido, com SEO, GEO e WhatsApp, pronto para o Google e para as IAs.</span></div><div class=\"chips\"><i>Dados estruturados</i><i>FAQ</i><i>llms.txt</i><i>Robôs de IA liberados</i></div></div>", "Velocidade": "<div class=\"cm-vel\"><div class=\"g\"><i></i><b>Rápido</b></div><ul><li>Imagens leves em WebP</li><li>Código enxuto, sem excesso</li><li>Pensado primeiro para o celular</li></ul></div>", "Conversão": "<div class=\"cm-conv\"><div class=\"f\"><i>Nome</i><i>WhatsApp</i><i>O que você precisa?</i><span>Pedir orçamento</span></div><div class=\"w\"><span class=\"wa\">Falar no WhatsApp</span><span class=\"ag\">Agendar conversa</span></div></div>"};
 const anatomy = (layers) => `<div class="k3-anat cm-anat"><ol class="k3-layers">${layers.map(([b, s], i) => `<li data-k3-layer tabindex="0"><b>${i + 1}</b><strong>${esc(b)}</strong><small>${esc(s)}</small></li>`).join('')}</ol>
 <div class="cm3" data-cm3 aria-hidden="true"><div class="cm3-pilha">${layers.map(([b], i) => `<div class="cm3-placa" data-placa="${i}" style="--i:${i}">${i < layers.length - 1 ? '<i class="cm-fio a"></i><i class="cm-fio b"></i><i class="cm-fio c"></i><i class="cm-fio d"></i>' : ''}<div class="rx" data-dev="placa"><div class="rx-tela cm-tela" data-tela="0" style="width:960px;height:540px"><div class="cm-topo"><b>${esc(b)}</b><span>${i + 1} de ${layers.length}</span></div><div class="cm-corpo">${CM_TELAS[b] || ''}</div></div><img class="rx-moldura" data-lz="/img/aparelhos/placa-camada.webp" alt="" width="1000" height="453" decoding="async"></div></div>`).join('')}</div><div class="cm3-sombra"></div></div></div>`;
 const own = () => `<div class="k3-own"><a href="${AURORA}" rel="noopener"><b>Aurora Premium</b><span>Sistema de agendamento e gestão para salões, barbearias, clínicas, spas e pet shops.</span></a><a href="${ENGAGEBOT}" rel="noopener"><b>EngageBot</b><span>Atendimento com inteligência artificial no WhatsApp e no site.</span></a></div>`;
@@ -80,7 +81,7 @@ ${BLOCK[b.kind](...b.args)}${b.after ? `<p class="k3-one k3-after">${b.after}</p
 <section class="k3-hero" aria-labelledby="h1"><div class="k3-hero-in">
 <div>${crumbHtml(crumb)}<h1 id="h1">${esc(c.h1)}</h1><p class="k3-lead">${c.lead}</p>
 <div class="k3-btns"><a class="btn gold" href="${wa(c.msg)}" rel="noopener">Pedir orçamento no WhatsApp</a><a class="btn line" href="#${c.jumpTo || c.blocks[0].id}">${esc(c.jump)}</a></div></div>
-<div class="k3-obj k3-dev">${SCENES[c.mode]()}</div>
+<div class="k3-obj k3-dev">${(SCENES[c.mode] || SCENES_EXTRA[c.mode])()}</div>
 </div></section>
 ${sections}
 </div>
@@ -95,13 +96,65 @@ ${f.html.replace('class="sec paper"', 'class="sec white"')}
   };
 }
 
+// ================================================================== EMPRESA DE DESENVOLVIMENTO DE SOFTWARE
+// 30/11/2026 (pedido da Viviane): o 1º termo da home tem página própria, com o mesmo nome no endereço.
+const empresa = hookPage({
+  key: 'empresa', path: '/empresa-de-desenvolvimento-de-software/', og: 'desenvolvimento-de-software', crumbName: 'Empresa de desenvolvimento de software', mode: 'plano',
+  title: 'Empresa de Desenvolvimento de Software | Roque Business Evolution',
+  description: 'Empresa de desenvolvimento de software: sistemas, aplicativos, SaaS, integrações e sites sob medida, do diagnóstico à evolução. Peça orçamento.',
+  h1: 'Empresa de desenvolvimento de software para o processo do seu negócio',
+  lead: 'A Roque Business Evolution é uma empresa de desenvolvimento de software: entende como a sua empresa trabalha e cria sistemas, aplicativos, plataformas SaaS, integrações e sites sob medida, do diagnóstico à evolução contínua.',
+  jump: 'Ver o que a empresa entrega', objLabel: 'Plano do projeto em etapas, do diagnóstico à evolução',
+  msg: 'Olá! Quero falar com a empresa de desenvolvimento de software Roque Business Evolution.',
+  serviceName: 'Empresa de desenvolvimento de software', serviceType: 'Desenvolvimento de software',
+  serviceDescription: 'Desenvolvimento de software sob medida, sistemas personalizados, aplicativos, plataformas SaaS, integrações, sites e soluções com inteligência artificial, com testes, publicação e evolução.',
+  jumpTo: 'o-que-entregamos',
+  blocks: [
+    { kind: 'spec', v: 'mist', id: 'o-que-entregamos', h2: 'O que a empresa de desenvolvimento de software entrega', one: 'Cada frente tem a sua página, com o que entra no projeto.', args: [[
+      ['code', 'Software sob medida', 'O sistema desenhado para o seu processo. <a href="/software-sob-medida-e-sistemas-personalizados/">Veja software sob medida</a>.'],
+      ['phone', 'Aplicativos', 'Android, iOS, PWA e web. <a href="/desenvolvimento-de-aplicativos/">Veja aplicativos</a>.'],
+      ['grid', 'Plataformas SaaS', 'Sistemas multiempresa com assinatura. <a href="/desenvolvimento-de-saas-e-plataformas/">Veja SaaS e plataformas</a>.'],
+      ['design', 'Sites profissionais', 'Com SEO, GEO e AEO desde o primeiro dia. <a href="/criacao-de-sites-profissionais/">Veja criação de sites</a>.'],
+      ['plug', 'Integrações e APIs', 'O sistema novo conversa com o ERP, o CRM e o que você já usa.'],
+      ['robot', 'Inteligência artificial', 'Agentes e automações com regras e pessoas no controle. <a href="/agentes-de-ia-para-empresas/">Veja agentes de IA</a>.'],
+      ['chart', 'Dados e indicadores', 'Os números da operação em uma tela. <a href="/dados-e-business-intelligence/">Veja dados</a>.'],
+      ['eye', 'Suporte e evolução', 'Acompanhamento do que está no ar. <a href="/suporte-e-evolucao-continua/">Veja suporte</a>.'],
+    ]] },
+    { kind: 'flow', v: 'white', id: 'como-trabalhamos', h2: 'Como a Roque Business Evolution desenvolve, em sete etapas', one: 'Você aprova cada etapa antes de seguir. <a href="/metodologia/">Veja a metodologia</a>.', args: [[
+      ['Diagnóstico', 'Negócio, público e processos'],
+      ['Pesquisa e estratégia', 'Mercado e oportunidades'],
+      ['Arquitetura', 'Escopo e integrações'],
+      ['Implementação', 'Construção e conteúdo'],
+      ['Testes', 'Validação e aprovação'],
+      ['Publicação', 'Produção e operação'],
+      ['Evolução', 'Indicadores e melhorias'],
+    ]] },
+    { kind: 'pillars', v: 'mist', id: 'quem-contratar', h2: 'Sistema pronto, profissional independente ou empresa de software?', one: 'Três caminhos, cada um para um momento.', args: [[
+      ['grid', 'Sistema pronto', ['Começa rápido', 'A empresa se adapta ao sistema', 'Bom para processos padrão']],
+      ['phone', 'Profissional independente', ['Bom para entregas pequenas', 'Depende da agenda de uma pessoa', 'Combine antes quem mantém o sistema']],
+      ['code', 'Empresa de desenvolvimento de software', ['Escopo, etapas e responsáveis por escrito', 'Software, integrações e publicação no mesmo projeto', 'Suporte e evolução depois da entrega']],
+    ]] },
+    { kind: 'own', v: 'black', id: 'produtos-proprios', h2: 'Software que a Roque Business Evolution desenvolve e mantém no ar', one: 'Dois produtos próprios mostram como a Roque Business Evolution trabalha.', args: [] },
+  ],
+  faqH2: 'Perguntas frequentes antes de contratar',
+  faq: [
+    Q('O que levar para a primeira conversa sobre o sistema?', 'Conte o que a sua empresa faz, qual tarefa hoje dá mais trabalho, quais sistemas e planilhas já usa e o que precisa melhorar. Com isso, a Roque Business Evolution começa o diagnóstico; não é preciso ter o projeto desenhado.'),
+    Q('O que é MVP no desenvolvimento de software?', 'É a primeira versão do sistema, com o essencial para já ser usado. As funções seguintes entram depois, com base no uso real. Na Roque Business Evolution, o que entra no MVP é definido com você no escopo.'),
+    Q('A empresa de desenvolvimento de software integra com o sistema que eu já uso?', 'Quando o sistema atual permite acesso por API ou por troca de arquivos, é possível integrar. A Roque Business Evolution confere isso no diagnóstico, antes de colocar a integração no escopo.'),
+    Q('A mesma empresa faz o sistema, o aplicativo e o site?', 'Pode fazer, e isso evita que cada parte fique com um fornecedor. A Roque Business Evolution desenvolve software, aplicativos e sites, cada um com escopo próprio na proposta.'),
+    Q('Existe suporte depois que o sistema entra no ar?', 'Sim. A Roque Business Evolution tem suporte e evolução contínua, com o que entra no acompanhamento descrito na proposta. Veja <a href="/suporte-e-evolucao-continua/">suporte e evolução contínua</a>.'),
+    Q('Como pedir um orçamento de desenvolvimento de software?', 'Pelo WhatsApp da Roque Business Evolution. Depois do diagnóstico, o escopo, as etapas, o prazo e o valor chegam por escrito.'),
+  ],
+  ctaH2: 'Vamos conversar sobre o sistema da sua empresa', ctaP: 'Conte o processo que você quer melhorar.',
+});
+
 // ================================================================== CRIAÇÃO DE SITES PROFISSIONAIS
 const sites = hookPage({
-  key: 'sites', path: '/criacao-de-sites/', og: 'criacao-de-sites', crumbName: 'Criação de sites', mode: 'sites',
-  title: 'Criação de Sites Profissionais com SEO em SP | Roque',
+  key: 'sites', path: '/criacao-de-sites-profissionais/', og: 'criacao-de-sites', crumbName: 'Criação de sites', mode: 'sites',
+  title: 'Criação de Sites Profissionais com SEO em SP | Roque Business Evolution',
   description: 'Empresa de criação de sites profissionais em São Paulo: site rápido, com SEO, GEO e WhatsApp, pronto para o Google e para as IAs. Peça orçamento.',
   h1: 'Criação de sites profissionais que aparecem no Google e nas IAs',
-  lead: 'A Roque Business Evolution é uma empresa de criação de sites profissionais: planejamos, escrevemos, desenhamos e publicamos o site da sua empresa com SEO, GEO e AEO desde o primeiro dia.',
+  lead: 'A Roque Business Evolution é uma empresa de criação de sites profissionais: desenvolvemos sites profissionais para a sua empresa, do texto e do design à publicação, com SEO, GEO e AEO desde o primeiro dia.',
   jump: 'Ver o que entra no site', objLabel: 'Três camadas de um site profissional se separando e se juntando em 3D',
   msg: 'Olá! Quero um orçamento para a criação do site da minha empresa.',
   serviceName: 'Criação de sites profissionais com SEO', serviceType: 'Criação de sites',
@@ -127,7 +180,7 @@ const sites = hookPage({
       ['design', 'Design sob medida', 'Identidade da sua marca, sem modelo pronto.'],
       ['text', 'Texto que vende', 'Escrito para o seu cliente e para as buscas.'],
       ['seo', 'SEO desde o primeiro dia', 'Títulos, estrutura, sitemap e dados estruturados.'],
-      ['ia', 'GEO e AEO', 'Respostas claras para ChatGPT, Gemini e Claude. <a href="/geo-aeo/">Entenda</a>.'],
+      ['ia', 'GEO e AEO', 'Respostas claras para ChatGPT, Gemini e Claude. <a href="/geo-e-seo-para-ia/">Entenda</a>.'],
       ['fast', 'Rápido e pronto para o celular', 'Leve, acessível e responsivo.'],
       ['wa', 'WhatsApp, agenda e CRM', 'Cada visita pode virar uma conversa.'],
       ['lock', 'Domínio, hospedagem e SSL', 'Configurados e publicados por nós.'],
@@ -159,7 +212,7 @@ const sites = hookPage({
     Q('Quanto custa a criação de um site profissional?', 'Depende do que entra no projeto: número de páginas, integrações, quem escreve o texto, SEO e o que fica mensal, como hospedagem, domínio e manutenção. Por isso, compare os orçamentos item por item, e não só pelo total.'),
     Q('Por que os orçamentos de criação de site variam tanto?', 'Porque cada proposta coloca coisas diferentes dentro do mesmo "site". Compare seis itens: quem escreve o texto, SEO, GEO e AEO desde o primeiro dia, velocidade no celular, WhatsApp e medição de contatos, domínio no nome da sua empresa e quem cuida do site depois do lançamento.'),
     Q('Quanto tempo leva para criar um site profissional?', 'O prazo depende do escopo e entra na proposta, etapa por etapa, antes do início do projeto.'),
-    Q('O site já sai pronto para aparecer no Google?', 'Sim, com a base técnica de <a href="/seo/">SEO</a> e de <a href="/geo-aeo/">GEO e AEO</a> bem feita. A posição nas buscas depende de mercado e concorrência, e ninguém pode garanti-la.'),
+    Q('O site já sai pronto para aparecer no Google?', 'Sim, com a base técnica de <a href="/agencia-de-seo-geo-e-aeo/">SEO</a> e de <a href="/geo-e-seo-para-ia/">GEO e AEO</a> bem feita. A posição nas buscas depende de mercado e concorrência, e ninguém pode garanti-la.'),
     Q('A Roque Business Evolution atende só em São Paulo?', 'Não. A Roque Business Evolution vai até a sua empresa em São Paulo e em Guarulhos e atende todo o Brasil com reuniões online. Veja a <a href="/criacao-de-sites-em-guarulhos/">criação de sites em Guarulhos</a>.'),
     Q('Vocês fazem criação de sites com SEO?', 'Sim. Todo site sai com a base de SEO pronta: títulos, estrutura, velocidade, sitemap e dados estruturados, mais GEO e AEO para as IAs.'),
     Q('Vocês criam landing page?', 'Sim. Landing pages para campanhas e ofertas, com a mesma base de SEO e medição de conversões.'),
@@ -170,8 +223,8 @@ const sites = hookPage({
 
 // ================================================================== SOFTWARE SOB MEDIDA
 const software = hookPage({
-  key: 'software', path: '/desenvolvimento-de-software/', og: 'desenvolvimento-de-software', crumbName: 'Software sob medida', mode: 'software',
-  title: 'Software Sob Medida e Sistemas Personalizados | Roque',
+  key: 'software', path: '/software-sob-medida-e-sistemas-personalizados/', og: 'desenvolvimento-de-software', crumbName: 'Software sob medida', mode: 'software',
+  title: 'Software Sob Medida e Sistemas Personalizados | Roque Business Evolution',
   description: 'Desenvolvimento de software sob medida e sistemas personalizados para a sua empresa: do MVP ao sistema em produção, com integrações e IA. Roque.',
   h1: 'Software sob medida e sistemas personalizados para a sua empresa',
   lead: 'Desenvolvimento de software sob medida é criar o sistema que a sua empresa precisa, em vez de adaptar a empresa a um sistema pronto. A Roque Business Evolution faz isso do MVP ao sistema em produção.',
@@ -187,7 +240,7 @@ const software = hookPage({
       ['plug', 'Integração de sistemas e APIs', 'O sistema novo conversa com o ERP, o CRM e o que você já usa.'],
       ['nodes', 'Sistemas legados', 'Modernizados sem parar a operação.'],
       ['robot', 'IA dentro do sistema', 'Agentes e automações com regras e aprovação humana.'],
-      ['grid', 'Plataformas SaaS', 'Sistemas multiempresa com assinatura. <a href="/saas/">Veja SaaS</a>.'],
+      ['grid', 'Plataformas SaaS', 'Sistemas multiempresa com assinatura. <a href="/desenvolvimento-de-saas-e-plataformas/">Veja SaaS</a>.'],
       ['phone', 'Aplicativos', 'Para o celular do seu cliente e da sua equipe. <a href="/desenvolvimento-de-aplicativos/">Veja aplicativos</a>.'],
     ]] },
     { kind: 'pillars', v: 'white', id: 'sob-medida-ou-pronto', h2: 'Software sob medida ou sistema pronto?', one: 'As duas escolhas fazem sentido em momentos diferentes.', args: [[
@@ -221,7 +274,7 @@ const software = hookPage({
 // ================================================================== DESENVOLVIMENTO DE APLICATIVOS (nova)
 const apps = hookPage({
   key: 'apps', path: '/desenvolvimento-de-aplicativos/', og: 'desenvolvimento-de-aplicativos', crumbName: 'Desenvolvimento de aplicativos', mode: 'apps',
-  title: 'Desenvolvimento de Aplicativos para Empresas | Roque',
+  title: 'Desenvolvimento de Aplicativos para Empresas | Roque Business Evolution',
   description: 'Desenvolvimento de aplicativos para empresas: apps Android e iOS, aplicativo web e PWA integrados ao seu sistema, do protótipo à publicação. Roque.',
   h1: 'Desenvolvimento de aplicativos para empresas, do protótipo à publicação',
   lead: 'A Roque Business Evolution desenvolve aplicativos para empresas: apps para o celular do seu cliente e da sua equipe, ligados ao seu sistema e publicados com segurança.',
@@ -259,7 +312,7 @@ const apps = hookPage({
     Q('Quanto custa desenvolver um aplicativo?', 'Depende das telas, das integrações e das plataformas. Peça um orçamento pelo WhatsApp e receba a proposta com escopo e prazo.'),
     Q('Qual é a diferença entre PWA e app nativo?', 'O PWA é instalado pelo navegador e funciona no Android e no iPhone. O app nativo fica nas lojas de aplicativos e usa mais recursos do celular.'),
     Q('Vocês publicam o aplicativo na Google Play e na App Store?', 'Sim, quando o projeto prevê app nativo. A publicação usa a conta de desenvolvedor da sua empresa.'),
-    Q('O aplicativo se conecta ao meu sistema?', 'Sim. O app usa os mesmos dados do seu sistema por APIs, e a Roque Business Evolution também desenvolve o <a href="/desenvolvimento-de-software/">software sob medida</a> por trás dele.'),
+    Q('O aplicativo se conecta ao meu sistema?', 'Sim. O app usa os mesmos dados do seu sistema por APIs, e a Roque Business Evolution também desenvolve o <a href="/software-sob-medida-e-sistemas-personalizados/">software sob medida</a> por trás dele.'),
     Q('De quem é o aplicativo?', 'Propriedade, contas nas lojas, suporte e manutenção são definidos em contrato, projeto a projeto.'),
   ],
   ctaH2: 'Vamos tirar o seu aplicativo do papel', ctaP: 'Conte quem vai usar o app e o que ele precisa resolver.',
@@ -267,8 +320,8 @@ const apps = hookPage({
 
 // ================================================================== AGÊNCIA DE SEO
 const seo = hookPage({
-  key: 'seo', path: '/seo/', og: 'seo', crumbName: 'Agência de SEO', mode: 'seo',
-  title: 'Agência de SEO, GEO e AEO: Google e IAs | Roque',
+  key: 'seo', path: '/agencia-de-seo-geo-e-aeo/', og: 'seo', crumbName: 'Agência de SEO', mode: 'seo',
+  title: 'Agência de SEO, GEO e AEO: Google e IAs | Roque Business Evolution',
   description: 'Agência de SEO, GEO e AEO para a sua empresa aparecer no Google e nas IAs: palavras-chave, SEO técnico, conteúdo, SEO local e GEO. Roque.',
   h1: 'Agência de SEO, GEO e AEO para a sua empresa aparecer no Google e nas IAs',
   lead: 'Uma agência de SEO trabalha para a sua empresa aparecer quando o cliente pesquisa o que você vende, no Google e nas IAs. A Roque Business Evolution faz SEO, GEO e AEO no mesmo trabalho: pesquisa de palavras-chave, SEO técnico, conteúdo, SEO local e conteúdo organizado para ChatGPT, Gemini e Claude, sem prometer posição.',
@@ -300,7 +353,7 @@ const seo = hookPage({
       ['text', 'SEO on-page e conteúdo', 'Títulos, textos e perguntas que respondem.'],
       ['pin', 'SEO local', 'Perfil da Empresa no Google e buscas na sua região.'],
       ['link', 'Autoridade', 'Menções e links legítimos de outros sites.'],
-      ['ia', 'GEO e AEO', 'A mesma base preparada para as IAs. <a href="/geo-aeo/">Entenda</a>.'],
+      ['ia', 'GEO e AEO', 'A mesma base preparada para as IAs. <a href="/geo-e-seo-para-ia/">Entenda</a>.'],
       ['chart', 'Relatórios', 'Impressões, cliques e contatos no Search Console.'],
     ]] },
     { kind: 'pillars', v: 'white', id: 'frentes-do-seo', h2: 'As cinco frentes de SEO, GEO e AEO', one: 'Quando as cinco andam juntas, a empresa aparece no Google e nas IAs.', args: [[
@@ -328,7 +381,7 @@ const seo = hookPage({
     Q('Quanto tempo o SEO leva para dar resultado?', 'Em geral, de 4 meses a 1 ano, segundo orientação do próprio Google para quem contrata SEO: é o tempo de fazer as melhorias e de o Google ler e avaliar as páginas de novo. O prazo depende da concorrência, do ponto de partida do site e da constância do trabalho, e o avanço aparece antes nas impressões do Search Console do que nos cliques.'),
     Q('Qual é a diferença entre SEO e Google Ads?', 'No Google Ads você paga por clique enquanto o anúncio roda. No SEO você aparece nos resultados orgânicos, sem pagar por clique.'),
     Q('Vocês fazem SEO local?', 'Sim. Configuramos o Perfil da Empresa no Google e trabalhamos as buscas da sua região.'),
-    Q('SEO também ajuda a aparecer no ChatGPT?', 'Ajuda. As IAs buscam na internet e preferem páginas claras e bem posicionadas. Veja <a href="/geo-aeo/">GEO e SEO para IA</a>.'),
+    Q('SEO também ajuda a aparecer no ChatGPT?', 'Ajuda. As IAs buscam na internet e preferem páginas claras e bem posicionadas. Veja <a href="/geo-e-seo-para-ia/">GEO e SEO para IA</a>.'),
     Q('Qual é a diferença entre SEO, GEO e AEO?', 'O SEO faz o site aparecer nos resultados do Google; o GEO prepara o conteúdo para as IAs, como ChatGPT, Gemini e Claude, entenderem e citarem a empresa; o AEO deixa a resposta pronta para a pergunta exata do cliente, logo na primeira frase.'),
     Q('Vocês fazem SEO para pequenas empresas?', 'Sim. Numa pequena empresa, o começo é descobrir o que o cliente pesquisa, deixar o site claro e rápido no celular, cuidar do Perfil da Empresa no Google e publicar respostas para dúvidas reais. Veja o <a href="/blog/seo-para-pequenas-empresas/">passo a passo de SEO para pequenas empresas</a>.'),
   ],
@@ -337,8 +390,8 @@ const seo = hookPage({
 
 // ================================================================== GEO E SEO PARA IA
 const geo = hookPage({
-  key: 'geo', path: '/geo-aeo/', og: 'geo-aeo', crumbName: 'GEO e SEO para IA', mode: 'geo',
-  title: 'GEO e SEO para IA: Como Aparecer nas Respostas das IAs | Roque',
+  key: 'geo', path: '/geo-e-seo-para-ia/', og: 'geo-aeo', crumbName: 'GEO e SEO para IA', mode: 'geo',
+  title: 'GEO e SEO para IA: Como Aparecer nas Respostas das IAs | Roque Business Evolution',
   description: 'GEO, AEO e SEO para IA: organizamos o site da sua empresa para ChatGPT, Gemini, Claude e Copilot entenderem e poderem citar você. Peça orçamento.',
   h1: 'GEO e SEO para IA: como a sua empresa aparece no ChatGPT, no Gemini, no Claude e nas outras IAs',
   lead: 'GEO (Generative Engine Optimization) e AEO (Answer Engine Optimization) organizam o site da sua empresa para as inteligências artificiais entenderem o que você faz e poderem citar você nas respostas.',
@@ -360,7 +413,7 @@ const geo = hookPage({
       ['doc', 'Perguntas frequentes', 'Com dados estruturados iguais ao texto da página.'],
       ['nodes', 'Marca consistente', 'Mesmo nome e mesmos dados no site, no Google, no LinkedIn e no Instagram.'],
       ['robot', 'Robôs de IA liberados', 'robots.txt e llms.txt prontos para as IAs.'],
-      ['seo', 'Base de SEO', 'Sem SEO a IA não encontra a página. <a href="/seo/">Veja SEO</a>.'],
+      ['seo', 'Base de SEO', 'Sem SEO a IA não encontra a página. <a href="/agencia-de-seo-geo-e-aeo/">Veja SEO</a>.'],
       ['link', 'Presença fora do site', 'Diretórios e listas que as IAs consultam.'],
       ['chart', 'Monitoramento', 'Citações no Bing e perguntas de teste todo mês.'],
     ]] },
@@ -388,8 +441,8 @@ const geo = hookPage({
 // ================================================================== AGENTES DE IA PARA EMPRESAS (antes /agencia-de-ia/)
 // "agência de IA" tem de 10 a 100 buscas por mês; "agentes de IA" e "chatbot WhatsApp" têm de 1 mil a 10 mil cada.
 const agents = hookPage({
-  key: 'agents', path: '/agentes-de-ia/', og: 'agentes-de-ia', crumbName: 'Agentes de IA para empresas', mode: 'agents',
-  title: 'Agentes de IA para Empresas: WhatsApp e Automação | Roque',
+  key: 'agents', path: '/agentes-de-ia-para-empresas/', og: 'agentes-de-ia', crumbName: 'Agentes de IA para empresas', mode: 'agents',
+  title: 'Agentes de IA para Empresas: WhatsApp e Automação | Roque Business Evolution',
   description: 'Agentes de IA para empresas: atendimento no WhatsApp, vendas, suporte e automação de processos, com regras, limites e pessoas no controle. Roque.',
   h1: 'Agentes de IA para empresas que atendem, vendem e automatizam',
   lead: 'Agentes de IA são assistentes de inteligência artificial que conversam com os seus clientes e executam tarefas nos sistemas da empresa, dentro das regras que você define. A Roque Business Evolution projeta, implanta e acompanha esses agentes.',
@@ -461,7 +514,7 @@ const agents = hookPage({
 // uma página por serviço e cidade. A Roque vai até o cliente; não recebe clientes em escritório próprio.
 const guarulhosBase = hookPage({
   key: 'local', path: '/criacao-de-sites-em-guarulhos/', og: 'criacao-de-sites', crumbName: 'Criação de sites em Guarulhos', mode: 'sites',
-  title: 'Criação de Sites em Guarulhos e Software Sob Medida | Roque',
+  title: 'Criação de Sites em Guarulhos e Software Sob Medida | Roque Business Evolution',
   description: 'Criação de sites em Guarulhos e desenvolvimento de software e sistemas personalizados, com SEO e IA. Vamos até a sua empresa. Peça orçamento.',
   h1: 'Criação de sites e desenvolvimento de software em Guarulhos',
   lead: 'A Roque Business Evolution faz criação de sites em Guarulhos, desenvolvimento de sites e software sob medida para as empresas da cidade. Vamos até a sua empresa para entender o negócio, e o projeto segue com reuniões presenciais e online.',
@@ -471,13 +524,13 @@ const guarulhosBase = hookPage({
   serviceDescription: 'Criação e desenvolvimento de sites, software sob medida, sistemas personalizados, aplicativos, integração de sistemas, SEO local e agentes de IA para empresas de Guarulhos, com atendimento no endereço do cliente.',
   blocks: [
     { kind: 'spec', v: 'mist', id: 'o-que-fazemos', h2: 'O que a Roque Business Evolution faz em Guarulhos', one: 'Site, sistema e presença no Google, com a mesma equipe.', args: [[
-      ['design', 'Criação de sites', 'Site profissional com SEO. <a href="/criacao-de-sites/">Veja como funciona</a>.'],
+      ['design', 'Criação de sites', 'Site profissional com SEO. <a href="/criacao-de-sites-profissionais/">Veja como funciona</a>.'],
       ['text', 'Desenvolvimento e reformulação de sites', 'Seu site atual mais rápido e pronto para as buscas.'],
-      ['code', 'Software sob medida', 'Sistemas personalizados para o seu processo. <a href="/desenvolvimento-de-software/">Veja</a>.'],
+      ['code', 'Software sob medida', 'Sistemas personalizados para o seu processo. <a href="/software-sob-medida-e-sistemas-personalizados/">Veja</a>.'],
       ['phone', 'Aplicativos', 'Para o seu cliente e a sua equipe. <a href="/desenvolvimento-de-aplicativos/">Veja</a>.'],
-      ['pin', 'SEO local', 'Site e Perfil de Empresa no Google trabalhando juntos. <a href="/seo/">Veja SEO</a>.'],
-      ['ia', 'GEO e AEO', 'Respostas claras para as IAs. <a href="/geo-aeo/">Entenda</a>.'],
-      ['robot', 'Agentes de IA e automação', 'Atendimento e tarefas no WhatsApp e no site. <a href="/agentes-de-ia/">Veja</a>.'],
+      ['pin', 'SEO local', 'Site e Perfil de Empresa no Google trabalhando juntos. <a href="/agencia-de-seo-geo-e-aeo/">Veja SEO</a>.'],
+      ['ia', 'GEO e AEO', 'Respostas claras para as IAs. <a href="/geo-e-seo-para-ia/">Entenda</a>.'],
+      ['robot', 'Agentes de IA e automação', 'Atendimento e tarefas no WhatsApp e no site. <a href="/agentes-de-ia-para-empresas/">Veja</a>.'],
       ['plug', 'Integração de sistemas', 'ERP, CRM e loja conversando entre si.'],
     ]] },
     { kind: 'pillars', v: 'white', id: 'como-atendemos', h2: 'Como a Roque Business Evolution atende em Guarulhos', one: 'No seu endereço quando precisa, online no dia a dia.', args: [[
@@ -512,4 +565,4 @@ const guarulhos = {
   },
 };
 
-export const HOOK_PAGES = [sites, software, apps, seo, geo, agents, guarulhos];
+export const HOOK_PAGES = [empresa, sites, software, apps, seo, geo, agents, guarulhos];

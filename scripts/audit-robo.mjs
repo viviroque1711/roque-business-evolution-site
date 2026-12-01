@@ -88,6 +88,33 @@ if (!/^https?:\/\//.test(alvo)) {
   if (outras) avisos.push(`${outras} outra(s) pagina(s) ainda usam "suaempresa.com.br" em telas de exemplo (fora do escopo da home)`);
 }
 
+// Endereços antigos: redirecionamento imediato, canonical no destino, sem noindex, direto para uma página que existe.
+const { REDIRECTS } = await import("../src/data/redirects.mjs");
+for (const [de, para] of Object.entries(REDIRECTS)) {
+  const r = await ler(de);
+  ok(r.status === 200, `endereco antigo ${de} sem pagina de redirecionamento`);
+  ok(!/noindex/i.test(r.text), `redirecionamento ${de} com noindex`);
+  ok(r.text.includes('content="0;url=') && r.text.includes(`${para}"`), `redirecionamento ${de} nao leva a ${para}`);
+  if (!para.startsWith("http")) ok(sm.text.includes(`${para}</loc>`), `redirecionamento ${de} aponta para ${para}, que nao esta no sitemap`);
+  ok(!h.includes(`href="${de}"`), `a home ainda tem link para o endereco antigo ${de}`);
+}
+
+// Imagens: primeiro o problema, depois a empresa; cada página principal com a sua, descrita e no mapa de imagens.
+const { PAGE_IMAGES, imageFile } = await import("../src/data/page-images.mjs");
+for (const [pagina, info] of Object.entries(PAGE_IMAGES)) {
+  const r = await ler(pagina);
+  ok(r.text.includes(`src="${imageFile(pagina)}"`) && r.text.includes(`alt="${info.alt}"`), `${pagina} sem a imagem propria com descricao`);
+  ok(sm.text.includes(`${imageFile(pagina)}</image:loc>`), `${pagina}: imagem fora do mapa de imagens do sitemap`);
+}
+if (!/^https?:\/\//.test(alvo)) {
+  for (const pasta of ["img/paginas", "img/portfolio", "og"]) for (const f of fs.readdirSync(path.join(alvo, pasta))) {
+    ok(/-roque-business-evolution(-640w)?\.(webp|jpg)$/.test(f) && !/^(site-)?(roque|rock)\b/.test(f), `imagem com nome fora do padrao (problema primeiro, empresa depois): ${pasta}/${f}`);
+  }
+  const antigos = Object.keys(REDIRECTS);
+  const varre = (d) => fs.readdirSync(d, { withFileTypes: true }).forEach((e) => { const p = path.join(d, e.name); if (e.isDirectory()) varre(p); else if (e.name === "index.html") { const t = fs.readFileSync(p, "utf8"); for (const a of antigos) ok(!t.includes(`href="${a}"`) && !t.includes(`href="${a}#`), `link para endereco antigo ${a} em ${path.relative(alvo, p)}`); } });
+  varre(alvo);
+}
+
 for (const a of avisos) console.log("AVISO  " + a);
 if (falhas.length) {
   console.error("audit-robo: FALHOU");

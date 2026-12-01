@@ -13,8 +13,8 @@ import { btn, li, cols, steps, sec, related, p, group, note, ENGAGEBOT, AURORA, 
 import { ORG_ID, SITE_ID, ENGAGE_ID, OG, org, website, webpage, service, finalCta, hero, servicePage } from './schema.mjs';
 
 const ia = servicePage({
-  path: '/agentes-de-ia/', og: 'agencia-de-ia', crumbName: 'Agência de IA',
-  title: 'Agência de IA: Agentes de IA e Automação | Roque',
+  path: '/agentes-de-ia-para-empresas/', og: 'agencia-de-ia', crumbName: 'Agência de IA',
+  title: 'Agência de IA: Agentes de IA e Automação | Roque Business Evolution',
   description: 'Agência de IA da Roque Business Evolution: agentes de inteligência artificial, atendimento no WhatsApp e automação de processos para a sua empresa.',
   h1: 'Agência de IA que coloca agentes de inteligência artificial para trabalhar na sua empresa',
   lead: 'Uma agência de IA projeta, implanta e acompanha agentes de inteligência artificial que atendem clientes e executam tarefas dentro das regras que a sua empresa define. A Roque Business Evolution faz isso com atendimento no WhatsApp, automação de processos e integração com os seus sistemas.',
@@ -55,13 +55,13 @@ const ia = servicePage({
     { q: 'É seguro usar IA com os dados dos meus clientes?', a: '<p>Depende de como o projeto é desenhado. Definimos permissões, limites de execução, controle de acesso e regras de aprovação humana, e orientamos sobre proteção de dados e LGPD conforme o escopo. Veja a página de <a href="/transformacao-digital/">transformação digital</a>.</p>' },
     { q: 'Quanto custa contratar uma agência de IA?', a: '<p>Depende do escopo. A proposta separa implantação, mensalidade, ferramentas de terceiros e suporte. Fale pelo WhatsApp para receber um diagnóstico do seu caso.</p>' },
   ],
-  related: [['/engagebot/', 'EngageBot'], ['/desenvolvimento-de-software/', 'Desenvolvimento de software'], ['/transformacao-digital/', 'Transformação digital'], ['/seo/', 'SEO e busca com IA']],
+  related: [['/engagebot/', 'EngageBot'], ['/software-sob-medida-e-sistemas-personalizados/', 'Desenvolvimento de software'], ['/transformacao-digital/', 'Transformação digital'], ['/agencia-de-seo-geo-e-aeo/', 'SEO e busca com IA']],
   ctaH2: 'Vamos conversar sobre a agência de IA para a sua empresa', ctaP: 'Conte o que você quer automatizar ou melhorar no atendimento. A Roque Business Evolution responde pelo WhatsApp.',
 });
 
 const sites = servicePage({
-  path: '/criacao-de-sites/', og: 'criacao-de-sites', crumbName: 'Criação de sites',
-  title: 'Criação de Sites Profissionais com SEO | Roque',
+  path: '/criacao-de-sites-profissionais/', og: 'criacao-de-sites', crumbName: 'Criação de sites',
+  title: 'Criação de Sites Profissionais com SEO | Roque Business Evolution',
   description: 'Criação de sites profissionais com SEO, design responsivo e foco em conversão. A Roque Business Evolution cria o site da sua empresa.',
   h1: 'Criação de sites profissionais que aparecem no Google e trazem clientes',
   lead: 'A criação de sites profissionais da Roque Business Evolution une design, conteúdo estratégico, SEO e conversão para que o site da sua empresa seja encontrado e transforme visitantes em contatos.',
@@ -79,7 +79,7 @@ const sites = servicePage({
       '<b>Sitemap, robots.txt e dados estruturados</b> compatíveis com o conteúdo visível.',
       '<b>Velocidade, acessibilidade e experiência no celular</b> medidas e otimizadas.',
       '<b>Design responsivo</b> para computador, tablet e celular, com UX/UI e arquitetura da informação.',
-    ])}<p class="read">Saiba mais sobre o trabalho de <a href="/seo/">SEO e busca com IA</a>.</p>` },
+    ])}<p class="read">Saiba mais sobre o trabalho de <a href="/agencia-de-seo-geo-e-aeo/">SEO e busca com IA</a>.</p>` },
     { id: 'integracoes', h2: 'Site profissional integrado a WhatsApp, CRM e agendamento', html: `<p class="read">O site profissional se conecta às ferramentas que a empresa já usa, para que cada visita possa virar uma conversa.</p>${li([
       'Integração com WhatsApp, formulários, CRM e ferramentas de marketing.',
       'Integração com sistemas de agendamento, pagamentos e outras APIs.',
@@ -96,12 +96,12 @@ const sites = servicePage({
     { q: 'Vocês cuidam de domínio, hospedagem e SSL?', a: '<p>Sim. A configuração de domínio, hospedagem, SSL e ambientes de publicação faz parte do serviço.</p>' },
     { q: 'Dá para integrar o site ao WhatsApp?', a: '<p>Dá. O site pode levar direto para uma conversa no WhatsApp e se integrar a formulários, CRM e sistemas de agendamento.</p>' },
   ],
-  related: [['/seo/', 'SEO e busca com IA'], ['/agentes-de-ia/', 'Agentes de IA para empresas'], ['/desenvolvimento-de-software/', 'Desenvolvimento de software'], ['/servicos/', 'Todos os serviços']],
+  related: [['/agencia-de-seo-geo-e-aeo/', 'SEO e busca com IA'], ['/agentes-de-ia-para-empresas/', 'Agentes de IA para empresas'], ['/software-sob-medida-e-sistemas-personalizados/', 'Desenvolvimento de software'], ['/servicos/', 'Todos os serviços']],
   ctaH2: 'Vamos criar o site profissional da sua empresa', ctaP: 'Conte o que a sua empresa faz e o que o site precisa entregar. A Roque Business Evolution responde pelo WhatsApp.',
 });
 
 const seo = servicePage({
-  path: '/seo/', og: 'seo', crumbName: 'SEO e busca com IA',
+  path: '/agencia-de-seo-geo-e-aeo/', og: 'seo', crumbName: 'SEO e busca com IA',
   title: 'SEO e Busca com IA (GEO/AEO) | Roque Business Evolution',
   description: 'Agência de SEO: pesquisa de palavras-chave, SEO técnico, conteúdo e GEO/AEO para a sua empresa ser encontrada no Google e nas buscas com IA.',
   h1: 'SEO para sua empresa ser encontrada no Google e nas buscas com IA',
@@ -132,15 +132,15 @@ const seo = servicePage({
     { q: 'O que são GEO e AEO?', a: '<p>GEO é a otimização para mecanismos de resposta generativos, e AEO é a otimização para mecanismos de resposta. Ambos complementam o SEO e organizam a informação para buscas com IA.</p>' },
     { q: 'O SEO garante a primeira posição no Google?', a: '<p>Não. Ninguém pode garantir posição. O trabalho aumenta as chances com base técnica, conteúdo e autoridade, e acompanha os resultados com indicadores.</p>' },
     { q: 'A Roque Business Evolution garante que a minha empresa aparece no ChatGPT ou em respostas de IA?', a: '<p>Não. Organizamos as informações para serem claras e verificáveis, mas a exibição em respostas de IA depende de sistemas externos.</p>' },
-    { q: 'O site precisa estar bem feito para o SEO funcionar?', a: '<p>Ajuda muito. Por isso a <a href="/criacao-de-sites/">criação de sites</a> da Roque Business Evolution já nasce com SEO técnico e conteúdo no HTML.</p>' },
+    { q: 'O site precisa estar bem feito para o SEO funcionar?', a: '<p>Ajuda muito. Por isso a <a href="/criacao-de-sites-profissionais/">criação de sites</a> da Roque Business Evolution já nasce com SEO técnico e conteúdo no HTML.</p>' },
   ],
-  related: [['/criacao-de-sites/', 'Criação de sites'], ['/agentes-de-ia/', 'Agentes de IA para empresas'], ['/servicos/', 'Todos os serviços'], ['/sobre/', 'Sobre a Roque Business Evolution']],
+  related: [['/criacao-de-sites-profissionais/', 'Criação de sites'], ['/agentes-de-ia-para-empresas/', 'Agentes de IA para empresas'], ['/servicos/', 'Todos os serviços'], ['/sobre/', 'Sobre a Roque Business Evolution']],
   ctaH2: 'Vamos fazer a sua empresa ser encontrada', ctaP: 'Conte o que a sua empresa vende e onde seus clientes procuram. A Roque Business Evolution responde pelo WhatsApp.',
 });
 
 const soft = servicePage({
-  path: '/desenvolvimento-de-software/', og: 'desenvolvimento-de-software', crumbName: 'Desenvolvimento de software',
-  title: 'Desenvolvimento de Software Sob Medida | Roque',
+  path: '/software-sob-medida-e-sistemas-personalizados/', og: 'desenvolvimento-de-software', crumbName: 'Desenvolvimento de software',
+  title: 'Desenvolvimento de Software Sob Medida | Roque Business Evolution',
   description: 'Desenvolvimento de software sob medida: aplicações web, MVPs, dashboards e integrações. A Roque Business Evolution leva sua ideia do MVP à produção.',
   h1: 'Desenvolvimento de software sob medida, do MVP ao sistema em produção',
   lead: 'O desenvolvimento de software sob medida da Roque Business Evolution cria aplicações web, MVPs, dashboards e integrações para resolver problemas específicos do seu negócio, do protótipo ao sistema em produção.',
@@ -148,7 +148,7 @@ const soft = servicePage({
   serviceName: 'Desenvolvimento de software sob medida', serviceType: 'Desenvolvimento de software',
   serviceDescription: 'Aplicações web, MVPs, portais, dashboards, integrações com APIs e sistemas legados, com testes, documentação, implantação e evolução.',
   sections: [
-    { id: 'o-que-desenvolvemos', h2: 'O que o desenvolvimento de software sob medida entrega', html: `<p class="read">O desenvolvimento de software sob medida entrega um sistema desenhado para a rotina da empresa, e não uma ferramenta genérica adaptada.</p>${cols(['Aplicações web.', 'Protótipos e MVPs.', 'Portais de clientes e áreas administrativas.', 'Dashboards e aplicações operacionais.', 'Módulos e funcionalidades específicas.', 'Integração de modelos de linguagem e serviços de IA.', 'Bases de conhecimento para agentes de IA.', 'Plataformas SaaS e sistemas multiempresa.'])}<p class="read">Para plataformas multiempresa, veja a página de <a href="/saas/">desenvolvimento de SaaS</a>.</p>` },
+    { id: 'o-que-desenvolvemos', h2: 'O que o desenvolvimento de software sob medida entrega', html: `<p class="read">O desenvolvimento de software sob medida entrega um sistema desenhado para a rotina da empresa, e não uma ferramenta genérica adaptada.</p>${cols(['Aplicações web.', 'Protótipos e MVPs.', 'Portais de clientes e áreas administrativas.', 'Dashboards e aplicações operacionais.', 'Módulos e funcionalidades específicas.', 'Integração de modelos de linguagem e serviços de IA.', 'Bases de conhecimento para agentes de IA.', 'Plataformas SaaS e sistemas multiempresa.'])}<p class="read">Para plataformas multiempresa, veja a página de <a href="/desenvolvimento-de-saas-e-plataformas/">desenvolvimento de SaaS</a>.</p>` },
     { id: 'integracoes', h2: 'Desenvolvimento de software com integrações de sistemas, APIs e sistemas legados', html: `<p class="read">Integrações ligam o sistema novo ao que a empresa já usa, para que os dados andem juntos.</p>${li(['Integração com APIs de terceiros.', 'Integração de sistemas legados.', 'Autenticação, autorização e segregação de dados entre empresas.', 'Dashboards e indicadores sobre dados operacionais e comerciais.'])}` },
     { id: 'como-desenvolvemos', h2: 'Como o desenvolvimento de software sob medida acontece', html: `<p class="read">O projeto segue etapas claras, com validação a cada entrega.</p>${steps([
       ['Escopo e arquitetura', 'Definimos requisitos, tecnologias, integrações, responsabilidades e critérios de aceite.'],
@@ -164,15 +164,15 @@ const soft = servicePage({
     { q: 'O que é um MVP?', a: '<p>MVP é a menor versão de um produto que já permite testar a ideia com usuários reais. Ele reduz risco e investimento antes de construir o sistema completo.</p>' },
     { q: 'Vocês integram com sistemas que já uso?', a: '<p>Sim, por APIs de terceiros e também com sistemas legados, conforme a viabilidade técnica de cada caso.</p>' },
     { q: 'De quem é o software desenvolvido?', a: '<p>Escopo, propriedade intelectual, infraestrutura e suporte são definidos em contrato, projeto a projeto.</p>' },
-    { q: 'O software pode usar inteligência artificial?', a: '<p>Pode. Integramos modelos de linguagem e serviços de IA aos sistemas, com controles de acesso e regras de aprovação humana. Veja a <a href="/agentes-de-ia/">agentes de IA</a>.</p>' },
+    { q: 'O software pode usar inteligência artificial?', a: '<p>Pode. Integramos modelos de linguagem e serviços de IA aos sistemas, com controles de acesso e regras de aprovação humana. Veja a <a href="/agentes-de-ia-para-empresas/">agentes de IA</a>.</p>' },
   ],
-  related: [['/saas/', 'SaaS e plataformas'], ['/agentes-de-ia/', 'Agentes de IA para empresas'], ['/transformacao-digital/', 'Transformação digital'], ['/servicos/', 'Todos os serviços']],
+  related: [['/desenvolvimento-de-saas-e-plataformas/', 'SaaS e plataformas'], ['/agentes-de-ia-para-empresas/', 'Agentes de IA para empresas'], ['/transformacao-digital/', 'Transformação digital'], ['/servicos/', 'Todos os serviços']],
   ctaH2: 'Vamos desenhar o software da sua empresa', ctaP: 'Conte o problema que você quer resolver. A Roque Business Evolution responde pelo WhatsApp.',
 });
 
 const saas = servicePage({
-  path: '/saas/', og: 'saas', crumbName: 'SaaS e plataformas',
-  title: 'Desenvolvimento de SaaS e Plataformas | Roque',
+  path: '/desenvolvimento-de-saas-e-plataformas/', og: 'saas', crumbName: 'SaaS e plataformas',
+  title: 'Desenvolvimento de SaaS e Plataformas | Roque Business Evolution',
   description: 'Desenvolvimento de SaaS: a Roque Business Evolution cria e opera plataformas multiempresa, como o Aurora Premium e o EngageBot.',
   h1: 'Desenvolvimento de SaaS: plataformas que a Roque cria e opera',
   lead: 'O desenvolvimento de SaaS da Roque Business Evolution cria plataformas multiempresa, em que várias empresas usam o mesmo sistema com os dados separados. A Roque também opera os próprios produtos, como o Aurora Premium e o EngageBot.',
@@ -190,13 +190,13 @@ const saas = servicePage({
     { q: 'A Roque Business Evolution já criou plataformas SaaS?', a: '<p>Sim. Desenvolve e opera o <a href="https://aurorapremium.com/">Aurora Premium</a> e o <a href="/engagebot/">EngageBot</a>.</p>' },
     { q: 'Posso começar com um MVP?', a: '<p>Sim. Começar por um MVP reduz risco e investimento e permite validar a ideia antes de crescer.</p>' },
   ],
-  related: [['/desenvolvimento-de-software/', 'Desenvolvimento de software'], ['/engagebot/', 'EngageBot'], ['/agentes-de-ia/', 'Agentes de IA para empresas'], ['/servicos/', 'Todos os serviços']],
+  related: [['/software-sob-medida-e-sistemas-personalizados/', 'Desenvolvimento de software'], ['/engagebot/', 'EngageBot'], ['/agentes-de-ia-para-empresas/', 'Agentes de IA para empresas'], ['/servicos/', 'Todos os serviços']],
   ctaH2: 'Vamos desenvolver a sua plataforma SaaS', ctaP: 'Conte a ideia e o público. A Roque Business Evolution responde pelo WhatsApp.',
 });
 
 const transf = servicePage({
   path: '/transformacao-digital/', og: 'transformacao-digital', crumbName: 'Transformação digital',
-  title: 'Consultoria de Transformação Digital e IA | Roque',
+  title: 'Consultoria de Transformação Digital e IA | Roque Business Evolution',
   description: 'Consultoria de transformação digital: diagnóstico, PMO, governança de IA e capacitação para modernizar processos da sua empresa com segurança.',
   h1: 'Consultoria de transformação digital para modernizar processos e adotar IA com segurança',
   lead: 'A consultoria de transformação digital da Roque Business Evolution faz o diagnóstico da empresa, define prioridades e conduz a modernização de processos e a adoção de inteligência artificial com governança, segurança e capacitação das equipes.',
@@ -213,10 +213,10 @@ const transf = servicePage({
     { q: 'O que é transformação digital?', a: '<p>É modernizar processos, sistemas e a forma de trabalhar com tecnologia para a empresa operar melhor, atender melhor e decidir com mais dados.</p>' },
     { q: 'Por onde começar a transformação digital da minha empresa?', a: '<p>Pelo diagnóstico: entender os processos, os gargalos e as prioridades. A partir dele nasce um plano com indicadores e um roteiro de implementação.</p>' },
     { q: 'Como adotar inteligência artificial com segurança?', a: '<p>Com governança: permissões, limites de execução, controle de acesso, registro das operações e aprovação humana nas decisões de maior impacto.</p>' },
-    { q: 'A consultoria também implementa as mudanças?', a: '<p>Conforme o escopo. A Roque Business Evolution também desenvolve <a href="/desenvolvimento-de-software/">software</a>, automações e <a href="/agentes-de-ia/">agentes de IA</a>.</p>' },
+    { q: 'A consultoria também implementa as mudanças?', a: '<p>Conforme o escopo. A Roque Business Evolution também desenvolve <a href="/software-sob-medida-e-sistemas-personalizados/">software</a>, automações e <a href="/agentes-de-ia-para-empresas/">agentes de IA</a>.</p>' },
     { q: 'Vocês treinam as equipes?', a: '<p>Sim. A capacitação em IA e em novos processos é uma das frentes da consultoria.</p>' },
   ],
-  related: [['/agentes-de-ia/', 'Agentes de IA para empresas'], ['/desenvolvimento-de-software/', 'Desenvolvimento de software'], ['/servicos/', 'Todos os serviços'], ['/sobre/', 'Sobre a Roque Business Evolution']],
+  related: [['/agentes-de-ia-para-empresas/', 'Agentes de IA para empresas'], ['/software-sob-medida-e-sistemas-personalizados/', 'Desenvolvimento de software'], ['/servicos/', 'Todos os serviços'], ['/sobre/', 'Sobre a Roque Business Evolution']],
   ctaH2: 'Vamos conversar sobre a transformação digital da sua empresa', ctaP: 'Conte onde sua operação trava hoje. A Roque Business Evolution responde pelo WhatsApp.',
 });
 
@@ -247,7 +247,7 @@ const engFaq = faq([
 const engCrumb = [{ name: 'Início', path: '/' }, { name: 'EngageBot', path: '/engagebot/' }];
 const engage = {
   path: '/engagebot/', og: 'engagebot', xpCss: EB_CSS, xpJs: EB_JS,
-  title: 'EngageBot: Atendimento com IA no WhatsApp | Roque',
+  title: 'EngageBot: Atendimento com IA no WhatsApp | Roque Business Evolution',
   description: 'EngageBot: atendimento com inteligência artificial no WhatsApp e no site da sua empresa, com caixa de conversas e agente treinado com o seu conteúdo.',
   body: `<!-- REVISAR: aguardando a Viviane confirmar o que está no ar. Só a fase 1 do blueprint entra no texto (atendimento por WhatsApp e webchat, caixa de conversas, resposta automática com detecção de intenção, agente que aprende com o site e documentos, ativação guiada). Fase 2 (agendamentos, captura de leads e orçamentos) e fase 3 (inteligência de negócios) ficam de fora até a confirmação. Sem preço e sem promessa de tempo de ativação. -->
 ${hero(engCrumb, 'EngageBot: atendimento com inteligência artificial no WhatsApp e no site', 'O EngageBot é o atendimento com inteligência artificial da Roque Business Evolution: responde seus clientes no WhatsApp e no site, aprende com o conteúdo da sua empresa e organiza as conversas em um só lugar.', `<div class="btns"><a class="btn" href="${ENGAGEBOT}" rel="noopener">Acessar o EngageBot</a><a class="btn ghost" href="${wa('Olá! Quero conhecer o EngageBot.')}" rel="noopener">Falar no WhatsApp</a></div>`)}
@@ -292,10 +292,10 @@ const GRUPOS = [
     ['Consultoria, suporte e evolução contínua', 'Acompanhamento das soluções para que sigam úteis, estáveis e alinhadas aos objetivos.'],
   ]],
   ['Presença digital e visibilidade', [
-    ['Criação de sites, landing pages e presença digital', 'Sites e páginas que unem identidade, experiência, SEO e conversão.', '/criacao-de-sites/'],
-    ['SEO: otimização para mecanismos de busca', 'SEO técnico, on-page, off-page e local.', '/seo/'],
-    ['Pesquisa de palavras-chave para SEO e intenção de busca', 'Entender o que o público procura e mapear palavras-chave para páginas.', '/seo/#palavras-chave'],
-    ['GEO, AEO e visibilidade em buscas com IA', 'Informação clara e consistente para buscas tradicionais e respostas de IA, sem promessa de citação.', '/seo/#geo-aeo'],
+    ['Criação de sites, landing pages e presença digital', 'Sites e páginas que unem identidade, experiência, SEO e conversão.', '/criacao-de-sites-profissionais/'],
+    ['SEO: otimização para mecanismos de busca', 'SEO técnico, on-page, off-page e local.', '/agencia-de-seo-geo-e-aeo/'],
+    ['Pesquisa de palavras-chave para SEO e intenção de busca', 'Entender o que o público procura e mapear palavras-chave para páginas.', '/agencia-de-seo-geo-e-aeo/#palavras-chave'],
+    ['GEO, AEO e visibilidade em buscas com IA', 'Informação clara e consistente para buscas tradicionais e respostas de IA, sem promessa de citação.', '/agencia-de-seo-geo-e-aeo/#geo-aeo'],
     ['Marketing de conteúdo e autoridade temática', 'Conteúdo original e útil para atrair o público certo.'],
     ['Branding, identidade digital e comunicação', 'Posicionamento, identidade visual e padronização da comunicação.'],
   ]],
@@ -305,9 +305,9 @@ const GRUPOS = [
     ['Reputação digital e relacionamento com clientes', 'Avaliações, feedback, fidelização e campanhas de reativação.'],
   ]],
   ['IA, automação, software e dados', [
-    ['Agentes de IA e automação conversacional', 'Atendimento automatizado, assistentes comerciais e agentes de suporte.', '/agentes-de-ia/'],
-    ['Automação de processos empresariais', 'Integração entre áreas e ferramentas para reduzir tarefas repetitivas.', '/agentes-de-ia/#automacao'],
-    ['Desenvolvimento de software, SaaS e integrações', 'Aplicações web, MVPs, plataformas SaaS e integrações.', '/desenvolvimento-de-software/'],
+    ['Agentes de IA e automação conversacional', 'Atendimento automatizado, assistentes comerciais e agentes de suporte.', '/agentes-de-ia-para-empresas/'],
+    ['Automação de processos empresariais', 'Integração entre áreas e ferramentas para reduzir tarefas repetitivas.', '/agentes-de-ia-para-empresas/#automacao'],
+    ['Desenvolvimento de software, SaaS e integrações', 'Aplicações web, MVPs, plataformas SaaS e integrações.', '/software-sob-medida-e-sistemas-personalizados/'],
     ['Dados, analytics e inteligência de negócios', 'Dashboards, indicadores e relatórios para decidir com dados.'],
   ]],
 ];
@@ -322,7 +322,7 @@ const servFaq = faq([
 const FASES = [['Diagnóstico', 'Entender negócio, objetivos, público, processos e sistemas.'], ['Pesquisa e estratégia', 'Mercado, concorrência, palavras-chave e oportunidades.'], ['Arquitetura da solução', 'Escopo, tecnologias, integrações e critérios de aceite.'], ['Implementação', 'Desenvolvimento, configuração e produção de conteúdo.'], ['Testes e validação', 'Testes técnicos, revisão e aprovação do cliente.'], ['Publicação e operação', 'Entrada em produção, monitoramento e capacitação.'], ['Mensuração e evolução', 'Indicadores, desvios e melhorias priorizadas.']];
 const servicos = {
   path: '/servicos/', og: 'servicos',
-  title: 'Serviços de IA, Sites, SEO e Software | Roque',
+  title: 'Serviços de IA, Sites, SEO e Software | Roque Business Evolution',
   description: 'Os 17 serviços da Roque Business Evolution: agência de IA, criação de sites, SEO, software, CRM, dados, transformação digital e capacitação em IA.',
   body: `${hero(servCrumb, 'Serviços da Roque Business Evolution', 'A Roque Business Evolution reúne serviços de inteligência artificial, sites, SEO, software e estratégia, para que a empresa evolua com tecnologia que se conecta ao negócio.', `<div class="btns">${btn('Falar no WhatsApp', 'Olá! Quero conhecer os serviços da Roque Business Evolution.')}</div>`)}
 <section class="sec white" id="lista" aria-labelledby="lista-h"><div class="wrap"><h2 id="lista-h">Serviços de IA, sites, SEO e software da Roque Business Evolution</h2><p class="read">Os serviços prioritários têm página própria; os demais estão descritos aqui.</p>
@@ -379,11 +379,11 @@ const contato = {
 // ================================================================== HOME
 const NODES = [
   // nome, x, y, href, grande, âncora do texto, dx, dy
-  ['Sites', 105, 112, '/criacao-de-sites/', false, 'start', 14, -14],
-  ['SEO e busca com IA', 245, 52, '/seo/', false, 'middle', 0, -18],
-  ['Agentes de IA', 380, 104, '/agentes-de-ia/', false, 'end', -2, -16],
-  ['Automação', 432, 215, '/agentes-de-ia/#automacao', false, 'end', 4, -16],
-  ['Software e SaaS', 58, 218, '/desenvolvimento-de-software/', false, 'start', -6, -16],
+  ['Sites', 105, 112, '/criacao-de-sites-profissionais/', false, 'start', 14, -14],
+  ['SEO e busca com IA', 245, 52, '/agencia-de-seo-geo-e-aeo/', false, 'middle', 0, -18],
+  ['Agentes de IA', 380, 104, '/agentes-de-ia-para-empresas/', false, 'end', -2, -16],
+  ['Automação', 432, 215, '/agentes-de-ia-para-empresas/#automacao', false, 'end', 4, -16],
+  ['Software e SaaS', 58, 218, '/software-sob-medida-e-sistemas-personalizados/', false, 'start', -6, -16],
   ['Transformação digital', 95, 330, '/transformacao-digital/', false, 'start', -4, 30],
   ['Aurora Premium', 372, 322, SITE.aurora, true, 'end', 6, -26],
   ['EngageBot', 218, 385, '/engagebot/', true, 'middle', 0, 34],
@@ -400,17 +400,17 @@ ${NODES.map(([name, x, y, href, big, anchor, dx, dy]) => `<a class="nd${big ? ' 
 const homeFaq = faq([
   { q: 'O que é a Roque Business Evolution?', a: '<p>A Roque Business Evolution é uma agência de IA, de criação de sites e de desenvolvimento de software que ajuda empresas a modernizar processos, conquistar clientes e decidir com mais inteligência.</p>' },
   { q: 'Quais serviços a agência de IA oferece?', a: '<p>Agentes de IA e automação, criação de sites, SEO e busca com IA, desenvolvimento de software e SaaS, e consultoria de transformação digital. Veja a <a href="/servicos/">lista completa</a>.</p>' },
-  { q: 'A Roque Business Evolution faz criação de sites e SEO?', a: '<p>Sim. A <a href="/criacao-de-sites/">criação de sites</a> já nasce com SEO técnico, e o trabalho de <a href="/seo/">SEO e busca com IA</a> cuida da visibilidade no Google e nas buscas com inteligência artificial.</p>' },
+  { q: 'A Roque Business Evolution faz criação de sites e SEO?', a: '<p>Sim. A <a href="/criacao-de-sites-profissionais/">criação de sites</a> já nasce com SEO técnico, e o trabalho de <a href="/agencia-de-seo-geo-e-aeo/">SEO e busca com IA</a> cuida da visibilidade no Google e nas buscas com inteligência artificial.</p>' },
   { q: 'Como começa um projeto com a Roque Business Evolution?', a: '<p>Pelo diagnóstico: entendemos o negócio, o mercado, o público e os objetivos antes de propor qualquer solução. O primeiro contato é pelo WhatsApp.</p>' },
   { q: 'A Roque Business Evolution garante resultados no Google ou em respostas de IA?', a: '<p>Não. Não prometemos posição nas buscas nem citações por ferramentas de IA. Trabalhamos com método, base técnica, conteúdo e indicadores acompanhados ao longo do projeto.</p>' },
   { q: 'Quem está por trás da Roque Business Evolution?', a: '<p>A fundadora é Viviane Roque, que trabalha com tecnologia e gestão de operações desde 1998. Conheça a <a href="/sobre/">história da empresa</a>.</p>' },
 ], { pagePath: '/' });
 const SVC_HOME = [
-  ['Agência de IA', 'Agentes de inteligência artificial e automação de processos trabalhando dentro dos seus sistemas.', '/agentes-de-ia/'],
-  ['Criação de sites', 'Sites profissionais com SEO, design responsivo e foco em conversão.', '/criacao-de-sites/'],
-  ['SEO e busca com IA', 'Pesquisa de palavras-chave, SEO técnico, conteúdo e GEO/AEO para ser encontrado.', '/seo/'],
-  ['Desenvolvimento de software', 'Aplicações web, MVPs, dashboards e integrações sob medida.', '/desenvolvimento-de-software/'],
-  ['SaaS e plataformas', 'Plataformas multiempresa que a Roque cria e opera.', '/saas/'],
+  ['Agência de IA', 'Agentes de inteligência artificial e automação de processos trabalhando dentro dos seus sistemas.', '/agentes-de-ia-para-empresas/'],
+  ['Criação de sites', 'Sites profissionais com SEO, design responsivo e foco em conversão.', '/criacao-de-sites-profissionais/'],
+  ['SEO e busca com IA', 'Pesquisa de palavras-chave, SEO técnico, conteúdo e GEO/AEO para ser encontrado.', '/agencia-de-seo-geo-e-aeo/'],
+  ['Desenvolvimento de software', 'Aplicações web, MVPs, dashboards e integrações sob medida.', '/software-sob-medida-e-sistemas-personalizados/'],
+  ['SaaS e plataformas', 'Plataformas multiempresa que a Roque cria e opera.', '/desenvolvimento-de-saas-e-plataformas/'],
   ['Transformação digital', 'Diagnóstico, PMO, governança de IA e capacitação das equipes.', '/transformacao-digital/'],
 ];
 const FASES_HOME = [['Diagnóstico', 'Negócio, público e processos.'], ['Pesquisa e estratégia', 'Mercado e oportunidades.'], ['Arquitetura', 'Escopo e integrações.'], ['Implementação', 'Construção e conteúdo.'], ['Testes', 'Validação e aprovação.'], ['Publicação', 'Produção e operação.'], ['Evolução', 'Indicadores e melhorias.']];

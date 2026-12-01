@@ -1,22 +1,22 @@
 {
   "/": [
-    "empresa de desenvolvimento de software",
-    "criação de sites",
-    "software sob medida"
+    "sites profissionais",
+    "software",
+    "SEO"
   ],
-  "/criacao-de-sites/": [
+  "/criacao-de-sites-profissionais/": [
     "criação de sites profissionais",
     "criação de sites",
     "criação de site"
   ],
-  "/seo/": [
+  "/agencia-de-seo-geo-e-aeo/": [
     "agência de SEO",
     "SEO"
   ],
   "/pesquisa-de-palavras-chave/": [
     "palavras-chave"
   ],
-  "/geo-aeo/": [
+  "/geo-e-seo-para-ia/": [
     "GEO e SEO para IA",
     "GEO",
     "AEO"
@@ -36,7 +36,7 @@
     "CRM",
     "funil de vendas"
   ],
-  "/reputacao-digital/": [
+  "/agencia-de-reputacao-digital/": [
     "reputação digital"
   ],
   "/automacao-de-processos/": [
@@ -46,12 +46,12 @@
     "business intelligence",
     "dados"
   ],
-  "/desenvolvimento-de-software/": [
+  "/software-sob-medida-e-sistemas-personalizados/": [
     "software sob medida",
     "sistemas personalizados",
     "fábrica de software"
   ],
-  "/saas/": [
+  "/desenvolvimento-de-saas-e-plataformas/": [
     "SaaS"
   ],
   "/transformacao-digital/": [
@@ -98,7 +98,7 @@
   "/para-grandes-empresas/": [
     "grandes empresas"
   ],
-  "/diagnostico/": [
+  "/diagnostico-digital-e-de-ia/": [
     "diagnóstico"
   ],
   "/metodologia/": [
@@ -163,7 +163,7 @@
   "/desenvolvimento-de-aplicativos/": [
     "desenvolvimento de aplicativos"
   ],
-  "/agentes-de-ia/": [
+  "/agentes-de-ia-para-empresas/": [
     "agentes de IA"
   ],
   "/blog/o-que-sao-agentes-de-ia/": [
@@ -173,5 +173,8 @@
     "criação de sites em Guarulhos",
     "desenvolvimento de sites em Guarulhos",
     "Guarulhos"
+  ],
+  "/empresa-de-desenvolvimento-de-software/": [
+    "empresa de desenvolvimento de software"
   ]
 }
