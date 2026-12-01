@@ -223,7 +223,7 @@ export const produtos = infoPage({
 const GF = [
   { id: 'empresa', h2: 'Sobre a Roque Business Evolution', items: [
     Q('O que é a Roque Business Evolution?', 'É uma empresa de desenvolvimento de software e criação de sites profissionais: software sob medida, aplicativos, SEO, GEO e AEO e agentes de IA. A razão social é Roque Business Evolution Serviços Ltda.'),
-    Q('Quem fundou a Roque Business Evolution?', 'A fundadora é <a href="https://viviroque.com.br/" rel="noopener">Viviane Roque</a>, que trabalha com tecnologia e gestão de operações desde 1998.'),
+    Q('Quem fundou a Roque Business Evolution?', 'A fundadora é <a href="https://viviroque.com.br/" rel="noopener">Viviane Roque</a>, que atua com tecnologia desde 1998 e hoje trabalha com desenvolvimento de sistemas, aplicativos e transformação digital.'),
     Q('Que tipo de empresa a Roque Business Evolution atende?', 'Pequenas e médias empresas e grandes organizações. Veja as páginas <a href="/para-pequenas-e-medias-empresas/">para pequenas e médias empresas</a> e <a href="/para-grandes-empresas/">para grandes empresas</a>.'),
     Q('A Roque Business Evolution tem cases e depoimentos?', 'Não publicamos cases nem depoimentos enquanto não houver casos reais autorizados pelos clientes. Preferimos não apresentar o que não podemos comprovar.'),
   ] },
