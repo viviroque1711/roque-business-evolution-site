@@ -146,6 +146,14 @@
     },
     {
      "@type": "Question",
+     "name": "Como saber se a minha empresa precisa de um sistema sob medida?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cinco sinais mostram que a empresa já precisa de um sistema sob medida: a mesma informação é digitada duas vezes, existe uma planilha paralela que só uma pessoa entende, cada área tem um número diferente para a mesma coisa, fechar o mês leva dias e o cliente pergunta algo que ninguém responde na hora. A planilha paralela não é desorganização: é a empresa que cresceu mais rápido que as ferramentas. O primeiro módulo costuma ligar as duas áreas que mais trocam planilha entre si, e o resto entra por etapas. A Roque Business Evolution começa pelo diagnóstico dessas planilhas e desenha o primeiro módulo a partir delas."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "O que é um MVP?",
      "acceptedAnswer": {
       "@type": "Answer",
