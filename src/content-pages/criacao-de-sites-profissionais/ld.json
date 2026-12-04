@@ -165,7 +165,15 @@
      "name": "Quanto tempo leva para criar um site profissional?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "O prazo depende do escopo e entra na proposta, etapa por etapa, antes do início do projeto. Na Roque Business Evolution, o prazo vem por escrito na proposta e você aprova cada etapa."
+      "text": "O prazo de um site profissional depende do escopo e do que já está pronto do lado da empresa, e deve vir por escrito, etapa por etapa, antes de o projeto começar. Cinco decisões pesam mais que o código: quantas páginas o site tem e qual busca cada uma responde, quem escreve o texto, quais fotos e logo já existem, se o domínio e os acessos estão no nome da empresa e quem aprova cada etapa, com data para responder. Na Roque Business Evolution, o prazo de cada etapa vem por escrito na proposta, nós escrevemos o texto e você aprova cada uma das cinco etapas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "O que mais atrasa a criação de um site?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "O que mais atrasa a criação de um site costuma ficar fora do código: o texto que não chega, as fotos que faltam, o acesso ao domínio que ninguém encontra e a aprovação sem data. Combinar esses pontos antes de começar deixa o prazo previsível. Na Roque Business Evolution, nós escrevemos o texto e configuramos domínio, hospedagem e SSL, e o prazo de cada etapa vem por escrito na proposta."
      }
     },
     {
