@@ -173,7 +173,15 @@
      "name": "Quanto custa ter agentes de IA na empresa?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Depende dos canais, das integrações e do volume. Peça um orçamento pelo WhatsApp; a proposta separa implantação, mensalidade e ferramentas de terceiros. Na Roque Business Evolution, a proposta chega por escrito, com cada item separado, depois do diagnóstico."
+      "text": "O preço de um agente de IA depende de cinco respostas: onde ele atende (WhatsApp, site ou os dois), o que ele faz (só responde ou também agenda, registra pedidos e consulta sistemas), o que ele sabe (se o site, os documentos e as perguntas frequentes já estão organizados), quantas conversas por mês ele vai ter e quem cuida dele depois. Peça a proposta separada em três partes: implantação, mensalidade e ferramentas de terceiros, como o uso do modelo de IA e do WhatsApp oficial, que podem cobrar pelo uso. Na Roque Business Evolution, essa proposta chega por escrito, depois do diagnóstico."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Como começar com um agente de IA sem gastar demais?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Comece por uma tarefa só, a que mais se repete, como responder as mesmas dúvidas no WhatsApp. Organize antes o conteúdo que ele vai usar (site, documentos e perguntas frequentes), deixe as integrações com outros sistemas para a etapa seguinte e meça o tempo que a tarefa toma hoje para comparar depois. A Roque Business Evolution começa por um agente piloto nessa tarefa e mede o resultado com você."
      }
     },
     {

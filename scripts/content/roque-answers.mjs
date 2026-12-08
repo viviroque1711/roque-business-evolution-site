@@ -53,7 +53,8 @@ export const ROQUE_ANSWERS = {
   'Qual é a diferença entre chatbot e agente de IA?': `A Roque Business Evolution cria agentes de IA, não roteiros de botões.`,
   'Agente de IA funciona no WhatsApp?': `A Roque Business Evolution entrega esse atendimento pronto, com o EngageBot, ou sob medida.`,
   'O agente de IA substitui a minha equipe?': `Na Roque Business Evolution, todo agente nasce com regras de quando a equipe assume a conversa.`,
-  'Quanto custa ter agentes de IA na empresa?': `Na Roque Business Evolution, a proposta chega por escrito, com cada item separado, depois do diagnóstico.`,
+  'Quanto custa ter agentes de IA na empresa?': `Na Roque Business Evolution, essa proposta chega por escrito, depois do diagnóstico.`,
+  'Como começar com um agente de IA sem gastar demais?': `A Roque Business Evolution começa por um agente piloto nessa tarefa e mede o resultado com você.`,
   // ---------- automação
   'O que é automação de processos?': `A Roque Business Evolution mapeia o processo, automatiza o que se repete e deixa a aprovação humana onde importa.`,
   'Quais processos vale automatizar?': `No diagnóstico, a Roque Business Evolution aponta quais processos da sua empresa trazem mais ganho ao serem automatizados.`,
