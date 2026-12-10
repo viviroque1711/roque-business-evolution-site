@@ -146,6 +146,14 @@
     },
     {
      "@type": "Question",
+     "name": "Por que projetos de software atrasam e como evitar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Projetos de software costumam atrasar por falta de combinado: o pedido cresce no caminho, ninguém sabe quem aprova, os acessos demoram e o andamento vira uma porcentagem. Cinco combinados ajudam a cumprir o prazo: escrever o que fica de fora da primeira versão, dar um responsável e um prazo para cada decisão, liberar acessos e dados antes do início, receber em cada etapa algo que já dá para testar e definir o efeito no prazo antes de aceitar uma mudança. Na Roque Business Evolution, escopo, etapas e prazo chegam por escrito, e você aprova cada etapa antes de seguir."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Como pedir um orçamento de desenvolvimento de software?",
      "acceptedAnswer": {
       "@type": "Answer",
