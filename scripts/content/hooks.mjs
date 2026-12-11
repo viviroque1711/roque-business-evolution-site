@@ -552,9 +552,10 @@ const guarulhosBase = hookPage({
   ],
   faqH2: 'Perguntas frequentes sobre criação de sites em Guarulhos',
   faq: [
+    Q('Por que a minha empresa não aparece quando alguém procura o meu serviço em Guarulhos?', 'Porque o Google monta a busca local por relevância, distância e destaque, e não existe como pagar por uma posição melhor no mapa. Na prática, cinco pontos pesam: uma página no site para cada serviço, com a cidade na primeira frase; o Perfil da Empresa no Google verificado, com a categoria certa e o link para essa página; nome, telefone e horário iguais no site e no perfil; os bairros e as cidades atendidos escritos no site; e avaliações pedidas e respondidas, com a empresa citada por outros sites da cidade.'),
     Q('A Roque Business Evolution atende em Guarulhos?', 'Sim. Vamos até a sua empresa em Guarulhos para o diagnóstico e as reuniões principais; o restante do projeto segue online.'),
     Q('Vocês têm escritório para receber clientes?', 'Não recebemos clientes em escritório próprio. O atendimento acontece no seu endereço ou em reunião online.'),
-    Q('Quanto custa a criação de um site em Guarulhos?', 'Depende do número de páginas, das integrações e do conteúdo. Peça um orçamento pelo WhatsApp e receba a proposta com escopo e prazo.'),
+    Q('Quanto custa a criação de um site em Guarulhos?', 'O preço de um site em Guarulhos depende de quatro respostas: quantas páginas de serviço o site vai ter, quem escreve os textos e faz as fotos, quais integrações entram (WhatsApp, agenda, loja ou sistema) e se o projeto inclui o SEO local, com o Perfil da Empresa no Google ligado às páginas. Peça a proposta por escrito, com o escopo, o prazo de cada etapa e o que é pago uma vez e o que é mensal.'),
     Q('Vocês desenvolvem sistemas personalizados para empresas de Guarulhos?', 'Sim. Desenvolvemos software sob medida, sistemas web, aplicativos e integrações de sistemas para empresas de Guarulhos e região.'),
     Q('Vocês ajudam a aparecer no Google Maps em Guarulhos?', 'Sim. Cuidamos do SEO local do site e orientamos o Perfil de Empresa no Google. A posição no mapa depende de vários fatores, e ninguém pode garanti-la.'),
     Q('Vocês atendem também em São Paulo e em outras cidades?', 'Sim. Atendemos presencialmente em Guarulhos e em São Paulo e online em todo o Brasil.'),

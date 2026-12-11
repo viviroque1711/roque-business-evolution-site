@@ -101,6 +101,7 @@ export const ROQUE_ANSWERS = {
   'Existe contrato mínimo?': `A Roque Business Evolution explica cada modalidade antes da proposta.`,
   'Posso começar com um projeto pequeno?': `A Roque Business Evolution trabalha assim: começa pelo que traz mais ganho e evolui com a sua empresa.`,
   // ---------- Guarulhos
+  'Por que a minha empresa não aparece quando alguém procura o meu serviço em Guarulhos?': `A Roque Business Evolution cria o site com uma página por serviço e trabalha o site e o Perfil da Empresa juntos, a partir de um diagnóstico no seu endereço em Guarulhos.`,
   'A Roque Business Evolution atende em Guarulhos?': `A Roque Business Evolution também atende presencialmente em São Paulo.`,
   'Vocês têm escritório para receber clientes?': `A Roque Business Evolution vai até a sua empresa em Guarulhos e em São Paulo.`,
   'Quanto custa a criação de um site em Guarulhos?': `Na Roque Business Evolution, o diagnóstico é feito no seu endereço em Guarulhos e a proposta chega por escrito.`,

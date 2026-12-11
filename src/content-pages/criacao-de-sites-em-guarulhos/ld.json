@@ -116,6 +116,14 @@
    "mainEntity": [
     {
      "@type": "Question",
+     "name": "Por que a minha empresa não aparece quando alguém procura o meu serviço em Guarulhos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Porque o Google monta a busca local por relevância, distância e destaque, e não existe como pagar por uma posição melhor no mapa. Na prática, cinco pontos pesam: uma página no site para cada serviço, com a cidade na primeira frase; o Perfil da Empresa no Google verificado, com a categoria certa e o link para essa página; nome, telefone e horário iguais no site e no perfil; os bairros e as cidades atendidos escritos no site; e avaliações pedidas e respondidas, com a empresa citada por outros sites da cidade. A Roque Business Evolution cria o site com uma página por serviço e trabalha o site e o Perfil da Empresa juntos, a partir de um diagnóstico no seu endereço em Guarulhos."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "A Roque Business Evolution atende em Guarulhos?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -135,7 +143,7 @@
      "name": "Quanto custa a criação de um site em Guarulhos?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Depende do número de páginas, das integrações e do conteúdo. Peça um orçamento pelo WhatsApp e receba a proposta com escopo e prazo. Na Roque Business Evolution, o diagnóstico é feito no seu endereço em Guarulhos e a proposta chega por escrito."
+      "text": "O preço de um site em Guarulhos depende de quatro respostas: quantas páginas de serviço o site vai ter, quem escreve os textos e faz as fotos, quais integrações entram (WhatsApp, agenda, loja ou sistema) e se o projeto inclui o SEO local, com o Perfil da Empresa no Google ligado às páginas. Peça a proposta por escrito, com o escopo, o prazo de cada etapa e o que é pago uma vez e o que é mensal. Na Roque Business Evolution, o diagnóstico é feito no seu endereço em Guarulhos e a proposta chega por escrito."
      }
     },
     {
