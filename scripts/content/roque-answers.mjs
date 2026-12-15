@@ -137,6 +137,7 @@ export const ROQUE_ANSWERS = {
   'Como reduzir o custo de um software sob medida?': `A Roque Business Evolution começa os projetos pelo MVP e combina por escrito o que entra em cada etapa.`,
   'Como saber se a minha empresa precisa de um sistema sob medida?': `A Roque Business Evolution começa pelo diagnóstico dessas planilhas e desenha o primeiro módulo a partir delas.`,
   'O que é um MVP?': `A Roque Business Evolution começa os projetos de software pelo MVP.`,
+  'Como fazer os sistemas da empresa conversarem?': `A Roque Business Evolution confere no diagnóstico como cada sistema da sua empresa troca dados, antes de colocar a integração no escopo.`,
   'Vocês fazem integração de sistemas?': `A Roque Business Evolution faz a integração como parte do projeto.`,
   'De quem é o software desenvolvido?': `A Roque Business Evolution deixa tudo isso por escrito antes de começar.`,
   // ---------- diagnóstico

@@ -154,6 +154,14 @@
     },
     {
      "@type": "Question",
+     "name": "Como fazer os sistemas da empresa conversarem?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Para os sistemas da empresa conversarem, cada informação precisa ser digitada uma vez só e chegar sozinha aos outros sistemas: isso é integração de sistemas. O caminho tem cinco passos: listar o que cada sistema guarda (ERP, CRM, loja virtual e planilhas), achar a informação que é digitada duas vezes, escolher qual sistema é a fonte de cada dado, conferir como cada sistema troca dados (API, troca de arquivos ou integração pronta) e dar um dono à integração, com um alerta quando algo falha. Comece pela troca que mais dá retrabalho. A Roque Business Evolution confere no diagnóstico como cada sistema da sua empresa troca dados, antes de colocar a integração no escopo."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "O que é um MVP?",
      "acceptedAnswer": {
       "@type": "Answer",
