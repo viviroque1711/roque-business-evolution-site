@@ -85,6 +85,7 @@ export const ROQUE_ANSWERS = {
   // ---------- blog: SEO para pequenas empresas
   'Quanto tempo leva para aparecer no Google?': `Na Roque Business Evolution, você acompanha a evolução todo mês pelo Google Search Console, com dados da sua empresa.`,
   'Preciso pagar anúncios para ser encontrado?': `A Roque Business Evolution trabalha o SEO e, quando faz sentido, a mídia paga.`,
+  'Quanto tempo por semana uma pequena empresa precisa dedicar ao SEO?': `Na Roque Business Evolution, essa rotina semanal vem por escrito no plano de SEO, e a Roque assume os blocos que a sua equipe não tiver tempo de fazer.`,
   'Posso fazer SEO sozinho?': `A Roque Business Evolution faz esse papel de consultoria, ou assume o trabalho inteiro.`,
   // ---------- branding
   'O que é branding?': `A Roque Business Evolution cuida do branding junto com o site, para a marca chegar inteira ao digital.`,

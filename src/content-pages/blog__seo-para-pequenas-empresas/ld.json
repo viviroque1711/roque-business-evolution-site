@@ -133,6 +133,14 @@
     },
     {
      "@type": "Question",
+     "name": "Quanto tempo por semana uma pequena empresa precisa dedicar ao SEO?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cerca de duas horas por semana, sempre no mesmo dia e com uma pessoa responsável. Dá para dividir em cinco blocos: ler os números no Google Search Console (20 minutos), escolher uma busca que já aparece entre a posição 5 e a 20 (20 minutos), melhorar a página que mais vende (40 minutos), responder no site uma dúvida real de cliente (20 minutos) e cuidar do Perfil da Empresa no Google (20 minutos). No SEO, o que acumula resultado é a constância, não um mutirão de vez em quando. Na Roque Business Evolution, essa rotina semanal vem por escrito no plano de SEO, e a Roque assume os blocos que a sua equipe não tiver tempo de fazer."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Vale a pena fazer SEO numa pequena empresa?",
      "acceptedAnswer": {
       "@type": "Answer",
