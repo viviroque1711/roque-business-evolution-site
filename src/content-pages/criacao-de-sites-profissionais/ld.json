@@ -178,6 +178,22 @@
     },
     {
      "@type": "Question",
+     "name": "Como saber se é hora de refazer o site da empresa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "É hora de refazer o site quando ele deixa de trazer cliente e passa só a existir. Cinco sinais mostram isso: no celular fica difícil ler e tocar no botão do WhatsApp; a página demora para abrir; o texto fala de serviços, telefones ou preços que a empresa não usa mais; uma página só tenta responder a todas as buscas, e o Google e as IAs não sabem para qual delas mostrar o site; e ninguém da empresa consegue mexer nele nem sabe onde estão o domínio e os acessos. Com um ou dois sinais, uma reforma costuma resolver; com três ou mais, vale avaliar um site novo. Na Roque Business Evolution, a conversa começa por esses cinco sinais no seu site atual, e a proposta diz por escrito se o caso é de reforma ou de site novo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Como refazer o site sem perder a posição no Google?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Refazer o site sem perder o que já funciona começa pela lista das páginas que já recebem visitas e aparecem nas buscas. Cada endereço antigo continua no ar ou leva direto para a página nova, com redirecionamento 301; os textos que já respondem bem são mantidos; e o domínio continua no nome da empresa. Ninguém pode garantir a posição no Google, mas esse cuidado evita perder o que já foi conquistado. Na Roque Business Evolution, todo site refeito mantém os endereços que já funcionam ou redireciona cada um direto para a página nova, como fizemos no próprio site da Roque."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "O site já sai pronto para aparecer no Google?",
      "acceptedAnswer": {
       "@type": "Answer",
