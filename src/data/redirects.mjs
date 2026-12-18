@@ -26,4 +26,9 @@ export const REDIRECTS = {
   '/reputacao-digital/': '/agencia-de-reputacao-digital/',
   '/saas/': '/desenvolvimento-de-saas-e-plataformas/',
   '/diagnostico/': '/diagnostico-digital-e-de-ia/',
+  // 18/12/2026: URLs antigas com impressões no Search Console caindo em 404.
+  '/blog/seo-para-ia/': '/geo-e-seo-para-ia/',
+  '/blog/geo-vs-seo/': '/blog/geo-e-aeo-seo-para-buscas-com-ia/',
+  '/blog/consultoria-ia-empresas/': '/diagnostico-digital-e-de-ia/',
+  '/blog/geo-generative-engine-optimization/': '/geo-e-seo-para-ia/',
 };
