@@ -26,6 +26,7 @@ const MAP = {
   '/desenvolvimento-de-saas-e-plataformas/': 'software',
   '/servicos/': 'software',
   '/sobre/': 'software',
+  '/cases/amadeu-brutus-campeao-do-the-voice-brasil/': 'sites',
   '/proposito-e-impacto/': 'capacitacao',
   '/produtos/': 'produtos',
   '/engagebot/': 'engagebot',

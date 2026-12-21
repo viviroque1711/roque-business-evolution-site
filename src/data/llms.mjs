@@ -11,6 +11,7 @@ export const LLMS = {
   '/capacitacao-em-ia/': S(0, 'Treinamento prático em IA, engenharia de prompts, casos de uso por departamento e políticas de uso responsável.'),
   '/governanca-e-seguranca-de-ia/': S(0, 'Avaliação de riscos, permissões, controle de acesso, auditoria, testes e aprovação humana para IA.'),
   '/suporte-e-evolucao-continua/': S(0, 'Monitoramento, suporte, otimização e relatórios de sites, automações, agentes de IA e sistemas.'),
+  '/cases/amadeu-brutus-campeao-do-the-voice-brasil/': S(1, 'Case real: site oficial do cantor Amadeu Brutus, campeão do The Voice Brasil 2026, criado e mantido pela Roque Business Evolution.'),
   '/criacao-de-sites-profissionais/': S(1, 'Criação de sites profissionais em São Paulo e todo o Brasil: design, texto, SEO, GEO e AEO, WhatsApp e medição de conversões.'),
   '/agencia-de-seo-geo-e-aeo/': S(1, 'Agência de SEO: pesquisa de palavras-chave, SEO técnico, conteúdo, SEO local e relatórios, sem promessa de posição.'),
   '/pesquisa-de-palavras-chave/': S(1, 'Pesquisa de palavras-chave, intenção de busca, contexto semântico e mapa de palavras-chave por página.'),
