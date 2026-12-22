@@ -138,6 +138,14 @@
     },
     {
      "@type": "Question",
+     "name": "Quanto tempo leva para desenvolver um software sob medida?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "O prazo de um software sob medida depende do tamanho do primeiro módulo, não do sistema inteiro. Por isso ele é combinado em cinco etapas, cada uma com uma entrega que você testa: escopo e arquitetura, protótipo e MVP, desenvolvimento e testes, implantação com documentação e treinamento, e evolução, com o sistema em uso. Três coisas adiantam o projeto: listar as planilhas e os sistemas que a equipe usa hoje, escolher as duas áreas que mais trocam planilha para o primeiro módulo e definir quem aprova cada entrega. Na Roque Business Evolution, o escopo e o prazo de cada etapa vêm por escrito na proposta, a partir do diagnóstico."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Quando vale a pena fazer software sob medida?",
      "acceptedAnswer": {
       "@type": "Answer",

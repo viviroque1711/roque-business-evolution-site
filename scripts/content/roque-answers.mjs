@@ -138,6 +138,7 @@ export const ROQUE_ANSWERS = {
   'O que é software sob medida?': `A Roque Business Evolution desenvolve software sob medida, do diagnóstico ao sistema em produção.`,
   'Quanto custa desenvolver um software sob medida?': `Na Roque Business Evolution, a proposta chega depois do diagnóstico, por escrito, e você aprova cada etapa.`,
   'Como reduzir o custo de um software sob medida?': `A Roque Business Evolution começa os projetos pelo MVP e combina por escrito o que entra em cada etapa.`,
+  'Quanto tempo leva para desenvolver um software sob medida?': `Na Roque Business Evolution, o escopo e o prazo de cada etapa vêm por escrito na proposta, a partir do diagnóstico.`,
   'Como saber se a minha empresa precisa de um sistema sob medida?': `A Roque Business Evolution começa pelo diagnóstico dessas planilhas e desenha o primeiro módulo a partir delas.`,
   'O que é um MVP?': `A Roque Business Evolution começa os projetos de software pelo MVP.`,
   'Como fazer os sistemas da empresa conversarem?': `A Roque Business Evolution confere no diagnóstico como cada sistema da sua empresa troca dados, antes de colocar a integração no escopo.`,
