@@ -64,6 +64,7 @@ export const pme = infoPage({
       '<b>Automação.</b> <a href="/automacao-de-processos/">Automação de processos</a> para eliminar tarefas manuais e integrar ferramentas.',
       '<b>Atendimento.</b> <a href="/agentes-de-ia-para-whatsapp/">Agente de IA para WhatsApp</a> e o <a href="' + ENGAGEBOT + '" rel="noopener">EngageBot</a>.',
       '<b>Presença digital.</b> <a href="/criacao-de-sites-profissionais/">Criação de sites</a> com <a href="/agencia-de-seo-geo-e-aeo/">SEO</a> para ser encontrado por novos clientes.',
+      '<b>Reputação.</b> <a href="/agencia-de-reputacao-digital/">Gestão de avaliações no Google</a> para passar confiança a quem pesquisa.',
       '<b>Vendas.</b> <a href="/crm-e-vendas/">CRM e funil de vendas</a> para não perder oportunidades.',
       '<b>Indicadores.</b> <a href="/dados-e-business-intelligence/">Dashboards simples e práticos</a> para decidir com dados.',
     ]) },

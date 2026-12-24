@@ -151,6 +151,30 @@
       "@type": "Answer",
       "text": "Sim. Avaliações e informações consistentes ajudam a presença local, que faz parte do trabalho de SEO . A Roque Business Evolution trabalha reputação e SEO local juntos."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "Dá para apagar uma avaliação negativa do Google?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A empresa não consegue apagar por conta própria. Ela pode denunciar a avaliação que viola as regras, e o Google decide se remove. Nos outros casos, o melhor caminho é responder com calma e resolver o problema. A Roque Business Evolution ajuda a separar um caso do outro."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Posso dar desconto para quem avaliar a minha empresa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. O Google proíbe oferecer produtos, serviços ou descontos em troca de avaliações. A Roque Business Evolution cria um pedido simples, por link ou QR code, sem oferecer nada em troca."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Pequenas empresas precisam cuidar da reputação digital?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. Com poucas avaliações, cada uma pesa mais na impressão de quem pesquisa. A Roque Business Evolution começa pelo essencial: perfil completo, pedidos de avaliação e respostas em dia."
+     }
     }
    ]
   }

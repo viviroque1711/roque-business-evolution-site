@@ -367,7 +367,7 @@ const seo = hookPage({
       ['code', 'Técnico', ['Site rápido e rastreável', 'Sitemap e robots corretos', 'Dados estruturados']],
       ['text', 'Conteúdo', ['Uma página por busca', 'Primeira frase que responde', 'Perguntas reais do cliente']],
       ['link', 'Autoridade', ['Menções em sites relevantes', 'Diretórios e parcerias', 'Marca consistente na web']],
-      ['pin', 'Local', ['Perfil da Empresa no Google', 'Buscas na sua cidade', 'Avaliações reais']],
+      ['pin', 'Local', ['Perfil da Empresa no Google', 'Buscas na sua cidade', '<a href="/agencia-de-reputacao-digital/">Avaliações reais</a>']],
       ['ia', 'GEO e AEO', ['Respostas diretas e claras', 'Dados estruturados para as IAs', 'llms.txt e robôs de IA liberados']],
     ]] },
     { kind: 'flow', v: 'mist', id: 'como-trabalhamos', h2: 'Como a agência de SEO, GEO e AEO trabalha', one: 'Cinco etapas, com números que você acompanha.', args: [[

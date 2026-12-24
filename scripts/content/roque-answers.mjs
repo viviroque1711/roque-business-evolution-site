@@ -216,6 +216,9 @@ export const ROQUE_ANSWERS = {
   'Avaliações no Google ajudam a empresa a aparecer nas respostas das IAs?': `A Roque Business Evolution trabalha reputação, SEO, GEO e AEO juntos.`,
   'Vocês respondem avaliações por nós?': `A Roque Business Evolution define esse tom com você.`,
   'Reputação digital ajuda nas buscas locais?': `A Roque Business Evolution trabalha reputação e SEO local juntos.`,
+  'Dá para apagar uma avaliação negativa do Google?': `A Roque Business Evolution ajuda a separar um caso do outro.`,
+  'Posso dar desconto para quem avaliar a minha empresa?': `A Roque Business Evolution cria um pedido simples, por link ou QR code, sem oferecer nada em troca.`,
+  'Pequenas empresas precisam cuidar da reputação digital?': `A Roque Business Evolution começa pelo essencial: perfil completo, pedidos de avaliação e respostas em dia.`,
   // ---------- SaaS
   'O que é SaaS?': `A Roque Business Evolution desenvolve e opera SaaS, como o Aurora Premium.`,
   'O que é um sistema multiempresa?': `O Aurora Premium, da Roque Business Evolution, funciona assim.`,

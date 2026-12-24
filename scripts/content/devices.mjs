@@ -172,7 +172,19 @@ const waCompose = (msg) => `<div class="ui ui-chat ui-compose"><header><i class=
 <div class="msgs"><p class="out sent">${msg.replace(/</g, '&lt;')}<i>${TICK}</i></p></div>
 <div class="input"><span class="typed" style="--n:${Math.min(msg.length, 90)}">${msg.replace(/</g, '&lt;')}</span><i class="send"></i></div></div>`;
 
+// REPUTAÇÃO DIGITAL (24/12/2026): a rotina de respostas às avaliações. Sem nota, estrela ou cliente inventado: só o assunto de cada avaliação e a situação da resposta.
+const reviewsScreen = `<div class="ui ui-inbox"><aside${d(.2)}><i class="logo"></i><i class="nav"></i><i class="nav on"></i><i class="nav"></i><i class="nav"></i></aside>
+<div class="ui-main"><header${d(.4)}><b>Avaliações no Google</b><small>Dados de exemplo</small></header>
+${[['Elogio ao atendimento', 'Recebida hoje', 'Respondida', 'ok'], ['Dúvida sobre a garantia', 'Recebida hoje', 'Respondida', 'ok'], ['Reclamação de demora', 'Recebida ontem', 'Equipe resolvendo', 'hu'], ['Sugestão de horário', 'Recebida ontem', 'Responder hoje', 'hu']].map(([b, m, t, k], i) => `<div class="conv"${d(.9 + i * .4)}><i class="av"></i><span><b>${b}</b><small>${m}</small></span><em class="${k}">${t}</em></div>`).join('')}
+</div></div>`;
+const reviewReply = `<div class="ui ui-chat" style="background:#F4F6F9"><header style="background:#16233A"><i class="av"></i><span><b>Avaliação recebida</b><small style="color:#F2D69C">Exemplo</small></span></header>
+<div class="msgs"><p class="in"${d(.6)}>Gostei do serviço, mas demoraram para me responder.</p>
+<p class="typing"${d(1.6)}><i></i><i></i><i></i></p>
+<p class="out"${d(2.6)}>Agradecemos o retorno e pedimos desculpas pela demora. Já ajustamos o atendimento. Pode nos chamar para resolver?<i>${TICK}</i></p></div>
+<div class="input"><i></i></div></div>`;
+
 export const SCENES_EXTRA = {
+  reputacao: () => scene(mac(reviewsScreen) + phone(reviewReply), 'Notebook com a lista de avaliações no Google e a situação de cada resposta, e o celular com a empresa respondendo a uma avaliação, com dados de exemplo'),
   engagebot: () => scene(mac(webchat) + phone(engChat), 'O EngageBot atendendo no site e no WhatsApp: o cliente pergunta, o agente identifica a intenção e responde com o conteúdo da empresa'),
   vendas: () => scene(mac(kanban) + phone(chat()), 'Notebook com o funil de vendas do CRM, um cartão avançando de etapa, e o celular com o agente de IA conversando no WhatsApp'),
   suporte: () => scene(mac(ticketsScreen) + phone(engChat), 'Notebook com o painel de suporte e chamados, e o celular com o agente respondendo uma dúvida'),

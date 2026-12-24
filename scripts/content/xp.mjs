@@ -40,7 +40,7 @@ const MAP = {
   '/marketing-de-conteudo/': 'conteudo',
   '/marketing-digital-e-midia-paga/': 'midia',
   '/pesquisa-de-palavras-chave/': 'palavras',
-  '/agencia-de-reputacao-digital/': 'seo',
+  '/agencia-de-reputacao-digital/': 'reputacao',
   '/capacitacao-em-ia/': 'capacitacao',
   '/governanca-e-seguranca-de-ia/': 'governanca',
   '/suporte-e-evolucao-continua/': 'evolucao',
