@@ -1,0 +1,129 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://roquebusinessevolution.com/#org",
+   "name": "Roque Business Evolution",
+   "legalName": "Roque Business Evolution Serviços Ltda.",
+   "taxID": "47.308.584/0001-20",
+   "url": "https://roquebusinessevolution.com/",
+   "logo": "https://roquebusinessevolution.com/img/roque-logo-fundo-claro.png",
+   "email": "contato@roquebusinessevolution.com",
+   "description": "Empresa de desenvolvimento de software e criação de sites profissionais: software sob medida, aplicativos, SEO, GEO e AEO e transformação digital.",
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "telephone": "+55-11-97396-7161",
+    "email": "contato@roquebusinessevolution.com",
+    "availableLanguage": "pt-BR"
+   },
+   "sameAs": [
+    "https://www.instagram.com/roquebusinessevolution/",
+    "https://www.linkedin.com/company/roquebusinessevolution/"
+   ],
+   "founder": {
+    "@id": "https://viviroque.com.br/#viviane-roque"
+   },
+   "brand": [
+    {
+     "@id": "https://aurorapremium.com/#org"
+    },
+    {
+     "@id": "https://roquebusinessevolution.com/engagebot/#app"
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://roquebusinessevolution.com/#website",
+   "url": "https://roquebusinessevolution.com/",
+   "name": "Roque Business Evolution",
+   "inLanguage": "pt-BR",
+   "publisher": {
+    "@id": "https://roquebusinessevolution.com/#org"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://roquebusinessevolution.com/blog/como-pedir-avaliacoes-no-google/#page",
+   "url": "https://roquebusinessevolution.com/blog/como-pedir-avaliacoes-no-google/",
+   "name": "Como pedir avaliações no Google aos clientes: passo a passo e o que não fazer",
+   "inLanguage": "pt-BR",
+   "isPartOf": {
+    "@id": "https://roquebusinessevolution.com/#website"
+   },
+   "about": {
+    "@id": "https://roquebusinessevolution.com/#org"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Início",
+     "item": "https://roquebusinessevolution.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://roquebusinessevolution.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Como pedir avaliações no Google",
+     "item": "https://roquebusinessevolution.com/blog/como-pedir-avaliacoes-no-google/"
+    }
+   ]
+  },
+  {
+   "@type": "BlogPosting",
+   "@id": "https://roquebusinessevolution.com/blog/como-pedir-avaliacoes-no-google/#post",
+   "mainEntityOfPage": "https://roquebusinessevolution.com/blog/como-pedir-avaliacoes-no-google/",
+   "headline": "Como pedir avaliações no Google aos clientes: passo a passo e o que não fazer",
+   "description": "Como pedir avaliações no Google: crie o link ou QR code, escolha a hora certa, use um texto pronto e veja o que o Google proíbe.",
+   "inLanguage": "pt-BR",
+   "datePublished": "2026-12-24",
+   "dateModified": "2026-12-24",
+   "author": {
+    "@id": "https://roquebusinessevolution.com/#org"
+   },
+   "publisher": {
+    "@id": "https://roquebusinessevolution.com/#org"
+   },
+   "image": "https://roquebusinessevolution.com/og/blog-de-sites-seo-e-inteligencia-artificial-roque-business-evolution.jpg",
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Avaliações no Google"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://roquebusinessevolution.com/blog/como-pedir-avaliacoes-no-google/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Posso pedir avaliação pelo WhatsApp?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. Envie o link com uma mensagem curta, a quem já é cliente e aceita receber contato. A Roque Business Evolution ajuda a montar essa mensagem e o momento do envio."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quantas avaliações a minha empresa precisa ter?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não existe um número certo. O melhor é receber avaliações reais com frequência e responder a todas. A Roque Business Evolution define essa rotina com a sua equipe."
+     }
+    }
+   ]
+  }
+ ]
+}

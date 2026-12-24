@@ -50,6 +50,7 @@ const MAP = {
   '/blog/agente-de-ia-no-whatsapp/': 'agents',
   '/blog/automacao-de-processos-o-que-automatizar/': 'automacao',
   '/blog/como-criar-um-site-profissional/': 'sites',
+  '/blog/como-pedir-avaliacoes-no-google/': 'reputacao',
   '/blog/geo-e-aeo-seo-para-buscas-com-ia/': 'geo',
   '/blog/o-que-sao-agentes-de-ia/': 'agents',
   '/blog/seo-para-pequenas-empresas/': 'seo',

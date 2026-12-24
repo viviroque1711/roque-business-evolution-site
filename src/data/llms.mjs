@@ -56,4 +56,5 @@ export const LLMS = {
   '/blog/automacao-de-processos-o-que-automatizar/': S(6, 'O que automatizar primeiro na sua empresa.'),
   '/blog/adotar-ia-na-empresa-com-seguranca/': S(6, 'Como adotar IA na empresa com governança e segurança.'),
   '/blog/como-criar-um-site-profissional/': S(6, 'Como criar um site profissional que aparece no Google.'),
+  '/blog/como-pedir-avaliacoes-no-google/': S(6, 'Como pedir avaliações no Google aos clientes: link, QR code, mensagem pronta e o que não fazer.'),
 };

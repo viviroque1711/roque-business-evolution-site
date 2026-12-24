@@ -11,6 +11,7 @@
 /blog/agente-de-ia-no-whatsapp/
 /blog/automacao-de-processos-o-que-automatizar/
 /blog/como-criar-um-site-profissional/
+/blog/como-pedir-avaliacoes-no-google/
 /blog/geo-e-aeo-seo-para-buscas-com-ia/
 /blog/o-que-sao-agentes-de-ia/
 /blog/seo-para-pequenas-empresas/

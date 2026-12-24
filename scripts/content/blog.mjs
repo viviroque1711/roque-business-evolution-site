@@ -12,7 +12,7 @@ const DATE = '2026-10-21';
 function article(c) {
   const crumb = [{ name: 'Início', path: '/' }, { name: 'Blog', path: '/blog/' }, { name: c.crumbName, path: c.path }];
   const f = faq(c.faq, { pagePath: c.path, heading: 'Perguntas frequentes' });
-  const body = `<section class="page-hero" aria-labelledby="h1"><div class="wrap">${crumbHtml(crumb)}<h1 id="h1">${esc(c.h1)}</h1><p class="lead">${c.lead}</p><p class="meta">Por Roque Business Evolution · Publicado em ${DATE.split('-').reverse().join('/')}</p></div></section>
+  const body = `<section class="page-hero" aria-labelledby="h1"><div class="wrap">${crumbHtml(crumb)}<h1 id="h1">${esc(c.h1)}</h1><p class="lead">${c.lead}</p><p class="meta">Por Roque Business Evolution · Publicado em ${(c.date || DATE).split('-').reverse().join('/')}</p></div></section>
 <section class="sec white" aria-label="Resumo"><div class="wrap"><aside class="answer"><b>Resposta rápida.</b> ${c.answer}</aside></div></section>
 ${c.sections.map((s, i) => sec(i % 2 === 0 ? 'mist' : 'white', s.id, s.h2, `<div class="prose">${s.html}</div>`)).join('\n')}
 ${sec(c.sections.length % 2 === 0 ? 'mist' : 'white', 'continue', 'Continue explorando', related(c.related))}
@@ -22,7 +22,7 @@ ${finalCta(c.ctaH2, c.ctaP, c.msg)}`;
     path: c.path, og: c.og || 'blog', title: c.title, description: c.description, body, lead: c.card,
     get graph() {
       return [org(), website(), webpage(c.path, c.h1, 'WebPage'), crumbLd(crumb),
-        { '@type': 'BlogPosting', '@id': pageUrl(c.path) + '#post', mainEntityOfPage: pageUrl(c.path), headline: c.h1, description: c.description, inLanguage: 'pt-BR', datePublished: DATE, dateModified: DATE, author: { '@id': ORG_ID }, publisher: { '@id': ORG_ID }, image: SITE.url + ogPath(c.og || 'blog'), about: c.about || [] },
+        { '@type': 'BlogPosting', '@id': pageUrl(c.path) + '#post', mainEntityOfPage: pageUrl(c.path), headline: c.h1, description: c.description, inLanguage: 'pt-BR', datePublished: c.date || DATE, dateModified: c.date || DATE, author: { '@id': ORG_ID }, publisher: { '@id': ORG_ID }, image: SITE.url + ogPath(c.og || 'blog'), about: c.about || [] },
         f.ld];
     },
   };
@@ -157,6 +157,32 @@ export const ARTIGOS = [
     related: [['/criacao-de-sites-profissionais/', 'Criação de sites'], ['/agencia-de-seo-geo-e-aeo/', 'SEO e busca com IA'], ['/blog/seo-para-pequenas-empresas/', 'SEO para pequenas empresas'], ['/suporte-e-evolucao-continua/', 'Suporte e evolução contínua']],
     ctaH2: 'Vamos criar o site profissional da sua empresa', ctaP: 'Conte o que a sua empresa faz. A Roque Business Evolution responde pelo WhatsApp.', msg: 'Olá! Li o artigo sobre criar um site profissional e quero conversar.',
     about: [{ '@type': 'Thing', name: 'Criação de sites' }],
+  }),
+  article({
+    path: '/blog/como-pedir-avaliacoes-no-google/', og: 'blog', crumbName: 'Como pedir avaliações no Google', date: '2026-12-24',
+    title: 'Como Pedir Avaliações no Google aos Clientes | Roque Business Evolution',
+    description: 'Como pedir avaliações no Google: crie o link ou QR code, escolha a hora certa, use um texto pronto e veja o que o Google proíbe.',
+    h1: 'Como pedir avaliações no Google aos clientes: passo a passo e o que não fazer',
+    lead: 'Veja como criar o link ou o QR code, quando pedir, o que escrever na mensagem e o que o Google proíbe.',
+    answer: 'Para pedir avaliações no Google, crie o link ou o QR code no Perfil da Empresa e envie ao cliente logo depois do atendimento, com uma mensagem curta. Peça a todos os clientes, não só aos satisfeitos, e nunca ofereça desconto ou brinde em troca.',
+    card: 'O passo a passo para pedir avaliações no Google e o que não fazer.',
+    sections: [
+      { id: 'link', h2: 'Passo 1: crie o link ou o QR code', html: `${steps([
+        ['Abra o perfil', 'No computador, acesse o Perfil da Empresa no Google.'],
+        ['Receber mais avaliações', 'Clique em Ler avaliações e depois em Receber mais avaliações.'],
+        ['Link', 'Para usar o link, clique em Copiar.'],
+        ['QR code', 'Para usar o QR code, clique nele com o botão direito e salve a imagem.'],
+      ])}${p('O caminho está na <a href="https://support.google.com/business/answer/16816815?hl=pt-BR" rel="noopener">ajuda do Google</a>. O cliente precisa ter uma Conta do Google para avaliar.')}` },
+      { id: 'hora-certa', h2: 'Passo 2: escolha a hora certa', html: p('Peça quando o cliente acabou de receber o serviço ou o produto e ainda lembra dos detalhes. Pode ser na mensagem de agradecimento, no recibo ou no balcão, com o QR code à vista.') },
+      { id: 'mensagem', h2: 'Passo 3: envie uma mensagem curta', html: `${p('Um texto pronto para adaptar:')}${note('Olá, [nome]! Agradecemos por escolher a [empresa]. Pode contar no Google como foi o seu atendimento? Leva um minuto e ajuda outras pessoas a decidir: [link]')}` },
+      { id: 'responder', h2: 'Passo 4: responda a todas', html: p('Agradeça os elogios e trate as críticas com calma. Um prazo de até 48 horas é um bom ponto de partida. Na crítica, reconheça o problema, diga o que foi feito e ofereça um canal direto.') },
+      { id: 'o-que-nao-fazer', h2: 'O que não fazer ao pedir avaliações', html: li(['Oferecer desconto, brinde ou serviço grátis em troca de avaliação. <a href="https://support.google.com/business/answer/3474122?hl=pt-BR" rel="noopener">O Google proíbe</a>.', 'Comprar avaliações ou pedir a quem não foi cliente.', 'Pedir só a quem saiu satisfeito.', 'Expor dados do cliente na resposta.']) },
+      { id: 'ajuda', h2: 'Quando vale ter ajuda', html: p('Se as avaliações chegam e ninguém responde, falta uma rotina. A <a href="/agencia-de-reputacao-digital/">agência de reputação digital</a> da Roque Business Evolution organiza os pedidos, o tom das respostas e o acompanhamento.') },
+    ],
+    faq: [Q('Posso pedir avaliação pelo WhatsApp?', 'Sim. Envie o link com uma mensagem curta, a quem já é cliente e aceita receber contato.'), Q('Quantas avaliações a minha empresa precisa ter?', 'Não existe um número certo. O melhor é receber avaliações reais com frequência e responder a todas.')],
+    related: [['/agencia-de-reputacao-digital/', 'Reputação digital'], ['/blog/seo-para-pequenas-empresas/', 'SEO para pequenas empresas'], ['/agencia-de-seo-geo-e-aeo/', 'SEO e busca com IA'], ['/para-pequenas-e-medias-empresas/', 'Para pequenas e médias empresas']],
+    ctaH2: 'Vamos organizar as avaliações da sua empresa', ctaP: 'Conte como os clientes avaliam você hoje. A Roque Business Evolution responde pelo WhatsApp.', msg: 'Olá! Li o artigo sobre pedir avaliações no Google e quero conversar.',
+    about: [{ '@type': 'Thing', name: 'Avaliações no Google' }],
   }),
 ];
 
