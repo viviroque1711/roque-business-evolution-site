@@ -47,6 +47,7 @@ export const ROQUE_ANSWERS = {
   'Como funciona um agente de IA no WhatsApp?': `A Roque Business Evolution entrega esse atendimento de duas formas: pronto, com o EngageBot, ou sob medida para a sua operação.`,
   'O agente substitui meus atendentes?': `Na Roque Business Evolution, a passagem para uma pessoa faz parte do desenho de todo agente.`,
   'Preciso de uma conta do WhatsApp Business?': `A Roque Business Evolution orienta e acompanha essa configuração com você.`,
+  'O agente de IA atende o WhatsApp fora do horário, à noite e no feriado?': `A Roque Business Evolution define com você o que o agente responde fora do horário e o que espera pela equipe, antes de ligar o atendimento.`,
   'O agente aprende com o meu site?': `É assim que funciona o EngageBot, o agente de atendimento que a Roque Business Evolution desenvolve e opera.`,
   // ---------- agentes de IA
   'O que são agentes de IA?': `A Roque Business Evolution projeta, implanta e acompanha agentes de IA para atendimento, vendas, suporte e automação.`,

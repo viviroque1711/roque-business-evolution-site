@@ -98,6 +98,14 @@
    "mainEntity": [
     {
      "@type": "Question",
+     "name": "O agente de IA atende o WhatsApp fora do horário, à noite e no feriado?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. O agente de IA responde na hora em que a mensagem chega, inclusive à noite, no fim de semana e no feriado, com as informações da sua empresa: horários, funcionamento, serviços e dúvidas frequentes. O que pede uma pessoa, como reclamação, negociação ou exceção, fica registrado na caixa de conversas e é encaminhado para a equipe. A Roque Business Evolution define com você o que o agente responde fora do horário e o que espera pela equipe, antes de ligar o atendimento."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Como funciona um agente de IA no WhatsApp?",
      "acceptedAnswer": {
       "@type": "Answer",

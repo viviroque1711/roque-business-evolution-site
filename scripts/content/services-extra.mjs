@@ -348,6 +348,7 @@ export const iaWhats = servicePage({
     { id: 'cuidados', h2: 'Cuidados com o agente de IA para WhatsApp: limites, privacidade e qualidade', html: `${li(['Limites claros do que o agente pode responder e executar.', 'Encaminhamento para uma pessoa em casos sensíveis.', 'Proteção de dados e adequação à LGPD, conforme o escopo.', 'Monitoramento de qualidade, erros, custos e desempenho.'])}` },
   ],
   faq: [
+    Q('O agente de IA atende o WhatsApp fora do horário, à noite e no feriado?', 'Sim. O agente de IA responde na hora em que a mensagem chega, inclusive à noite, no fim de semana e no feriado, com as informações da sua empresa: horários, funcionamento, serviços e dúvidas frequentes. O que pede uma pessoa, como reclamação, negociação ou exceção, fica registrado na caixa de conversas e é encaminhado para a equipe.'),
     Q('Como funciona um agente de IA no WhatsApp?', 'Ele recebe a mensagem, entende a intenção, consulta a base de conhecimento da empresa e responde. Quando preciso, passa a conversa para uma pessoa.'),
     Q('O agente substitui meus atendentes?', 'Não. Ele cuida das perguntas frequentes e do primeiro atendimento, e a equipe assume os casos que pedem atenção humana.'),
     Q('Preciso de uma conta do WhatsApp Business?', 'O atendimento automatizado usa canais oficiais de mensagem, e os requisitos dependem da solução escolhida. Explicamos o que é necessário no diagnóstico.'),
