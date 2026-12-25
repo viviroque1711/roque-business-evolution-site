@@ -114,6 +114,14 @@
     },
     {
      "@type": "Question",
+     "name": "O que um site profissional precisa ter?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Um site profissional precisa ser encontrado, ser entendido em segundos e levar a uma conversa. Na prática, são seis itens: uma página para cada serviço, com as palavras que o cliente digita no Google; uma primeira frase que já diz o que a empresa faz, para quem e onde; carregamento rápido e leitura fácil no celular; o botão do WhatsApp visível em todas as páginas; a base para o Google e as IAs, com o texto no HTML, perguntas frequentes, dados estruturados e robôs de IA liberados; e o domínio e os acessos no nome da empresa, com cada contato medido. Ninguém garante posição no Google, mas sem essa base aparecer fica bem mais difícil. Na Roque Business Evolution, todo site profissional sai com os seis itens desde o primeiro dia, e a proposta mostra por escrito como cada um entra no projeto."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Qual o valor mensal de um site?",
      "acceptedAnswer": {
       "@type": "Answer",
