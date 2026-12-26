@@ -1,51 +1,92 @@
 ---
-// RODAPÉ (27/10/2026): marca e contato; bloco Serviços (quatro famílias); bloco A Roque (produtos, para quem, empresa,
-// conteúdo, fundadora); barra final com direitos, data de atualização e documentos legais. Listas em src/data/nav.mjs.
-import { FOOTER_SERVICOS, FOOTER_ROQUE, LEGAL, WHATSAPP } from '../data/nav.mjs';
+// RODAPÉ (26/12/2026, pedido da Viviane: o rodapé azul ficou gigante e sem o logo interativo).
+// Fundo preto como a abertura; o símbolo da Roque vivo (os nós e ligações do logo sobre a esfera, a rede monta quando o
+// rodapé aparece e gira com o mouse); uma linha de links principais. Barra final com direitos, CNPJ e documentos legais.
+import { LEGAL, WHATSAPP } from '../data/nav.mjs';
 import { SITE } from '../data/site.mjs';
 import { u } from '../lib/url.mjs';
 const { updated } = Astro.props;
 const fmt = updated ? updated.split('-').reverse().join('/') : '';
-const FUNDADORA = { name: 'Fundadora', items: [
-  { href: SITE.founder.site, label: 'Viviane Roque', ext: true },
-  { href: SITE.founder.linkedin, label: 'LinkedIn da Viviane', ext: true },
-  { href: SITE.founder.instagram, label: 'Instagram da Viviane', ext: true },
-] };
-const href = (s) => (s.ext ? s.href : u(s.href));
+// Rodapé enxuto (26/12/2026): todas as páginas já estão no menu do topo, no HTML de todas as páginas;
+// aqui ficam só os caminhos principais, o contato e os documentos legais.
+const PRINCIPAIS = [
+  { href: '/servicos/', label: 'Serviços' },
+  { href: '/produtos/', label: 'Produtos' },
+  { href: '/sobre/', label: 'Sobre a Roque' },
+  { href: '/blog/', label: 'Blog' },
+  { href: '/perguntas-frequentes/', label: 'Perguntas frequentes' },
+  { href: '/contato/', label: 'Contato' },
+];
 ---
-<footer class="ft ft2">
-  <div class="ft2-top">
-    <div class="ft2-marca">
-      <img class="ft-logo" src={u('/img/roque-logo-fundo-escuro.png')} width="248" height="289" alt="Roque Business Evolution" loading="lazy" decoding="async">
+<footer class="ft ft3">
+  <div class="ft3-top">
+    <div class="ft3-marca">
+      <div class="ft3-logo" id="ft3-logo" aria-hidden="true">
+        <img class="ft3-logo-img" src={u('/img/roque-simbolo.png')} width="96" height="96" alt="" loading="lazy" decoding="async">
+        <canvas></canvas>
+      </div>
       <div>
+        <p class="ft3-nome">Roque<span>Business Evolution</span></p>
         <p class="ft-line">Estratégia para evoluir. Tecnologia para transformar. Inteligência para crescer.</p>
-        <p class="ft-legal">{SITE.legalName} · CNPJ {SITE.cnpj}<br>São Paulo, Guarulhos e todo o Brasil com reuniões online</p>
       </div>
     </div>
-    <ul class="ft2-contato">
-      <li><a class="ft2-wa" href={WHATSAPP.href} rel="noopener">WhatsApp {WHATSAPP.label}</a></li>
-      <li><a href={`mailto:${SITE.email}`}>{SITE.email}</a></li>
-      <li><a href={SITE.instagram} rel="noopener me">Instagram @roquebusinessevolution</a></li>
-    </ul>
-  </div>
-  <div class="ft2-bloco">
-    <p class="ft2-titulo">Serviços</p>
-    <div class="ft2-cols ft2-cols-4">
-      {FOOTER_SERVICOS.map((g) => (
-        <nav class="ft-col" aria-label={g.name}><p class="ft-h">{g.name}</p><ul>{g.items.map((s) => <li><a href={href(s)} rel={s.ext ? 'noopener' : undefined}>{s.label}</a></li>)}</ul></nav>
-      ))}
+    <div class="ft3-contato">
+      <a class="ft3-wa" href={WHATSAPP.href} rel="noopener">Falar no WhatsApp {WHATSAPP.label}</a>
+      <ul>
+        <li><a href={`mailto:${SITE.email}`}>{SITE.email}</a></li>
+        <li><a href={SITE.instagram} rel="noopener me">Instagram @roquebusinessevolution</a></li>
+      </ul>
     </div>
   </div>
-  <div class="ft2-bloco">
-    <p class="ft2-titulo">A Roque</p>
-    <div class="ft2-cols ft2-cols-5">
-      {[...FOOTER_ROQUE, FUNDADORA].map((g) => (
-        <nav class="ft-col" aria-label={g.name}><p class="ft-h">{g.name}</p><ul>{g.items.map((s) => <li><a href={href(s)} rel={s.ext ? 'noopener' : undefined}>{s.label}</a></li>)}</ul></nav>
-      ))}
-    </div>
-  </div>
-  <div class="ft2-base">
-    <p class="ft-copy">© 2026 Roque Business Evolution. Todos os direitos reservados.{fmt && <> Atualizado em {fmt}.</>}</p>
-    <ul class="ft2-legal">{LEGAL.map((s) => <li><a href={u(s.href)}>{s.label}</a></li>)}</ul>
+  <nav class="ft3-links" aria-label="Rodapé">
+    <ul>{PRINCIPAIS.map((s) => <li><a href={u(s.href)}>{s.label}</a></li>)}</ul>
+  </nav>
+  <div class="ft3-base">
+    <p class="ft-copy ft3-copy">© 2026 Roque Business Evolution. Todos os direitos reservados.{fmt && <> Atualizado em {fmt}.</>} Fundada por <a href={SITE.founder.site} rel="noopener">Viviane Roque</a>.<br>{SITE.legalName} · CNPJ {SITE.cnpj} · São Paulo, Guarulhos e todo o Brasil com reuniões online</p>
+    <ul class="ft3-legal">{LEGAL.map((s) => <li><a href={u(s.href)}>{s.label}</a></li>)}</ul>
   </div>
 </footer>
+<script is:inline>
+(function () {
+  var box = document.getElementById('ft3-logo'); if (!box) return;
+  var cv = box.querySelector('canvas'), g = cv.getContext && cv.getContext('2d'); if (!g) return;
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, dpr = Math.min(2, devicePixelRatio || 1);
+  // nós e ligações do símbolo da Roque (os mesmos do globo da abertura)
+  var LN = [[166.6,172.8,7.8],[175.1,235.7,5.8],[190.8,190.4,8.0],[210.9,226.4,5.7],[216.8,161.0,8.2],[219.2,115.6,8.1],[225.0,193.7,11.0],[225.0,245.0,5.8],[241.1,132.3,4.1],[249.3,276.8,11.0],[253.4,205.5,4.0],[255.1,160.9,5.8],[264.0,113.0,2.8],[266.4,132.2,4.0],[266.4,226.5,5.4],[273.5,190.4,4.0],[277.5,146.8,4.0],[294.0,125.0,2.2],[302.4,172.9,5.4],[302.4,218.6,5.4],[307.0,143.0,2.2],[310.3,247.4,7.8],[329.9,195.9,4.1],[337.9,165.3,4.1]];
+  var LE = [[0,1],[0,4],[0,5],[1,2],[1,3],[1,7],[1,9],[2,3],[2,4],[2,6],[3,6],[3,10],[4,5],[4,8],[4,11],[4,15],[5,8],[6,10],[6,11],[7,9],[7,10],[8,11],[9,10],[9,14],[9,21],[10,14],[10,15],[11,16],[15,16],[15,18],[15,19],[16,18],[18,19],[19,21],[19,22]];
+  var P = LN.map(function (n) { var x = (n[0] - 252) / 92, y = (n[1] - 195) / 92, d = Math.hypot(x, y); if (d > .97) { x *= .97 / d; y *= .97 / d; } return { x: x, y: y, z: Math.sqrt(Math.max(0, 1 - x * x - y * y)), r: Math.max(1.6, n[2] / 92 * 9), o: 1 }; });
+  var E = LE.map(function (e) { return [e[0], e[1], 1]; }), N0 = P.length;
+  for (var k = 0; k < 60; k++) { var y = 1 - (k + .5) / 60 * 2, rad = Math.sqrt(1 - y * y), th = k * 2.39996, z = Math.sin(th) * rad; if (z < .15) P.push({ x: Math.cos(th) * rad, y: y, z: z, r: 1.1, o: 0 }); }
+  for (var i = N0; i < P.length; i++) { var b = []; for (var j = N0; j < P.length; j++) if (j !== i) b.push([(P[i].x - P[j].x) * (P[i].x - P[j].x) + (P[i].y - P[j].y) * (P[i].y - P[j].y) + (P[i].z - P[j].z) * (P[i].z - P[j].z), j]); b.sort(function (a, c) { return a[0] - c[0]; }); b.slice(0, 2).forEach(function (q) { if (q[1] > i) E.push([i, q[1], 0]); }); }
+  // ponto de partida espalhado: a rede monta quando o rodapé aparece
+  var S = P.map(function (p, n) { var a = n * 2.399, r = 1.8 + (n % 7) * .18; return { x: Math.cos(a) * r, y: Math.sin(a) * r, z: (n % 5 - 2) * .4 }; });
+  var W = 0, H = 0, ini = 0, vis = false, raf = 0, mx = 0, my = 0, tmx = 0, tmy = 0, perto = -1;
+  function size() { W = box.clientWidth; H = box.clientHeight; cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); }
+  size(); addEventListener('resize', size);
+  box.closest('footer').addEventListener('pointermove', function (e) { var r = box.getBoundingClientRect(); tmx = Math.max(-1, Math.min(1, (e.clientX - (r.left + r.width / 2)) / 400)); tmy = Math.max(-1, Math.min(1, (e.clientY - (r.top + r.height / 2)) / 300)); }, { passive: true });
+  box.addEventListener('pointerleave', function () { perto = -1; });
+  box.addEventListener('pointermove', function (e) { var r = box.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top, best = 1e9; perto = -1; Q.forEach(function (q, n) { if (n >= N0) return; var d = (q.X - x) * (q.X - x) + (q.Y - y) * (q.Y - y); if (d < best && d < 400) { best = d; perto = n; } }); });
+  var Q = P.map(function () { return { X: 0, Y: 0, Z: 0 }; });
+  function quadro(t) {
+    raf = vis && !reduce ? requestAnimationFrame(quadro) : 0;
+    if (!ini) ini = t;
+    var m = reduce ? 1 : Math.min(1, (t - ini) / 1800), e = 1 - Math.pow(1 - m, 3);
+    mx += (tmx - mx) * .06; my += (tmy - my) * .06;
+    var yaw = (reduce ? 0 : Math.sin(t / 4200) * .5) + mx * .7, pitch = -.1 + my * .4;
+    var cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch), R = Math.min(W, H) * .42, cx = W / 2, cz = H / 2;
+    P.forEach(function (p, n) {
+      var s = S[n], x = s.x + (p.x - s.x) * e, y = s.y + (p.y - s.y) * e, z = s.z + (p.z - s.z) * e;
+      var x1 = x * cy + z * sy, z1 = -x * sy + z * cy, y1 = y * cp - z1 * sp, z2 = y * sp + z1 * cp;
+      Q[n].X = cx + x1 * R; Q[n].Y = cz + y1 * R; Q[n].Z = z2;
+    });
+    g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
+    var gl = g.createRadialGradient(cx, cz, 0, cx, cz, Math.min(W, H) / 2); gl.addColorStop(0, 'rgba(192,138,30,.28)'); gl.addColorStop(1, 'rgba(192,138,30,0)'); g.fillStyle = gl; g.fillRect(0, 0, W, H);
+    E.forEach(function (ed) { var a = Q[ed[0]], c = Q[ed[1]], f = (a.Z + c.Z) / 2; g.strokeStyle = ed[2] ? 'rgba(192,138,30,' + (.55 + f * .45) + ')' : 'rgba(143,163,191,' + (.18 + f * .2) + ')'; g.lineWidth = ed[2] ? 1.1 : .7; g.beginPath(); g.moveTo(a.X, a.Y); g.lineTo(c.X, c.Y); g.stroke(); });
+    P.forEach(function (p, n) { var q = Q[n], f = .55 + q.Z * .45, r = p.r * (n === perto ? 1.9 : 1); g.fillStyle = p.o ? (n === perto ? '#F2D69C' : 'rgba(192,138,30,' + f + ')') : 'rgba(143,163,191,' + (.35 + q.Z * .3) + ')'; g.beginPath(); g.arc(q.X, q.Y, r, 0, 6.2832); g.fill(); if (n === perto) { g.strokeStyle = 'rgba(242,214,156,.5)'; g.beginPath(); g.arc(q.X, q.Y, r + 5, 0, 6.2832); g.stroke(); } });
+    // os pontinhos soltos do símbolo, no alto à direita
+    [[.95, -.78, 1.6], [1.12, -.6, 1.3], [1.25, -.9, 1]].forEach(function (d) { g.fillStyle = 'rgba(192,138,30,' + (.8 * e) + ')'; g.beginPath(); g.arc(cx + d[0] * R, cz + d[1] * R, d[2], 0, 6.2832); g.fill(); });
+  }
+  new IntersectionObserver(function (en) { vis = en[0].isIntersecting; if (vis) { box.classList.add('vivo'); if (!raf) raf = requestAnimationFrame(quadro); } }, { rootMargin: '100px' }).observe(box);
+  document.addEventListener('visibilitychange', function () { if (document.hidden) { cancelAnimationFrame(raf); raf = 0; } else if (vis && !raf) raf = requestAnimationFrame(quadro); });
+})();
+</script>

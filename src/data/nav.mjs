@@ -9,6 +9,7 @@ export const PARA_QUEM = [
 ];
 export const EMPRESA = [
   { href: '/sobre/', label: 'Sobre a Roque' },
+  { href: '/cases/amadeu-brutus-campeao-do-the-voice-brasil/', label: 'Case: Amadeu Brutus' },
   { href: '/proposito-e-impacto/', label: 'Propósito e impacto' },
   { href: '/metodologia/', label: 'Metodologia' },
   { href: '/como-contratar/', label: 'Como contratar' },
