@@ -154,6 +154,14 @@
     },
     {
      "@type": "Question",
+     "name": "A Roque Business Evolution faz consultoria de desenvolvimento de software?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Faz. A consultoria começa pelo diagnóstico: a Roque Business Evolution entende como a sua empresa trabalha, quais sistemas e planilhas já usa e o que precisa mudar, e entrega por escrito o escopo, as etapas e as integrações possíveis. O diagnóstico pode ser contratado sozinho, como consultoria especializada, ou seguir para o desenvolvimento. Veja o diagnóstico digital e de IA ."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Como pedir um orçamento de desenvolvimento de software?",
      "acceptedAnswer": {
       "@type": "Answer",
