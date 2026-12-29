@@ -130,10 +130,18 @@
     },
     {
      "@type": "Question",
-     "name": "Como fazer a minha empresa aparecer no ChatGPT?",
+     "name": "Como fazer a minha empresa aparecer no ChatGPT, no Gemini e nas outras IAs?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Com um site claro e bem posicionado nas buscas, respostas diretas, dados consistentes em vários lugares e páginas liberadas para os robôs de IA. É o trabalho de GEO. A Roque Business Evolution faz esse trabalho completo, e o próprio site da Roque segue esse método."
+      "text": "Com um site claro e bem posicionado nas buscas, respostas diretas, dados consistentes em vários lugares e páginas liberadas para os robôs de IA. É o trabalho de GEO, e vale para ChatGPT, Gemini, Claude, Copilot e Perplexity. A Roque Business Evolution faz esse trabalho completo, e o próprio site da Roque segue esse método."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Por onde uma pequena empresa começa o GEO para aparecer nas IAs?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Comece pelas perguntas que o seu cliente faz antes de comprar, escritas como ele fala. Depois, faça essas perguntas em várias IAs, como ChatGPT, Gemini, Claude, Copilot e Perplexity, e anote quem aparece. Escolha a página do site que deveria responder cada pergunta e abra a seção com a resposta direta na primeira frase. Acrescente perguntas frequentes com dados estruturados, deixe nome, telefone e serviços iguais no site, no Perfil da Empresa no Google e nas redes, libere os robôs de IA no robots.txt e repita o teste todo mês. A Roque Business Evolution faz esse começo com você na auditoria de GEO: as perguntas, o teste nas IAs e as páginas que devem responder."
      }
     },
     {
