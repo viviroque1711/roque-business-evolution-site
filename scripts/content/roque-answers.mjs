@@ -251,6 +251,7 @@ export const ROQUE_ANSWERS = {
   // ---------- transformação digital
   'O que é transformação digital?': `A Roque Business Evolution conduz a transformação digital do diagnóstico à evolução contínua.`,
   'Por onde começar a transformação digital da minha empresa?': `A Roque Business Evolution faz esse diagnóstico e entrega o plano.`,
+  'Como fazer a transformação digital sem parar a operação da empresa?': `A Roque Business Evolution planeja essa troca por etapas, com responsáveis, prazos e indicadores para cada processo.`,
   'Como adotar inteligência artificial com segurança?': `A Roque Business Evolution estrutura essa governança com você.`,
   'Vocês treinam as equipes?': `A Roque Business Evolution treina as equipes com tarefas reais.`,
   'A Roque Business Evolution atende grandes empresas?': `A Roque Business Evolution conduz projetos com governança, PMO e metodologias ágeis.`,

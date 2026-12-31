@@ -114,6 +114,14 @@
     },
     {
      "@type": "Question",
+     "name": "Como fazer a transformação digital sem parar a operação da empresa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Por etapas: um processo de cada vez, começando pelo que mais trava a rotina, como o retrabalho, a planilha paralela ou a mensagem que fica sem resposta. O jeito antigo continua funcionando até o novo provar que dá conta, com um responsável e uma data para desligar o antigo, e quem usa o sistema todo dia é treinado antes da troca. Assim o atendimento não para enquanto a empresa se moderniza. A Roque Business Evolution planeja essa troca por etapas, com responsáveis, prazos e indicadores para cada processo."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Como adotar inteligência artificial com segurança?",
      "acceptedAnswer": {
       "@type": "Answer",
