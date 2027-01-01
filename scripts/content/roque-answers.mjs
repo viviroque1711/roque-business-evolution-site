@@ -113,6 +113,7 @@ export const ROQUE_ANSWERS = {
   // ---------- criação de sites
   'Por que os orçamentos de criação de site variam tanto?': `Na Roque Business Evolution, a proposta chega por escrito com esses seis itens discriminados e o prazo de cada etapa.`,
   'Quanto tempo leva para criar um site profissional?': `Na Roque Business Evolution, o prazo de cada etapa vem por escrito na proposta, nós escrevemos o texto e você aprova cada uma das cinco etapas.`,
+  'O que preparar antes de contratar a criação de um site?': `Na Roque Business Evolution, o diagnóstico começa por essa lista com você, e nós escrevemos o texto a partir das perguntas dos seus clientes.`,
   'O que mais atrasa a criação de um site?': `Na Roque Business Evolution, nós escrevemos o texto e configuramos domínio, hospedagem e SSL, e o prazo de cada etapa vem por escrito na proposta.`,
   'O que um site profissional precisa ter?': `Na Roque Business Evolution, todo site profissional sai com os seis itens desde o primeiro dia, e a proposta mostra por escrito como cada um entra no projeto.`,
   'Como saber se é hora de refazer o site da empresa?': `Na Roque Business Evolution, a conversa começa por esses cinco sinais no seu site atual, e a proposta diz por escrito se o caso é de reforma ou de site novo.`,

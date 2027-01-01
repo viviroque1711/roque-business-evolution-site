@@ -122,6 +122,14 @@
     },
     {
      "@type": "Question",
+     "name": "O que preparar antes de contratar a criação de um site?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Antes de contratar a criação de um site, prepare seis coisas, e o projeto anda mais rápido e sai mais certeiro: os serviços que mais trazem dinheiro e para quem eles são; as perguntas que os clientes mais fazem no WhatsApp, que viram o texto e as perguntas frequentes; o logo e fotos reais do seu trabalho; o acesso ao domínio e ao e-mail, no nome da empresa; o que o site precisa gerar, como pedidos de orçamento pelo WhatsApp; e quem aprova cada etapa, com data. Não precisa ter tudo pronto para começar: o que faltar vira tarefa combinada no cronograma. Na Roque Business Evolution, o diagnóstico começa por essa lista com você, e nós escrevemos o texto a partir das perguntas dos seus clientes."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Qual o valor mensal de um site?",
      "acceptedAnswer": {
       "@type": "Answer",
