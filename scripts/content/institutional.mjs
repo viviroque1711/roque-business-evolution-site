@@ -179,10 +179,10 @@ export const contratar = infoPage({
 // ------------------------------------------------------------------ DIAGNÓSTICO
 export const diagnostico = infoPage({
   path: '/diagnostico-digital-e-de-ia/', og: 'diagnostico', crumbName: 'Diagnóstico',
-  title: 'Diagnóstico Digital e de IA para Empresas | Roque Business Evolution',
-  description: 'Diagnóstico de maturidade digital e de IA: mapeamento de processos, gargalos, oportunidades de automação e plano de ação. Roque Business Evolution.',
-  h1: 'Diagnóstico digital e de IA: o primeiro passo para modernizar a sua empresa',
-  lead: 'O diagnóstico digital e de IA da Roque Business Evolution mostra onde a sua empresa está, onde há ganho possível e por onde começar: mapeia processos, gargalos e oportunidades de automação e entrega um plano de ação com prioridades.',
+  title: 'Diagnóstico Digital para Empresas: Maturidade e IA | Roque Business Evolution',
+  description: 'Diagnóstico digital para empresas: maturidade digital e de IA, processos, gargalos, oportunidades de automação e plano de ação. Roque Business Evolution.',
+  h1: 'Diagnóstico digital para empresas: o primeiro passo para modernizar o seu negócio com tecnologia e IA',
+  lead: 'O diagnóstico digital para empresas da Roque Business Evolution, com a avaliação de IA incluída, mostra onde a sua empresa está, onde há ganho possível e por onde começar: mapeia processos, gargalos e oportunidades de automação e entrega um plano de ação com prioridades.',
   msg: 'Olá! Quero pedir um diagnóstico digital e de IA para a minha empresa.',
   sections: [
     { id: 'o-que-cobre', h2: 'O que o diagnóstico de maturidade digital e de IA cobre', html: li(['Diagnóstico de maturidade digital e de IA.', 'Mapeamento de processos empresariais.', 'Identificação de gargalos operacionais e de oportunidades de automação.', 'Avaliação de viabilidade técnica, operacional e financeira.', 'Definição de prioridades, indicadores e metas.', 'Seleção de tecnologias e ferramentas.']) },
